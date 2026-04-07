@@ -1,0 +1,157 @@
+{
+  "timeline": [
+    {
+      "date": "2017-01-15",
+      "year": 2017,
+      "sensor": "Sentinel-2 SR",
+      "stage": 5,
+      "confirmed_stage": 5,
+      "stage_name": "S5: Operational Pond",
+      "confirmed_stage_name": "S5: Operational Pond",
+      "confidence": 0.5208161075131186,
+      "stage_probability": 0.94,
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.06,
+        "5": 0.94
+      },
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "validation_score": 0.672,
+      "mangrove_score": 0.999,
+      "water_score": 0.5,
+      "elevation_score": 0.5,
+      "sar_score": 0.734,
+      "alert": false,
+      "polygon_count": 3000,
+      "stage_distribution": {
+        "5": 94.0,
+        "4": 6.0
+      }
+    },
+    {
+      "date": "2020-01-15",
+      "year": 2020,
+      "sensor": "Sentinel-2 SR",
+      "stage": 5,
+      "confirmed_stage": 5,
+      "stage_name": "S5: Operational Pond",
+      "confirmed_stage_name": "S5: Operational Pond",
+      "confidence": 0.49846701522777437,
+      "stage_probability": 0.907,
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.093,
+        "5": 0.907
+      },
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "validation_score": 0.841,
+      "mangrove_score": 0.996,
+      "water_score": 0.832,
+      "elevation_score": 1.0,
+      "sar_score": 0.824,
+      "alert": true,
+      "polygon_count": 2994,
+      "stage_distribution": {
+        "5": 90.7,
+        "4": 9.3
+      }
+    },
+    {
+      "date": "2025-01-15",
+      "year": 2025,
+      "sensor": "Sentinel-2 SR",
+      "stage": 5,
+      "confirmed_stage": 5,
+      "stage_name": "S5: Operational Pond",
+      "confirmed_stage_name": "S5: Operational Pond",
+      "confidence": 0.5335805034045774,
+      "stage_probability": 0.938,
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.062,
+        "5": 0.938
+      },
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "validation_score": 0.835,
+      "mangrove_score": 0.995,
+      "water_score": 0.777,
+      "elevation_score": 1.0,
+      "sar_score": 0.859,
+      "alert": true,
+      "polygon_count": 2995,
+      "stage_distribution": {
+        "5": 93.8,
+        "4": 6.2
+      }
+    },
+    {
+      "date": "2026-01-15",
+      "year": 2026,
+      "sensor": "Sentinel-2 SR",
+      "stage": 0,
+      "confirmed_stage": 5,
+      "stage_name": "Unclassified",
+      "confirmed_stage_name": "S5: Operational Pond",
+      "confidence": 0.5,
+      "stage_probability": 0.2,
+      "stage_probabilities": {
+        "1": 0.2,
+        "2": 0.2,
+        "3": 0.2,
+        "4": 0.2,
+        "5": 0.2
+      },
+      "uncertain": true,
+      "uncertainty_reason": "low stage probability; ambiguous with S2",
+      "validation_score": 0.5,
+      "mangrove_score": 0.5,
+      "water_score": 0.5,
+      "elevation_score": 0.5,
+      "sar_score": 0.5,
+      "alert": false,
+      "polygon_count": 0,
+      "stage_distribution": {}
+    }
+  ],
+  "stage_names": {
+    "1": "S1: Dense Mangrove",
+    "2": "S2: Degradation",
+    "3": "S3: Clearing",
+    "4": "S4: Water Filling",
+    "5": "S5: Operational Pond"
+  },
+  "stage_colors": {
+    "1": "#0d6b30",
+    "2": "#e6c820",
+    "3": "#e85d26",
+    "4": "#00d4ff",
+    "5": "#0044cc"
+  },
+  "available_years": [
+    2017,
+    2020,
+    2025,
+    2026
+  ],
+  "aoi": {
+    "name": "Coringa Conversion Hotspot",
+    "bbox": [
+      82.22,
+      16.6,
+      82.29,
+      16.7
+    ],
+    "center_lat": 16.65,
+    "center_lon": 82.26,
+    "zoom": 13
+  }
+}

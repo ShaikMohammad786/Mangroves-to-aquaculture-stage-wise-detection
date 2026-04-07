@@ -1,0 +1,247 @@
+================================================================================
+  ABLATION STUDY REPORT
+  Mangrove-to-Aquaculture Transition Detection Pipeline
+  Generated: 2026-04-01T04:45:47.751647
+  AOI: Coringa Conversion Hotspot
+  Epochs: [2020, 2025]
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Variant                                    GMW-OA   GMW-F1        κ      IoU   JRC-F1     Conf
+────────────────────────────────────────────────────────────────────────────────
+  Full Pipeline (Baseline)                   0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without CWI                                0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without AWEI                               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without CMRI                               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without MMRI                               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without SAVI                               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without GNDVI                              0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without NDBI                               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without NDTI                               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without NDCI                               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without Turbidity Proxy                    0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without LSWI                               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without EVI                                0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without NDMI                               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without Edge Density                       0.8681   0.9294   0.0000   0.8681   0.9330   0.5423
+  Without Spectral Unmixing (MESMA)          0.8682   0.9295   0.0000   0.8682   0.9330   0.5582
+  Without SAR (Sentinel-1)                   0.8681   0.9294   0.0000   0.8681   0.9330   0.5716
+  Without Optical Temporal Features          0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without SAR Temporal Features              0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without DIP Enhancement                    0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without River Masking                      0.8710   0.9310   0.0000   0.8710   0.9458   0.5598
+  Without Natural Water Rejection            0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without Cross-Sensor Harmonization         0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without CCDC Break Detection               0.8681   0.9294   0.0000   0.8681   0.9423   0.5544
+  Without HMM Smoothing                      0.8804   0.9364   0.0000   0.8804   0.9330   0.3876
+  Without GMW Mangrove Anchor                0.8277   0.9058   0.0000   0.8277   0.9322   0.5571
+  Without Hydrodynamic Proxies               0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without Tidal Normalization                0.8681   0.9294   0.0000   0.8681   0.9330   0.5543
+  Without SNIC Segmentation                  0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without Adaptive Thresholds                0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without Elevation/Terrain Constraints      0.8682   0.9295   0.0000   0.8682   0.8482   0.5220
+  Without SoilGrids Features                 0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without Temporal Features in Stage Cla     0.8681   0.9294   0.0000   0.8681   0.9330   0.5581
+  Without SAR + Temporal Features            0.8681   0.9294   0.0000   0.8681   0.9330   0.5716
+  Without River Mask + Hydrodynamic Prox     0.8710   0.9310   0.0000   0.8710   0.9458   0.5598
+  Without MESMA + CWI                        0.8682   0.9295   0.0000   0.8682   0.9330   0.5582
+  Minimal Spectral (NDVI+MNDWI only)         0.8682   0.9295   0.0000   0.8682   0.9330   0.5717
+  Without CCDC + HMM                         0.8804   0.9364   0.0000   0.8804   0.9423   0.3838
+────────────────────────────────────────────────────────────────────────────────
+
+════════════════════════════════════════════════════════════════════════════════
+  DELTA FROM BASELINE (negative = component was beneficial)
+════════════════════════════════════════════════════════════════════════════════
+  ─ Without CWI                                        avg Δ = +0.0000
+  ─ Without AWEI                                       avg Δ = +0.0000
+  ─ Without CMRI                                       avg Δ = +0.0000
+  ─ Without MMRI                                       avg Δ = +0.0000
+  ─ Without SAVI                                       avg Δ = +0.0000
+  ─ Without GNDVI                                      avg Δ = +0.0000
+  ─ Without NDBI                                       avg Δ = +0.0000
+  ─ Without NDTI                                       avg Δ = +0.0000
+  ─ Without NDCI                                       avg Δ = +0.0000
+  ─ Without Turbidity Proxy                            avg Δ = +0.0000
+  ─ Without LSWI                                       avg Δ = +0.0000
+  ─ Without EVI                                        avg Δ = +0.0000
+  ─ Without NDMI                                       avg Δ = +0.0000
+  ─ Without Edge Density                               avg Δ = -0.0040
+  ─ Without Spectral Unmixing (MESMA)                  avg Δ = +0.0000
+  ─ Without SAR (Sentinel-1)                           avg Δ = +0.0034
+  ─ Without Optical Temporal Features                  avg Δ = +0.0000
+  ─ Without SAR Temporal Features                      avg Δ = +0.0000
+  ─ Without DIP Enhancement                            avg Δ = +0.0000
+  ─ Without River Masking                              avg Δ = +0.0040
+  ─ Without Natural Water Rejection                    avg Δ = +0.0000
+  ─ Without Cross-Sensor Harmonization                 avg Δ = +0.0000
+  ─ Without CCDC Break Detection                       avg Δ = +0.0014
+  ▼ Without HMM Smoothing                              avg Δ = -0.0409
+  ▼ Without GMW Mangrove Anchor                        avg Δ = -0.0063
+  ─ Without Hydrodynamic Proxies                       avg Δ = +0.0000
+  ─ Without Tidal Normalization                        avg Δ = -0.0010
+  ─ Without SNIC Segmentation                          avg Δ = +0.0000
+  ─ Without Adaptive Thresholds                        avg Δ = +0.0000
+  ▼ Without Elevation/Terrain Constraints              avg Δ = -0.0302
+  ─ Without SoilGrids Features                         avg Δ = +0.0000
+  ─ Without Temporal Features in Stage Classifier      avg Δ = +0.0000
+  ─ Without SAR + Temporal Features                    avg Δ = +0.0034
+  ─ Without River Mask + Hydrodynamic Proxies          avg Δ = +0.0040
+  ─ Without MESMA + CWI                                avg Δ = +0.0000
+  ─ Minimal Spectral (NDVI+MNDWI only)                 avg Δ = +0.0034
+  ▼ Without CCDC + HMM                                 avg Δ = -0.0395
+
+════════════════════════════════════════════════════════════════════════════════
+  PER-EPOCH DETAILS
+════════════════════════════════════════════════════════════════════════════════
+
+  ── Full Pipeline (Baseline) ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (187.3s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (177.7s)
+
+  ── Without CWI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (236.5s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (195.6s)
+
+  ── Without AWEI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (187.0s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (125.1s)
+
+  ── Without CMRI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (128.2s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (108.3s)
+
+  ── Without MMRI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (130.7s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (113.2s)
+
+  ── Without SAVI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (139.6s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (109.0s)
+
+  ── Without GNDVI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (127.5s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (100.7s)
+
+  ── Without NDBI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (208.6s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (205.1s)
+
+  ── Without NDTI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (219.9s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (167.2s)
+
+  ── Without NDCI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (236.1s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (212.3s)
+
+  ── Without Turbidity Proxy ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (218.9s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (190.7s)
+
+  ── Without LSWI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (200.7s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (156.3s)
+
+  ── Without EVI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (231.2s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (188.7s)
+
+  ── Without NDMI ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (201.9s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (163.7s)
+
+  ── Without Edge Density ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5359 River=29605 (222.3s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5486 River=29617 (157.2s)
+
+  ── Without Spectral Unmixing (MESMA) ──
+    2020: GMW(OA=0.8632, F1=0.9266, κ=0.0) JRC(F1=0.9271) Conf=0.5518 River=29605 (193.7s)
+    2025: GMW(OA=0.8733, F1=0.9324, κ=0.0) JRC(F1=0.939) Conf=0.5647 River=29617 (189.7s)
+
+  ── Without SAR (Sentinel-1) ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5688 River=29605 (186.4s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5745 River=29617 (166.2s)
+
+  ── Without Optical Temporal Features ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (140.2s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (109.2s)
+
+  ── Without SAR Temporal Features ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (151.7s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (152.6s)
+
+  ── Without DIP Enhancement ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (186.6s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (162.0s)
+
+  ── Without River Masking ──
+    2020: GMW(OA=0.866, F1=0.9282, κ=0.0) JRC(F1=0.9392) Conf=0.553 River=25291 (183.6s)
+    2025: GMW(OA=0.876, F1=0.9339, κ=0.0) JRC(F1=0.9524) Conf=0.5666 River=25291 (162.8s)
+
+  ── Without Natural Water Rejection ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (124.7s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (105.0s)
+
+  ── Without Cross-Sensor Harmonization ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (132.4s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (108.3s)
+
+  ── Without CCDC Break Detection ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9425) Conf=0.5472 River=29605 (170.5s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.9421) Conf=0.5615 River=29617 (121.6s)
+
+  ── Without HMM Smoothing ──
+    2020: GMW(OA=0.8748, F1=0.9332, κ=0.0) JRC(F1=0.9271) Conf=0.3784 River=29605 (240.8s)
+    2025: GMW(OA=0.8861, F1=0.9396, κ=0.0) JRC(F1=0.939) Conf=0.3969 River=29617 (178.7s)
+
+  ── Without GMW Mangrove Anchor ──
+    2020: GMW(OA=0.8293, F1=0.9067, κ=0.0) JRC(F1=0.9263) Conf=0.5508 River=29933 (364.2s)
+    2025: GMW(OA=0.8262, F1=0.9048, κ=0.0) JRC(F1=0.9381) Conf=0.5633 River=29901 (173.8s)
+
+  ── Without Hydrodynamic Proxies ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (275.3s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (187.1s)
+
+  ── Without Tidal Normalization ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5468 River=29605 (189.5s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5619 River=29617 (179.1s)
+
+  ── Without SNIC Segmentation ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (233.6s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (165.8s)
+
+  ── Without Adaptive Thresholds ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (110.4s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (110.8s)
+
+  ── Without Elevation/Terrain Constraints ──
+    2020: GMW(OA=0.8625, F1=0.9262, κ=0.0) JRC(F1=0.846) Conf=0.5137 River=26224 (219.5s)
+    2025: GMW(OA=0.874, F1=0.9328, κ=0.0) JRC(F1=0.8504) Conf=0.5302 River=26152 (201.8s)
+
+  ── Without SoilGrids Features ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (211.0s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (192.6s)
+
+  ── Without Temporal Features in Stage Classifier ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5517 River=29605 (144.8s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5646 River=29617 (104.7s)
+
+  ── Without SAR + Temporal Features ──
+    2020: GMW(OA=0.8631, F1=0.9265, κ=0.0) JRC(F1=0.9271) Conf=0.5688 River=29605 (130.1s)
+    2025: GMW(OA=0.8731, F1=0.9323, κ=0.0) JRC(F1=0.939) Conf=0.5745 River=29617 (98.0s)
+
+  ── Without River Mask + Hydrodynamic Proxies ──
+    2020: GMW(OA=0.866, F1=0.9282, κ=0.0) JRC(F1=0.9392) Conf=0.553 River=25291 (189.9s)
+    2025: GMW(OA=0.876, F1=0.9339, κ=0.0) JRC(F1=0.9524) Conf=0.5666 River=25291 (161.8s)
+
+  ── Without MESMA + CWI ──
+    2020: GMW(OA=0.8632, F1=0.9266, κ=0.0) JRC(F1=0.9271) Conf=0.5518 River=29605 (246.2s)
+    2025: GMW(OA=0.8733, F1=0.9324, κ=0.0) JRC(F1=0.939) Conf=0.5647 River=29617 (196.4s)
+
+  ── Minimal Spectral (NDVI+MNDWI only) ──
+    2020: GMW(OA=0.8632, F1=0.9266, κ=0.0) JRC(F1=0.9271) Conf=0.5689 River=29605 (100.0s)
+    2025: GMW(OA=0.8733, F1=0.9324, κ=0.0) JRC(F1=0.939) Conf=0.5746 River=29617 (97.7s)
+
+  ── Without CCDC + HMM ──
+    2020: GMW(OA=0.8748, F1=0.9332, κ=0.0) JRC(F1=0.9425) Conf=0.3739 River=29605 (134.9s)
+    2025: GMW(OA=0.8861, F1=0.9396, κ=0.0) JRC(F1=0.9421) Conf=0.3937 River=29617 (129.5s)

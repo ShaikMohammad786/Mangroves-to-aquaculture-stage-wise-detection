@@ -1,0 +1,39 @@
+variant,name,category,gmw_oa,gmw_f1,gmw_kappa,gmw_iou,gmw_precision,gmw_recall,jrc_all_water_f1,jrc_all_water_kappa,jrc_pond_f1,jrc_pond_kappa,mean_confidence,mean_runtime_s,total_river_pixels
+baseline,Full Pipeline (Baseline),baseline,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,147.68,97505
+no_cwi,Without CWI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,141.2,97505
+no_awei,Without AWEI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,147.56,97505
+no_cmri,Without CMRI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,138.02,97505
+no_mmri,Without MMRI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,141.94,97505
+no_savi,Without SAVI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,137.04,97505
+no_gndvi,Without GNDVI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,147.06,97505
+no_ndbi,Without NDBI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,140.5,97505
+no_ndti,Without NDTI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,111.64,97505
+no_ndci,Without NDCI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,116.06,97505
+no_turbidity,Without Turbidity Proxy,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,107.58,97505
+no_lswi,Without LSWI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,117.48,97505
+no_evi,Without EVI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,104.18,97505
+no_ndmi,Without NDMI,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,113.66,97505
+no_edge_density,Without Edge Density,spectral_indices,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5367,129.52,97505
+no_unmixing,Without Spectral Unmixing (MESMA),unmixing,0.8644,0.9272,0.0,0.8644,1.0,0.8644,0.9416,0.8108,0.0107,-0.017,0.5527,142.88,97505
+no_sar,Without SAR (Sentinel-1),sar,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5579,128.94,97505
+no_optical_temporal,Without Optical Temporal Features,temporal,0.8629,0.9263,0.0,0.8629,1.0,0.8629,0.9416,0.8108,0.0107,-0.017,0.5525,80.48,97505
+no_sar_temporal,Without SAR Temporal Features,temporal,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,100.1,97505
+no_dip,Without DIP Enhancement,dip,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,103.54,97505
+no_river_mask,Without River Masking,river,0.8667,0.9285,0.0,0.8667,1.0,0.8667,0.9519,0.8497,0.0109,-0.0177,0.553,121.74,84312
+no_natural_water_rejection,Without Natural Water Rejection,water_rejection,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,93.16,97505
+no_harmonization,Without Cross-Sensor Harmonization,harmonization,0.8466,0.9167,0.0,0.8466,1.0,0.8466,0.941,0.8086,0.0107,-0.017,0.5469,94.52,98346
+no_ccdc,Without CCDC Break Detection,ccdc,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9453,0.8278,0.0,0.0,0.551,112.98,97505
+no_hmm,Without HMM Smoothing,hmm,0.8717,0.9314,0.0,0.8717,1.0,0.8717,0.9416,0.8108,0.0107,-0.017,0.3836,135.62,97505
+no_gmw_anchor,Without GMW Mangrove Anchor,gmw,0.8358,0.9105,0.0,0.8358,1.0,0.8358,0.9411,0.8086,0.0107,-0.017,0.5516,146.66,98503
+no_hydro,Without Hydrodynamic Proxies,hydro,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,145.7,97505
+no_tidal_norm,Without Tidal Normalization,tidal,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.551,124.28,97505
+no_snic,Without SNIC Segmentation,snic,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,140.76,97505
+no_adaptive_thresh,Without Adaptive Thresholds,thresholds,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,111.44,97505
+no_elevation,Without Elevation/Terrain Constraints,elevation,0.8637,0.9268,0.0,0.8637,1.0,0.8637,0.8832,0.4672,0.0852,-0.3406,0.5336,167.6,87224
+no_soilgrids,Without SoilGrids Features,soilgrids,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,154.04,97505
+no_temporal_in_stage,Without Temporal Features in Stage Classifier,temporal_stage,0.8643,0.9271,0.0,0.8643,1.0,0.8643,0.9416,0.8108,0.0107,-0.017,0.5525,135.12,97505
+no_sar_no_temporal,Without SAR + Temporal Features,combination,0.8629,0.9263,0.0,0.8629,1.0,0.8629,0.9416,0.8108,0.0107,-0.017,0.5579,109.74,97505
+no_river_no_hydro,Without River Mask + Hydrodynamic Proxies,combination,0.8667,0.9285,0.0,0.8667,1.0,0.8667,0.9519,0.8497,0.0109,-0.0177,0.553,164.84,84312
+no_unmixing_no_cwi,Without MESMA + CWI,combination,0.8644,0.9272,0.0,0.8644,1.0,0.8644,0.9416,0.8108,0.0107,-0.017,0.5527,194.32,97505
+minimal_spectral,Minimal Spectral (NDVI+MNDWI only),combination,0.863,0.9264,0.0,0.863,1.0,0.863,0.9416,0.8108,0.0107,-0.017,0.5581,103.52,97505
+no_ccdc_no_hmm,Without CCDC + HMM,combination,0.8717,0.9314,0.0,0.8717,1.0,0.8717,0.9453,0.8278,0.0,0.0,0.3821,114.82,97505

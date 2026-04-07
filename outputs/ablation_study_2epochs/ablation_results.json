@@ -1,0 +1,4178 @@
+{
+  "baseline": {
+    "name": "Full Pipeline (Baseline)",
+    "description": "Complete pipeline with all components enabled",
+    "category": "baseline",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 187.3,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 177.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 182.5,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_cwi": {
+    "name": "Without CWI",
+    "description": "Ablation: Composite Water Index (MNDWI+NDWI-NDVI) removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 236.5,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 195.6,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 216.05,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_awei": {
+    "name": "Without AWEI",
+    "description": "Ablation: Automated Water Extraction Index removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 187.0,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 125.1,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 156.05,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_cmri": {
+    "name": "Without CMRI",
+    "description": "Ablation: Canopy Mangrove Reflectance Index removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 128.2,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 108.3,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 118.25,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_mmri": {
+    "name": "Without MMRI",
+    "description": "Ablation: Modular Mangrove Recognition Index removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 130.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 113.2,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 121.95,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_savi": {
+    "name": "Without SAVI",
+    "description": "Ablation: Soil-Adjusted Vegetation Index removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 139.6,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 109.0,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 124.3,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_gndvi": {
+    "name": "Without GNDVI",
+    "description": "Ablation: Green NDVI (chlorophyll sensitivity) removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 127.5,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 100.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 114.1,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_ndbi": {
+    "name": "Without NDBI",
+    "description": "Ablation: Normalized Difference Built-up Index removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 208.6,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 205.1,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 206.85,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_ndti": {
+    "name": "Without NDTI",
+    "description": "Ablation: Normalized Difference Turbidity Index removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 219.9,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 167.2,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 193.55,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_ndci": {
+    "name": "Without NDCI",
+    "description": "Ablation: Normalized Difference Chlorophyll Index removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 236.1,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 212.3,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 224.2,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_turbidity": {
+    "name": "Without Turbidity Proxy",
+    "description": "Ablation: Red+SWIR-Green turbidity estimate removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 218.9,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 190.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 204.8,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_lswi": {
+    "name": "Without LSWI",
+    "description": "Ablation: Land Surface Water Index (NIR-SWIR2) removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 200.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 156.3,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 178.5,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_evi": {
+    "name": "Without EVI",
+    "description": "Ablation: Enhanced Vegetation Index removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 231.2,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 188.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 209.95,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_ndmi": {
+    "name": "Without NDMI",
+    "description": "Ablation: Normalized Difference Moisture Index removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 201.9,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 163.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 182.8,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_edge_density": {
+    "name": "Without Edge Density",
+    "description": "Ablation: Canny edge density feature removed from feature stack",
+    "category": "spectral_indices",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 222.3,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5359,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 157.2,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5486,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5423,
+      "mean_runtime_s": 189.75,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_unmixing": {
+    "name": "Without Spectral Unmixing (MESMA)",
+    "description": "Ablation: MESMA 3/4-endmember unmixing disabled \u2014 removes water_fraction, vegetation_fraction, soil_fraction",
+    "category": "unmixing",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 193.7,
+        "total_pixels": 267537,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160979,
+          "2": 15044,
+          "3": 54860,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.62,
+          "3": 20.51,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5518,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8632,
+          "precision": 1.0,
+          "recall": 0.8632,
+          "f1_score": 0.9266,
+          "kappa": 0.0,
+          "iou": 0.8632,
+          "quantity_disagreement": 0.1368,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 189.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165054,
+          "2": 9871,
+          "3": 59224,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.69,
+          "3": 22.14,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5647,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8733,
+          "precision": 1.0,
+          "recall": 0.8733,
+          "f1_score": 0.9324,
+          "kappa": 0.0,
+          "iou": 0.8733,
+          "quantity_disagreement": 0.1267,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8682,
+      "gmw_f1": 0.9295,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8682,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8682,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5582,
+      "mean_runtime_s": 191.7,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_sar": {
+    "name": "Without SAR (Sentinel-1)",
+    "description": "Ablation: All SAR features removed \u2014 optical-only classification",
+    "category": "sar",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 186.4,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5688,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 166.2,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5745,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5716,
+      "mean_runtime_s": 176.3,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_optical_temporal": {
+    "name": "Without Optical Temporal Features",
+    "description": "Ablation: NDVI trend, CV, amplitude, IQR, water persistence, entropy removed",
+    "category": "temporal",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 140.2,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 109.2,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 124.7,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_sar_temporal": {
+    "name": "Without SAR Temporal Features",
+    "description": "Ablation: VV temporal std, SAR water persistence, SAR seasonality removed",
+    "category": "temporal",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 151.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 152.6,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 152.15,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_dip": {
+    "name": "Without DIP Enhancement",
+    "description": "Ablation: Bilateral, CLAHE, Wavelet, MSR, Guided, Morphological gradient disabled",
+    "category": "dip",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 186.6,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 162.0,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 174.3,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_river_mask": {
+    "name": "Without River Masking",
+    "description": "Ablation: Morphological opening + CCA + Pond Protection river mask disabled",
+    "category": "river",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 183.6,
+        "total_pixels": 267535,
+        "stage_counts": {
+          "0": 25291,
+          "1": 161168,
+          "2": 15052,
+          "3": 58681,
+          "4": 7343
+        },
+        "stage_distribution": {
+          "0": 9.45,
+          "1": 60.24,
+          "2": 5.63,
+          "3": 21.93,
+          "4": 2.74
+        },
+        "river_pixels": 25291,
+        "mean_confidence": 0.553,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.866,
+          "precision": 1.0,
+          "recall": 0.866,
+          "f1_score": 0.9282,
+          "kappa": 0.0,
+          "iou": 0.866,
+          "quantity_disagreement": 0.134,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9155,
+          "all_water_f1": 0.9392,
+          "all_water_kappa": 0.8009,
+          "all_water_iou": 0.8854,
+          "pond_oa": 0.273,
+          "pond_f1": 0.0264,
+          "pond_kappa": -0.0638,
+          "pond_iou": 0.0134
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 162.8,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 25291,
+          "1": 165216,
+          "2": 9871,
+          "3": 63256,
+          "4": 3902
+        },
+        "stage_distribution": {
+          "0": 9.45,
+          "1": 61.75,
+          "2": 3.69,
+          "3": 23.64,
+          "4": 1.46
+        },
+        "river_pixels": 25291,
+        "mean_confidence": 0.5666,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.876,
+          "precision": 1.0,
+          "recall": 0.876,
+          "f1_score": 0.9339,
+          "kappa": 0.0,
+          "iou": 0.876,
+          "quantity_disagreement": 0.124,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9347,
+          "all_water_f1": 0.9524,
+          "all_water_kappa": 0.8488,
+          "all_water_iou": 0.9091,
+          "pond_oa": 0.2922,
+          "pond_f1": 0.0283,
+          "pond_kappa": -0.0247,
+          "pond_iou": 0.0144
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.871,
+      "gmw_f1": 0.931,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.871,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.871,
+      "jrc_all_water_f1": 0.9458,
+      "jrc_all_water_kappa": 0.8248,
+      "jrc_pond_f1": 0.0273,
+      "jrc_pond_kappa": -0.0442,
+      "mean_confidence": 0.5598,
+      "mean_runtime_s": 173.2,
+      "total_river_pixels": 50582
+    }
+  },
+  "no_natural_water_rejection": {
+    "name": "Without Natural Water Rejection",
+    "description": "Ablation: JRC + shape-based river/channel rejection in polygon extraction disabled",
+    "category": "water_rejection",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 124.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 105.0,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 114.85,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_harmonization": {
+    "name": "Without Cross-Sensor Harmonization",
+    "description": "Ablation: Roy et al. 2016 L5/L7\u2192OLI harmonization coefficients disabled",
+    "category": "harmonization",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 132.4,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 108.3,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 120.35,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_ccdc": {
+    "name": "Without CCDC Break Detection",
+    "description": "Ablation: Continuous Change Detection and Classification break features disabled",
+    "category": "ccdc",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 170.5,
+        "total_pixels": 267537,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 15074,
+          "3": 61881
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.63,
+          "3": 23.13
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5472,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9211,
+          "all_water_f1": 0.9425,
+          "all_water_kappa": 0.8173,
+          "all_water_iou": 0.8912,
+          "pond_oa": 0.2985,
+          "pond_f1": 0.0,
+          "pond_kappa": 0.0,
+          "pond_iou": 0.0
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 121.6,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9732,
+          "3": 63144
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.64,
+          "3": 23.6
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5615,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9206,
+          "all_water_f1": 0.9421,
+          "all_water_kappa": 0.8161,
+          "all_water_iou": 0.8906,
+          "pond_oa": 0.2985,
+          "pond_f1": 0.0,
+          "pond_kappa": 0.0,
+          "pond_iou": 0.0
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.9423,
+      "jrc_all_water_kappa": 0.8167,
+      "jrc_pond_f1": 0.0,
+      "jrc_pond_kappa": 0.0,
+      "mean_confidence": 0.5544,
+      "mean_runtime_s": 146.05,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_hmm": {
+    "name": "Without HMM Smoothing",
+    "description": "Ablation: Scene-level + pond-level Hidden Markov Model Viterbi smoothing disabled",
+    "category": "hmm",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 240.8,
+        "total_pixels": 267537,
+        "stage_counts": {
+          "0": 29605,
+          "1": 165079,
+          "2": 13878,
+          "3": 51927,
+          "4": 7048
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.7,
+          "2": 5.19,
+          "3": 19.41,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.3784,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8748,
+          "precision": 1.0,
+          "recall": 0.8748,
+          "f1_score": 0.9332,
+          "kappa": 0.0,
+          "iou": 0.8748,
+          "quantity_disagreement": 0.1252,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 178.7,
+        "total_pixels": 267537,
+        "stage_counts": {
+          "0": 29617,
+          "1": 170100,
+          "2": 8743,
+          "3": 55307,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 63.58,
+          "2": 3.27,
+          "3": 20.67,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.3969,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8861,
+          "precision": 1.0,
+          "recall": 0.8861,
+          "f1_score": 0.9396,
+          "kappa": 0.0,
+          "iou": 0.8861,
+          "quantity_disagreement": 0.1139,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8804,
+      "gmw_f1": 0.9364,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8804,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8804,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.3876,
+      "mean_runtime_s": 209.75,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_gmw_anchor": {
+    "name": "Without GMW Mangrove Anchor",
+    "description": "Ablation: Global Mangrove Watch baseline injection for S1 classification disabled",
+    "category": "gmw",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 364.2,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29933,
+          "1": 158832,
+          "2": 14381,
+          "3": 57338,
+          "4": 7052
+        },
+        "stage_distribution": {
+          "0": 11.19,
+          "1": 59.37,
+          "2": 5.38,
+          "3": 21.43,
+          "4": 2.64
+        },
+        "river_pixels": 29933,
+        "mean_confidence": 0.5508,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8293,
+          "precision": 1.0,
+          "recall": 0.8293,
+          "f1_score": 0.9067,
+          "kappa": 0.0,
+          "iou": 0.8293,
+          "quantity_disagreement": 0.1707,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8955,
+          "all_water_f1": 0.9263,
+          "all_water_kappa": 0.7472,
+          "all_water_iou": 0.8626,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 173.8,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29901,
+          "1": 162111,
+          "2": 8600,
+          "3": 63153,
+          "4": 3771
+        },
+        "stage_distribution": {
+          "0": 11.18,
+          "1": 60.59,
+          "2": 3.21,
+          "3": 23.61,
+          "4": 1.41
+        },
+        "river_pixels": 29901,
+        "mean_confidence": 0.5633,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8262,
+          "precision": 1.0,
+          "recall": 0.8262,
+          "f1_score": 0.9048,
+          "kappa": 0.0,
+          "iou": 0.8262,
+          "quantity_disagreement": 0.1738,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9135,
+          "all_water_f1": 0.9381,
+          "all_water_kappa": 0.7942,
+          "all_water_iou": 0.8835,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0237,
+          "pond_iou": 0.0138
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8277,
+      "gmw_f1": 0.9058,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8277,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8277,
+      "jrc_all_water_f1": 0.9322,
+      "jrc_all_water_kappa": 0.7707,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0426,
+      "mean_confidence": 0.5571,
+      "mean_runtime_s": 269.0,
+      "total_river_pixels": 59834
+    }
+  },
+  "no_hydro": {
+    "name": "Without Hydrodynamic Proxies",
+    "description": "Ablation: Tidal exposure proxy + hydro connectivity features disabled",
+    "category": "hydro",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 275.3,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 187.1,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 231.2,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_tidal_norm": {
+    "name": "Without Tidal Normalization",
+    "description": "Ablation: SAR water fraction filtering for low-tide selection disabled",
+    "category": "tidal",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 189.5,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5468,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 179.1,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5619,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5543,
+      "mean_runtime_s": 184.3,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_snic": {
+    "name": "Without SNIC Segmentation",
+    "description": "Ablation: Super-pixel SNIC segmentation for pond extraction disabled",
+    "category": "snic",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 233.6,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 165.8,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 199.7,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_adaptive_thresh": {
+    "name": "Without Adaptive Thresholds",
+    "description": "Ablation: Per-image percentile-based thresholding disabled \u2014 fixed thresholds only",
+    "category": "thresholds",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 110.4,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 110.8,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 110.6,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_elevation": {
+    "name": "Without Elevation/Terrain Constraints",
+    "description": "Ablation: DEM + slope + TWI filtering disabled",
+    "category": "elevation",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 219.5,
+        "total_pixels": 267535,
+        "stage_counts": {
+          "0": 26224,
+          "1": 161855,
+          "2": 12692,
+          "3": 9847,
+          "4": 51917,
+          "5": 5000
+        },
+        "stage_distribution": {
+          "0": 9.8,
+          "1": 60.5,
+          "2": 4.74,
+          "3": 3.68,
+          "4": 19.41,
+          "5": 1.87
+        },
+        "river_pixels": 26224,
+        "mean_confidence": 0.5137,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8625,
+          "precision": 1.0,
+          "recall": 0.8625,
+          "f1_score": 0.9262,
+          "kappa": 0.0,
+          "iou": 0.8625,
+          "quantity_disagreement": 0.1375,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.7467,
+          "all_water_f1": 0.846,
+          "all_water_kappa": 0.2122,
+          "all_water_iou": 0.733,
+          "pond_oa": 0.1065,
+          "pond_f1": 0.1045,
+          "pond_kappa": -0.5349,
+          "pond_iou": 0.0551
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 201.8,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 26152,
+          "1": 166331,
+          "2": 8284,
+          "3": 12560,
+          "4": 49242,
+          "5": 4967
+        },
+        "stage_distribution": {
+          "0": 9.78,
+          "1": 62.17,
+          "2": 3.1,
+          "3": 4.69,
+          "4": 18.41,
+          "5": 1.86
+        },
+        "river_pixels": 26152,
+        "mean_confidence": 0.5302,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.874,
+          "precision": 1.0,
+          "recall": 0.874,
+          "f1_score": 0.9328,
+          "kappa": 0.0,
+          "iou": 0.874,
+          "quantity_disagreement": 0.126,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.7556,
+          "all_water_f1": 0.8504,
+          "all_water_kappa": 0.2498,
+          "all_water_iou": 0.7397,
+          "pond_oa": 0.1154,
+          "pond_f1": 0.1042,
+          "pond_kappa": -0.5088,
+          "pond_iou": 0.055
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8682,
+      "gmw_f1": 0.9295,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8682,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8682,
+      "jrc_all_water_f1": 0.8482,
+      "jrc_all_water_kappa": 0.231,
+      "jrc_pond_f1": 0.1043,
+      "jrc_pond_kappa": -0.5219,
+      "mean_confidence": 0.522,
+      "mean_runtime_s": 210.65,
+      "total_river_pixels": 52376
+    }
+  },
+  "no_soilgrids": {
+    "name": "Without SoilGrids Features",
+    "description": "Ablation: Sand/SOC contextual features from SoilGrids disabled",
+    "category": "soilgrids",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 211.0,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 192.6,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 201.8,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_temporal_in_stage": {
+    "name": "Without Temporal Features in Stage Classifier",
+    "description": "Ablation: ndvi_trend_slope/cv not used in pixel-level stage classification",
+    "category": "temporal_stage",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 144.8,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5517,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 104.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5646,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5581,
+      "mean_runtime_s": 124.75,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_sar_no_temporal": {
+    "name": "Without SAR + Temporal Features",
+    "description": "Ablation: Both SAR and all temporal features removed \u2014 static optical only",
+    "category": "combination",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 130.1,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160977,
+          "2": 14853,
+          "3": 55052,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.55,
+          "3": 20.58,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5688,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8631,
+          "precision": 1.0,
+          "recall": 0.8631,
+          "f1_score": 0.9265,
+          "kappa": 0.0,
+          "iou": 0.8631,
+          "quantity_disagreement": 0.1369,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 98.0,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165043,
+          "2": 9671,
+          "3": 59435,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.61,
+          "3": 22.22,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5745,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8731,
+          "precision": 1.0,
+          "recall": 0.8731,
+          "f1_score": 0.9323,
+          "kappa": 0.0,
+          "iou": 0.8731,
+          "quantity_disagreement": 0.1269,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8681,
+      "gmw_f1": 0.9294,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8681,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8681,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5716,
+      "mean_runtime_s": 114.05,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_river_no_hydro": {
+    "name": "Without River Mask + Hydrodynamic Proxies",
+    "description": "Ablation: All water body rejection and tidal/hydro features removed",
+    "category": "combination",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 189.9,
+        "total_pixels": 267535,
+        "stage_counts": {
+          "0": 25291,
+          "1": 161168,
+          "2": 15052,
+          "3": 58681,
+          "4": 7343
+        },
+        "stage_distribution": {
+          "0": 9.45,
+          "1": 60.24,
+          "2": 5.63,
+          "3": 21.93,
+          "4": 2.74
+        },
+        "river_pixels": 25291,
+        "mean_confidence": 0.553,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.866,
+          "precision": 1.0,
+          "recall": 0.866,
+          "f1_score": 0.9282,
+          "kappa": 0.0,
+          "iou": 0.866,
+          "quantity_disagreement": 0.134,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9155,
+          "all_water_f1": 0.9392,
+          "all_water_kappa": 0.8009,
+          "all_water_iou": 0.8854,
+          "pond_oa": 0.273,
+          "pond_f1": 0.0264,
+          "pond_kappa": -0.0638,
+          "pond_iou": 0.0134
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 161.8,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 25291,
+          "1": 165216,
+          "2": 9871,
+          "3": 63256,
+          "4": 3902
+        },
+        "stage_distribution": {
+          "0": 9.45,
+          "1": 61.75,
+          "2": 3.69,
+          "3": 23.64,
+          "4": 1.46
+        },
+        "river_pixels": 25291,
+        "mean_confidence": 0.5666,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.876,
+          "precision": 1.0,
+          "recall": 0.876,
+          "f1_score": 0.9339,
+          "kappa": 0.0,
+          "iou": 0.876,
+          "quantity_disagreement": 0.124,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9347,
+          "all_water_f1": 0.9524,
+          "all_water_kappa": 0.8488,
+          "all_water_iou": 0.9091,
+          "pond_oa": 0.2922,
+          "pond_f1": 0.0283,
+          "pond_kappa": -0.0247,
+          "pond_iou": 0.0144
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.871,
+      "gmw_f1": 0.931,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.871,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.871,
+      "jrc_all_water_f1": 0.9458,
+      "jrc_all_water_kappa": 0.8248,
+      "jrc_pond_f1": 0.0273,
+      "jrc_pond_kappa": -0.0442,
+      "mean_confidence": 0.5598,
+      "mean_runtime_s": 175.85,
+      "total_river_pixels": 50582
+    }
+  },
+  "no_unmixing_no_cwi": {
+    "name": "Without MESMA + CWI",
+    "description": "Ablation: Both sub-pixel unmixing and composite water index removed",
+    "category": "combination",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 246.2,
+        "total_pixels": 267537,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160979,
+          "2": 15044,
+          "3": 54860,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.62,
+          "3": 20.51,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5518,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8632,
+          "precision": 1.0,
+          "recall": 0.8632,
+          "f1_score": 0.9266,
+          "kappa": 0.0,
+          "iou": 0.8632,
+          "quantity_disagreement": 0.1368,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 196.4,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165054,
+          "2": 9871,
+          "3": 59224,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.69,
+          "3": 22.14,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5647,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8733,
+          "precision": 1.0,
+          "recall": 0.8733,
+          "f1_score": 0.9324,
+          "kappa": 0.0,
+          "iou": 0.8733,
+          "quantity_disagreement": 0.1267,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8682,
+      "gmw_f1": 0.9295,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8682,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8682,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5582,
+      "mean_runtime_s": 221.3,
+      "total_river_pixels": 59222
+    }
+  },
+  "minimal_spectral": {
+    "name": "Minimal Spectral (NDVI+MNDWI only)",
+    "description": "Ablation: All spectral indices except NDVI and MNDWI removed \u2014 most stripped classification",
+    "category": "combination",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 100.0,
+        "total_pixels": 267537,
+        "stage_counts": {
+          "0": 29605,
+          "1": 160979,
+          "2": 15044,
+          "3": 54860,
+          "4": 7049
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 60.17,
+          "2": 5.62,
+          "3": 20.51,
+          "4": 2.63
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.5689,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8632,
+          "precision": 1.0,
+          "recall": 0.8632,
+          "f1_score": 0.9266,
+          "kappa": 0.0,
+          "iou": 0.8632,
+          "quantity_disagreement": 0.1368,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.8969,
+          "all_water_f1": 0.9271,
+          "all_water_kappa": 0.7508,
+          "all_water_iou": 0.8641,
+          "pond_oa": 0.2741,
+          "pond_f1": 0.0263,
+          "pond_kappa": -0.0615,
+          "pond_iou": 0.0133
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 97.7,
+        "total_pixels": 267536,
+        "stage_counts": {
+          "0": 29617,
+          "1": 165054,
+          "2": 9871,
+          "3": 59224,
+          "4": 3770
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.69,
+          "2": 3.69,
+          "3": 22.14,
+          "4": 1.41
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.5746,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8733,
+          "precision": 1.0,
+          "recall": 0.8733,
+          "f1_score": 0.9324,
+          "kappa": 0.0,
+          "iou": 0.8733,
+          "quantity_disagreement": 0.1267,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9147,
+          "all_water_f1": 0.939,
+          "all_water_kappa": 0.7975,
+          "all_water_iou": 0.885,
+          "pond_oa": 0.2925,
+          "pond_f1": 0.0273,
+          "pond_kappa": -0.0236,
+          "pond_iou": 0.0139
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8682,
+      "gmw_f1": 0.9295,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8682,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8682,
+      "jrc_all_water_f1": 0.933,
+      "jrc_all_water_kappa": 0.7742,
+      "jrc_pond_f1": 0.0268,
+      "jrc_pond_kappa": -0.0425,
+      "mean_confidence": 0.5717,
+      "mean_runtime_s": 98.85,
+      "total_river_pixels": 59222
+    }
+  },
+  "no_ccdc_no_hmm": {
+    "name": "Without CCDC + HMM",
+    "description": "Ablation: Both temporal segmentation and sequence smoothing removed",
+    "category": "combination",
+    "epochs": {
+      "2020": {
+        "year": 2020,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 134.9,
+        "total_pixels": 267537,
+        "stage_counts": {
+          "0": 29605,
+          "1": 165079,
+          "2": 14086,
+          "3": 58767
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 61.7,
+          "2": 5.27,
+          "3": 21.97
+        },
+        "river_pixels": 29605,
+        "mean_confidence": 0.3739,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8748,
+          "precision": 1.0,
+          "recall": 0.8748,
+          "f1_score": 0.9332,
+          "kappa": 0.0,
+          "iou": 0.8748,
+          "quantity_disagreement": 0.1252,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9211,
+          "all_water_f1": 0.9425,
+          "all_water_kappa": 0.8173,
+          "all_water_iou": 0.8912,
+          "pond_oa": 0.2985,
+          "pond_f1": 0.0,
+          "pond_kappa": 0.0,
+          "pond_iou": 0.0
+        }
+      },
+      "2025": {
+        "year": 2025,
+        "sensor": "sentinel2_sr",
+        "runtime_s": 129.5,
+        "total_pixels": 267537,
+        "stage_counts": {
+          "0": 29617,
+          "1": 170100,
+          "2": 8802,
+          "3": 59018
+        },
+        "stage_distribution": {
+          "0": 11.07,
+          "1": 63.58,
+          "2": 3.29,
+          "3": 22.06
+        },
+        "river_pixels": 29617,
+        "mean_confidence": 0.3937,
+        "gmw": {
+          "available": true,
+          "overall_accuracy": 0.8861,
+          "precision": 1.0,
+          "recall": 0.8861,
+          "f1_score": 0.9396,
+          "kappa": 0.0,
+          "iou": 0.8861,
+          "quantity_disagreement": 0.1139,
+          "allocation_disagreement": 0.0
+        },
+        "jrc": {
+          "available": true,
+          "all_water_oa": 0.9206,
+          "all_water_f1": 0.9421,
+          "all_water_kappa": 0.8161,
+          "all_water_iou": 0.8906,
+          "pond_oa": 0.2985,
+          "pond_f1": 0.0,
+          "pond_kappa": 0.0,
+          "pond_iou": 0.0
+        }
+      }
+    },
+    "averages": {
+      "gmw_oa": 0.8804,
+      "gmw_f1": 0.9364,
+      "gmw_kappa": 0.0,
+      "gmw_iou": 0.8804,
+      "gmw_precision": 1.0,
+      "gmw_recall": 0.8804,
+      "jrc_all_water_f1": 0.9423,
+      "jrc_all_water_kappa": 0.8167,
+      "jrc_pond_f1": 0.0,
+      "jrc_pond_kappa": 0.0,
+      "mean_confidence": 0.3838,
+      "mean_runtime_s": 132.2,
+      "total_river_pixels": 59222
+    }
+  }
+}

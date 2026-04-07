@@ -1,0 +1,531 @@
+{
+  "gmw": {
+    "gmw_available": true,
+    "target_year": 2020,
+    "scale_m": 30,
+    "true_positive": 22273,
+    "false_positive": 0,
+    "false_negative": 3694,
+    "true_negative": 0,
+    "total_pixels": 25967,
+    "overall_accuracy": 0.8577,
+    "precision": 1.0,
+    "recall": 0.8577,
+    "f1_score": 0.9234,
+    "kappa": 0.0,
+    "iou": 0.8577,
+    "quantity_disagreement": 0.1423,
+    "allocation_disagreement": 0.0,
+    "producers_accuracy": 0.8577,
+    "users_accuracy": 1.0,
+    "our_mangrove_ha": 2004.57,
+    "gmw_mangrove_ha": 2337.03,
+    "stage_distribution": {
+      "0": 13007.345098039215,
+      "1": 64291.83921568627,
+      "2": 7680.584313725491,
+      "3": 30774.972549019607,
+      "4": 3117.658823529412
+    },
+    "per_stage_metrics": {
+      "0": {
+        "pixel_count": 13007,
+        "fraction": 0.5009
+      },
+      "1": {
+        "pixel_count": 64291,
+        "fraction": 2.4759
+      },
+      "2": {
+        "pixel_count": 7680,
+        "fraction": 0.2958
+      },
+      "3": {
+        "pixel_count": 30774,
+        "fraction": 1.1851
+      },
+      "4": {
+        "pixel_count": 3117,
+        "fraction": 0.12
+      }
+    }
+  },
+  "jrc": {
+    "jrc_available": true,
+    "scale_m": 30,
+    "all_water_tp": 10265,
+    "all_water_fp": 315,
+    "all_water_fn": 890,
+    "all_water_tn": 4430,
+    "all_water_oa": 0.9242,
+    "all_water_precision": 0.9702,
+    "all_water_recall": 0.9202,
+    "all_water_f1": 0.9446,
+    "all_water_kappa": 0.8251,
+    "all_water_iou": 0.8949,
+    "true_positive": 0,
+    "false_positive": 0,
+    "false_negative": 11155,
+    "true_negative": 4746,
+    "overall_accuracy": 0.2985,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "kappa": 0.0,
+    "iou": 0.0,
+    "ponds_detected": false
+  },
+  "ground_truth": {
+    "available": true,
+    "buffer_m": 60,
+    "gt_total": 10,
+    "gt_matched": 0,
+    "det_total": 2995,
+    "det_matched": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0
+  },
+  "per_year": [
+    {
+      "date": "2017-01-15",
+      "year": 2017,
+      "gt_validation": {
+        "available": true,
+        "buffer_m": 60,
+        "gt_total": 10,
+        "gt_matched": 0,
+        "det_total": 3000,
+        "det_matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0
+      },
+      "gmw_validation": {
+        "gmw_available": true,
+        "target_year": 2017,
+        "scale_m": 30,
+        "true_positive": 22207,
+        "false_positive": 0,
+        "false_negative": 3466,
+        "true_negative": 0,
+        "total_pixels": 25673,
+        "overall_accuracy": 0.865,
+        "precision": 1.0,
+        "recall": 0.865,
+        "f1_score": 0.9276,
+        "kappa": 0.0,
+        "iou": 0.865,
+        "quantity_disagreement": 0.135,
+        "allocation_disagreement": 0.0,
+        "producers_accuracy": 0.865,
+        "users_accuracy": 1.0,
+        "our_mangrove_ha": 1998.63,
+        "gmw_mangrove_ha": 2310.57,
+        "stage_distribution": {
+          "0": 13072.345098039215,
+          "1": 69128.23137254902,
+          "2": 8529.87843137255,
+          "3": 28141.945098039214
+        },
+        "per_stage_metrics": {
+          "0": {
+            "pixel_count": 13072,
+            "fraction": 0.5092
+          },
+          "1": {
+            "pixel_count": 69128,
+            "fraction": 2.6926
+          },
+          "2": {
+            "pixel_count": 8529,
+            "fraction": 0.3322
+          },
+          "3": {
+            "pixel_count": 28141,
+            "fraction": 1.0961
+          }
+        }
+      },
+      "jrc_validation": {
+        "jrc_available": true,
+        "scale_m": 30,
+        "all_water_tp": 10265,
+        "all_water_fp": 315,
+        "all_water_fn": 890,
+        "all_water_tn": 4430,
+        "all_water_oa": 0.9242,
+        "all_water_precision": 0.9702,
+        "all_water_recall": 0.9202,
+        "all_water_f1": 0.9446,
+        "all_water_kappa": 0.8251,
+        "all_water_iou": 0.8949,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 11155,
+        "true_negative": 4746,
+        "overall_accuracy": 0.2985,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "kappa": 0.0,
+        "iou": 0.0,
+        "ponds_detected": false
+      },
+      "assets": {
+        "rgb": "../outputs/images/rgb_2017.png",
+        "detection": "../outputs/images/detection_2017.png",
+        "ground_truth": "../outputs/images/ground_truth_2017.png",
+        "stage": "../outputs/images/stage_2017.png"
+      }
+    },
+    {
+      "date": "2020-01-15",
+      "year": 2020,
+      "gt_validation": {
+        "available": true,
+        "buffer_m": 60,
+        "gt_total": 10,
+        "gt_matched": 0,
+        "det_total": 2994,
+        "det_matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0
+      },
+      "gmw_validation": {
+        "gmw_available": true,
+        "target_year": 2020,
+        "scale_m": 30,
+        "true_positive": 22273,
+        "false_positive": 0,
+        "false_negative": 3694,
+        "true_negative": 0,
+        "total_pixels": 25967,
+        "overall_accuracy": 0.8577,
+        "precision": 1.0,
+        "recall": 0.8577,
+        "f1_score": 0.9234,
+        "kappa": 0.0,
+        "iou": 0.8577,
+        "quantity_disagreement": 0.1423,
+        "allocation_disagreement": 0.0,
+        "producers_accuracy": 0.8577,
+        "users_accuracy": 1.0,
+        "our_mangrove_ha": 2004.57,
+        "gmw_mangrove_ha": 2337.03,
+        "stage_distribution": {
+          "0": 13007.345098039215,
+          "1": 64291.83921568627,
+          "2": 7680.584313725491,
+          "3": 30774.972549019607,
+          "4": 3117.658823529412
+        },
+        "per_stage_metrics": {
+          "0": {
+            "pixel_count": 13007,
+            "fraction": 0.5009
+          },
+          "1": {
+            "pixel_count": 64291,
+            "fraction": 2.4759
+          },
+          "2": {
+            "pixel_count": 7680,
+            "fraction": 0.2958
+          },
+          "3": {
+            "pixel_count": 30774,
+            "fraction": 1.1851
+          },
+          "4": {
+            "pixel_count": 3117,
+            "fraction": 0.12
+          }
+        }
+      },
+      "jrc_validation": {
+        "jrc_available": false,
+        "reason": "not_run"
+      },
+      "assets": {
+        "rgb": "../outputs/images/rgb_2020.png",
+        "detection": "../outputs/images/detection_2020.png",
+        "ground_truth": "../outputs/images/ground_truth_2020.png",
+        "stage": "../outputs/images/stage_2020.png"
+      }
+    },
+    {
+      "date": "2025-01-15",
+      "year": 2025,
+      "gt_validation": {
+        "available": true,
+        "buffer_m": 60,
+        "gt_total": 10,
+        "gt_matched": 0,
+        "det_total": 2995,
+        "det_matched": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0
+      },
+      "gmw_validation": {
+        "gmw_available": false,
+        "reason": "not_run"
+      },
+      "jrc_validation": {
+        "jrc_available": false,
+        "reason": "not_run"
+      },
+      "assets": {
+        "rgb": "../outputs/images/rgb_2025.png",
+        "detection": "../outputs/images/detection_2025.png",
+        "ground_truth": "../outputs/images/ground_truth_2025.png",
+        "stage": "../outputs/images/stage_2025.png"
+      }
+    },
+    {
+      "date": "2026-01-15",
+      "year": 2026,
+      "gt_validation": {
+        "available": false,
+        "reason": "not_run"
+      },
+      "gmw_validation": {
+        "gmw_available": false,
+        "error": "User memory limit exceeded."
+      },
+      "jrc_validation": {
+        "jrc_available": false,
+        "error": "User memory limit exceeded."
+      },
+      "assets": {
+        "rgb": null,
+        "detection": null,
+        "ground_truth": null,
+        "stage": null
+      }
+    }
+  ],
+  "comparison_panels": [],
+  "feature_audit": {
+    "total_features": 62,
+    "pixel_classifier_features": [
+      "awei",
+      "ccdc_break",
+      "ccdc_break_recency_years",
+      "ccdc_change_prob",
+      "ccdc_mndwi_break_magnitude",
+      "ccdc_ndvi_break_magnitude",
+      "ccdc_post_mndwi_slope",
+      "ccdc_post_ndvi_slope",
+      "ccdc_pre_mndwi_slope",
+      "ccdc_pre_ndvi_slope",
+      "ccdc_recent_break",
+      "ccdc_recovery_direction",
+      "cmri",
+      "cwi",
+      "edge_density",
+      "evi",
+      "gndvi",
+      "hydro_connectivity",
+      "jrc_change",
+      "jrc_occurrence",
+      "jrc_seasonality",
+      "low_elevation_mask",
+      "mmri",
+      "mndwi",
+      "ndbi",
+      "ndci",
+      "ndmi",
+      "ndti",
+      "ndvi",
+      "ndvi_cv",
+      "ndvi_trend_slope",
+      "ndwi",
+      "rvi",
+      "sar_seasonality",
+      "sar_water_persistence",
+      "savi",
+      "seasonal_water_entropy",
+      "slope",
+      "tidal_exposure_proxy",
+      "turbidity_proxy",
+      "twi_proxy",
+      "vegetation_fraction",
+      "vv_homogeneity",
+      "vv_temporal_mean",
+      "vv_temporal_std",
+      "water_fraction",
+      "water_persistence",
+      "water_transition_frequency"
+    ],
+    "object_reduction_features": [
+      "awei",
+      "ccdc_break",
+      "ccdc_break_recency_years",
+      "ccdc_change_prob",
+      "ccdc_mndwi_break_magnitude",
+      "ccdc_ndvi_break_magnitude",
+      "ccdc_post_mndwi_slope",
+      "ccdc_post_ndvi_slope",
+      "ccdc_pre_mndwi_slope",
+      "ccdc_pre_ndvi_slope",
+      "ccdc_recent_break",
+      "ccdc_recovery_direction",
+      "cmri",
+      "cwi",
+      "evi",
+      "gndvi",
+      "hydro_connectivity",
+      "jrc_occurrence",
+      "jrc_seasonality",
+      "low_elevation_mask",
+      "mmri",
+      "mndwi",
+      "mndwi_amplitude",
+      "mndwi_iqr",
+      "ndbi",
+      "ndci",
+      "ndti",
+      "ndvi",
+      "ndvi_amplitude",
+      "ndvi_cv",
+      "ndvi_iqr",
+      "ndvi_trend_slope",
+      "ndwi",
+      "rvi",
+      "sar_seasonality",
+      "sar_water_entropy",
+      "sar_water_persistence",
+      "savi",
+      "seasonal_water_entropy",
+      "slope",
+      "tidal_exposure_proxy",
+      "turbidity_proxy",
+      "vegetation_fraction",
+      "vv_homogeneity",
+      "vv_mean",
+      "vv_temporal_iqr",
+      "vv_temporal_std",
+      "vv_texture",
+      "water_fraction",
+      "water_persistence",
+      "water_transition_frequency"
+    ],
+    "object_classifier_features": [
+      "awei",
+      "ccdc_break",
+      "ccdc_break_recency_years",
+      "ccdc_mndwi_break_magnitude",
+      "ccdc_ndvi_break_magnitude",
+      "ccdc_recent_break",
+      "ccdc_recovery_direction",
+      "cmri",
+      "cwi",
+      "edge_density",
+      "evi",
+      "gndvi",
+      "hydro_connectivity",
+      "jrc_occurrence",
+      "jrc_seasonality",
+      "low_elevation_mask",
+      "mmri",
+      "mndwi",
+      "ndbi",
+      "ndci",
+      "ndti",
+      "ndvi",
+      "ndvi_cv",
+      "ndvi_trend_slope",
+      "ndwi",
+      "rvi",
+      "sar_seasonality",
+      "sar_water_entropy",
+      "sar_water_persistence",
+      "savi",
+      "seasonal_water_entropy",
+      "slope",
+      "tidal_exposure_proxy",
+      "turbidity_proxy",
+      "vegetation_fraction",
+      "vv_homogeneity",
+      "vv_mean",
+      "vv_temporal_std",
+      "vv_texture",
+      "water_fraction",
+      "water_persistence",
+      "water_transition_frequency"
+    ],
+    "active_features": [
+      "awei",
+      "ccdc_break",
+      "ccdc_break_recency_years",
+      "ccdc_change_prob",
+      "ccdc_mndwi_break_magnitude",
+      "ccdc_ndvi_break_magnitude",
+      "ccdc_post_mndwi_slope",
+      "ccdc_post_ndvi_slope",
+      "ccdc_pre_mndwi_slope",
+      "ccdc_pre_ndvi_slope",
+      "ccdc_recent_break",
+      "ccdc_recovery_direction",
+      "cmri",
+      "cwi",
+      "edge_density",
+      "evi",
+      "gndvi",
+      "hydro_connectivity",
+      "jrc_change",
+      "jrc_occurrence",
+      "jrc_seasonality",
+      "low_elevation_mask",
+      "mmri",
+      "mndwi",
+      "mndwi_amplitude",
+      "mndwi_iqr",
+      "ndbi",
+      "ndci",
+      "ndmi",
+      "ndti",
+      "ndvi",
+      "ndvi_amplitude",
+      "ndvi_cv",
+      "ndvi_iqr",
+      "ndvi_trend_slope",
+      "ndwi",
+      "rvi",
+      "sar_seasonality",
+      "sar_water_entropy",
+      "sar_water_persistence",
+      "savi",
+      "seasonal_water_entropy",
+      "slope",
+      "tidal_exposure_proxy",
+      "turbidity_proxy",
+      "twi_proxy",
+      "vegetation_fraction",
+      "vv_homogeneity",
+      "vv_mean",
+      "vv_temporal_iqr",
+      "vv_temporal_mean",
+      "vv_temporal_std",
+      "vv_texture",
+      "water_fraction",
+      "water_persistence",
+      "water_transition_frequency"
+    ],
+    "unused_features": [
+      "soil_fraction",
+      "unmixing_rmse",
+      "vh_mean",
+      "vh_temporal_mean",
+      "vh_vv_ratio_mean",
+      "vv_vh_ratio"
+    ]
+  },
+  "confusion_matrix": {
+    "available": false,
+    "note": "Manual reference points not yet supplied"
+  }
+}

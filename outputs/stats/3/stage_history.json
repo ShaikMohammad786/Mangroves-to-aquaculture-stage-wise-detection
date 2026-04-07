@@ -1,0 +1,292 @@
+{
+  "aoi": [
+    {
+      "date": "1990-01-15",
+      "stage": 1,
+      "stage_name": "S1 Dense Mangrove",
+      "validation_score": 0.634,
+      "confidence": 0.544,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.885,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.885,
+        "2": 0.09,
+        "3": 0.025,
+        "4": 0.0,
+        "5": 0.0
+      }
+    },
+    {
+      "date": "1990-01-15",
+      "stage": 1,
+      "stage_name": "S1 Dense Mangrove",
+      "validation_score": 0.634,
+      "confidence": 0.544,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.885,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.885,
+        "2": 0.09,
+        "3": 0.025,
+        "4": 0.0,
+        "5": 0.0
+      }
+    },
+    {
+      "date": "1995-01-15",
+      "stage": 1,
+      "stage_name": "S1 Dense Mangrove",
+      "validation_score": 0.632,
+      "confidence": 0.539,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.997,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.778,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.778,
+        "2": 0.156,
+        "3": 0.066,
+        "4": 0.0,
+        "5": 0.0
+      }
+    },
+    {
+      "date": "2000-01-15",
+      "stage": 1,
+      "stage_name": "S1 Dense Mangrove",
+      "validation_score": 0.637,
+      "confidence": 0.562,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.997,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.718,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.718,
+        "2": 0.177,
+        "3": 0.105,
+        "4": 0.0,
+        "5": 0.0
+      }
+    },
+    {
+      "date": "2005-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.632,
+      "confidence": 0.302,
+      "polygon_count": 95,
+      "scores": {
+        "mangrove_score": 0.997,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.48,
+      "uncertain": true,
+      "uncertainty_reason": "low stage probability; low confidence",
+      "stage_probabilities": {
+        "1": 0.035,
+        "2": 0.2823,
+        "3": 0.0,
+        "4": 0.2022,
+        "5": 0.4805
+      }
+    },
+    {
+      "date": "2010-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.633,
+      "confidence": 0.26,
+      "polygon_count": 93,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.75,
+      "uncertain": true,
+      "uncertainty_reason": "low confidence",
+      "stage_probabilities": {
+        "1": 0.004,
+        "2": 0.1702,
+        "3": 0.004,
+        "4": 0.0721,
+        "5": 0.7497
+      }
+    },
+    {
+      "date": "2015-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.271,
+      "confidence": 0.271,
+      "polygon_count": 78,
+      "scores": {
+        "mangrove_score": 0.5,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.67,
+      "uncertain": true,
+      "uncertainty_reason": "low confidence; weak validation support",
+      "stage_probabilities": {
+        "1": 0.014,
+        "2": 0.2122,
+        "3": 0.0,
+        "4": 0.1041,
+        "5": 0.6697
+      }
+    },
+    {
+      "date": "2017-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.5,
+      "confidence": 0.5,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.5,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.2,
+      "uncertain": true,
+      "uncertainty_reason": "low stage probability; ambiguous with S2",
+      "stage_probabilities": {
+        "1": 0.2,
+        "2": 0.2,
+        "3": 0.2,
+        "4": 0.2,
+        "5": 0.2
+      }
+    },
+    {
+      "date": "1989-01-15",
+      "stage": 1,
+      "stage_name": "S1 Dense Mangrove",
+      "validation_score": 0.631,
+      "confidence": 0.533,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.861,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.8611,
+        "2": 0.1069,
+        "3": 0.032,
+        "4": 0.0,
+        "5": 0.0
+      }
+    },
+    {
+      "date": "2015-01-15",
+      "stage": 2,
+      "stage_name": "S2 Degradation",
+      "validation_score": 0.651,
+      "confidence": 0.292,
+      "polygon_count": 67,
+      "scores": {
+        "mangrove_score": 0.993,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.624
+      },
+      "stage_probability": 0.232,
+      "uncertain": true,
+      "uncertainty_reason": "low stage probability; ambiguous with S4; low confidence",
+      "stage_probabilities": {
+        "1": 0.015,
+        "2": 0.232,
+        "3": 0.0,
+        "4": 0.361,
+        "5": 0.392
+      }
+    },
+    {
+      "date": "2018-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.653,
+      "confidence": 0.467,
+      "polygon_count": 2975,
+      "scores": {
+        "mangrove_score": 0.987,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.666
+      },
+      "stage_probability": 0.91,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0901,
+        "5": 0.9099
+      }
+    },
+    {
+      "date": "2026-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.635,
+      "confidence": 0.572,
+      "polygon_count": 3000,
+      "scores": {
+        "mangrove_score": 0.986,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.98,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.02,
+        "5": 0.98
+      }
+    }
+  ]
+}

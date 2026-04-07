@@ -1,0 +1,328 @@
+[LOG] Terminal output being saved to: M:\DIP\outputs\terminal_logs\terminal_20260401_003847.log
+[INIT] Google Earth Engine initialized
+======================================================================
+  MANGROVE TO AQUACULTURE TRANSITION DETECTION
+  AOI: Coringa Conversion Hotspot
+  Bounds: 82.22–82.29°E, 16.6–16.7°N
+  Mode: HISTORICAL
+======================================================================
+[M0] AOI initialized: Coringa Conversion Hotspot
+     Bounds: [82.22, 16.6, 82.29, 16.7]
+     CRS: EPSG:32644, Resolution: 10m
+     Max elevation mask: 10m
+[M0] AOI exported to M:\DIP\outputs\aoi.geojson
+
+============================================================
+[M1] DATA ACQUISITION
+============================================================
+[M1] Landsat 5 collection loaded
+[M1] Landsat 7 collection loaded
+[M1] HLS L30 (Landsat) collection loaded
+[M1] HLS S30 (Sentinel-2) collection loaded
+[M1] Sentinel-2 SR Harmonized collection loaded
+[M1] Sentinel-1 collection loaded
+[M1] JRC Global Surface Water loaded
+[M1] JRC Monthly collection loaded
+[M1] Copernicus GLO30 DEM loaded
+[M1] Mangrove Watch collection loaded
+[M1] SoilGrids loaded
+
+[STREAM] Building chronological image stream...
+ccdc applied
+  [2016] HLS L30: 28 images -> stream (composite ready)
+ccdc applied
+  [2019] Sentinel-2 SR: 38 images -> stream (composite ready)
+ccdc applied
+  [2023] Sentinel-2 SR: 46 images -> stream (composite ready)
+[STREAM] 3 images in chronological stream
+2026-04-01 00:38:59,724 [PIPELINE] Starting stream processing: mode=historical, 3 epoch(s)
+[M15] GMW conversion returned 0 polygons, falling back to literature sites
+[M15] Using literature-based fallback ground truth (10 sites)
+
+======================================================================
+  STREAM PROCESSING (OBJECT-BASED TRACKING)
+======================================================================
+
+[1/3] 2016-01-15 (HLS L30)
+  [SAR] Applying tidal normalization (water fraction filtering)...
+  [SAR] Applying tidal normalization (water fraction filtering)...
+2026-04-01 00:39:07,476 [PIPELINE]   [2016] Feature stack prepared
+  Thresholds prepared at 30 m
+  Pixel stage graph built
+2026-04-01 00:39:07,549 [PIPELINE]   [2016] River mask accumulated for temporal persistence
+  Pixel summary: dominant S1 from raster
+2026-04-01 00:39:25,349 [PIPELINE]   [2016] RIVER MASK DEBUG: 13085 pixels wiped as river (S0) = 11.0% of scene
+  RIVER MASK: 13085 pixels (11.0%) classified as river (stage 0)
+2026-04-01 00:39:25,349 [PIPELINE]   [2016] Stage distribution: {1: 78.6, 2: 3.7, 3: 17.7} (total=105786, river_S0=13085)
+2026-04-01 00:39:25,350 [PIPELINE]     S1: 78.6%
+2026-04-01 00:39:25,350 [PIPELINE]     S2: 3.7%
+2026-04-01 00:39:25,351 [PIPELINE]     S3: 17.7%
+2026-04-01 00:39:25,352 [PIPELINE]   [2016] Resolution: sensor=hls_l30, summary_scale=30m, target_scale=10m
+  Candidate extraction queued at 30 m across 1 tile(s)
+  Reducing object features at 30 m (max 3000 candidates)...
+2026-04-01 00:41:22,066 [PIPELINE] [2016] Extracted 115 candidate ponds in 99.7s
+  Extracted 115 candidate ponds in 99.7s.
+[M10] Saved: stage_2016.png
+2026-04-01 00:41:48,089 [EXPORT]   Saved stage_2016.png (33,917 bytes)
+[M10] Saved: rgb_2016.png
+2026-04-01 00:42:00,595 [EXPORT]   Saved rgb_2016.png (333,240 bytes)
+[M10] Saved: ndvi_2016.png
+2026-04-01 00:42:18,315 [EXPORT]   Saved ndvi_2016.png (254,584 bytes)
+[M10] Saved: mndwi_2016.png
+2026-04-01 00:42:29,560 [EXPORT]   Saved mndwi_2016.png (261,274 bytes)
+[M10] Saved: ndwi_2016.png
+2026-04-01 00:42:47,304 [EXPORT]   Saved ndwi_2016.png (112,989 bytes)
+[M10] Saved: savi_2016.png
+2026-04-01 00:43:03,404 [EXPORT]   Saved savi_2016.png (12,149 bytes)
+[M10] Saved: ndbi_2016.png
+2026-04-01 00:43:20,038 [EXPORT]   Saved ndbi_2016.png (228,532 bytes)
+[M10] Saved: awei_2016.png
+2026-04-01 00:43:35,161 [EXPORT]   Saved awei_2016.png (12,143 bytes)
+[M10] Saved: sar_2016.png
+2026-04-01 00:43:42,207 [EXPORT]   Saved sar_2016.png (405,274 bytes)
+[M10] Saved: rvi_2016.png
+2026-04-01 00:43:56,391 [EXPORT]   Saved rvi_2016.png (505,224 bytes)
+[M10] Saved: stage_polygons_2016.png
+2026-04-01 00:44:00,429 [EXPORT]   Saved stage_polygons_2016.png (11,708 bytes)
+2026-04-01 00:44:00,429 [PIPELINE] [2016] Exported polygon-only thumbnail: polygons_2016.png (47 polygons)
+[M10] Cached: jrc_static.png
+[M10] Cached: glo30_static.png
+2026-04-01 00:44:00,444 [PIPELINE] [2016] Thumbnail exports completed
+2026-04-01 00:44:13,387 [PIPELINE]   [GT] recall=0.0 matched=0/10
+  [GMW] Running mangrove accuracy comparison (30m)...
+
+────────────────────────────────────────────────────────────
+  MANGROVE ACCURACY ASSESSMENT (vs Global Mangrove Watch)
+  Year: 2016  |  Scale: 30m  |  Ref: Bunting et al. 2018
+────────────────────────────────────────────────────────────
+
+  ┌──────────────────────────────────────────────────────┐
+  │           Mangrove Confusion Matrix (2016)           │
+  ├──────────────────────────────────────────────────────┤
+  │                     │ Ref   Mangrove │ Ref    Non-Mng │
+  ├──────────────────────────────────────────────────────┤
+  │ Det      Mangrove │ TP =     22,820 │ FP =          0 │
+  │ Det       Non-Mng │ FN =      2,804 │ TN =          0 │
+  └──────────────────────────────────────────────────────┘
+  Total pixels: 25,624
+
+  ── Classification Metrics ──
+    Overall Accuracy (OA)     : 0.8906  (89.06%)
+    Precision (User's Acc.)    : 1.0000  (100.00%)
+    Recall (Producer's Acc.)   : 0.8906  (89.06%)
+    F1 Score                  : 0.9421  (94.21%)
+    Cohen's Kappa             : 0.0000
+    IoU (Jaccard Index)        : 0.8906
+    Quantity Disagreement      : 0.1094  (Pontius & Millones 2011)
+    Allocation Disagreement    : 0.0000  (Pontius & Millones 2011)
+    ⚠ Class imbalance: 100.0% positive — Kappa deflated
+      (Foody 2020: Use F1 + IoU for imbalanced data)
+
+  ── Area Statistics ──
+    Our Mangrove (S1)         : 22,820 px = 2053.8 ha
+    GMW Reference Mangrove    : 25,624 px = 2306.2 ha
+    Overlap (TP)              : 22,820 px = 2053.8 ha
+    Commission Error (FP)     : 0 px = 0.0 ha
+    Omission Error (FN)       : 2,804 px = 252.4 ha
+
+  ── Per-Stage Pixel Distribution ──
+    S0 River/Water (S0)         █████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░  51.1% (13,085 px, 1177.6 ha)
+    S1 Dense Mangrove (S1)      ██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ 324.4% (83,113 px, 7480.2 ha)
+    S2 Degraded Mangrove (S2)   ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  15.3% (3,918 px, 352.6 ha)
+    S3 Cleared Land (S3)        ████████████████████████████████████░░░░░░░░░░░░░░  73.2% (18,755 px, 1688.0 ha)
+────────────────────────────────────────────────────────────
+2026-04-01 00:44:44,403 [ACCURACY] GMW (year=2016): OA=89.06%, F1=94.21%, Kappa=0.0000, IoU=0.8906, P=100.00%, R=89.06%
+2026-04-01 00:44:44,404 [PIPELINE]   [GMW] year=2016 OA=89.06% F1=94.21% Kappa=0.0000
+  [JRC] Running water detection accuracy (30m)...
+
+────────────────────────────────────────────────────────────
+  WATER DETECTION ACCURACY (vs JRC Global Surface Water)
+  Scale: 30m  |  JRC threshold: >50% occurrence
+  Ref: Pekel et al. 2016 (Nature)
+────────────────────────────────────────────────────────────
+
+  ── A. All Water (S0 rivers + S4/S5 ponds) vs JRC ──
+
+  ┌──────────────────────────────────────────────────────┐
+  │                   All Water vs JRC                   │
+  ├──────────────────────────────────────────────────────┤
+  │                     │ Ref      Water │ Ref       Land │
+  ├──────────────────────────────────────────────────────┤
+  │ Det         Water │ TP =     10,268 │ FP =        324 │
+  │ Det          Land │ FN =        886 │ TN =      4,421 │
+  └──────────────────────────────────────────────────────┘
+  Total pixels: 15,899
+    OA=92.39%  P=96.94%  R=92.06%  F1=94.44%
+    Kappa=0.8242  IoU=0.8946
+    Our water: 10,592 px (953.3 ha)
+    JRC water: 11,154 px (1003.9 ha)
+
+  ── B. Aquaculture Ponds (S4+S5): NONE DETECTED ──
+    No S4/S5 pixels in this epoch (pre-conversion baseline expected)
+────────────────────────────────────────────────────────────
+2026-04-01 00:45:09,938 [ACCURACY] JRC All-Water: OA=92.39%, F1=94.44%, Kappa=0.8242, IoU=0.8946
+  Distributed Summary (Among Ponds): Dominant S5 | Conf: 0.289 | Ponds: 71 | Alerts: 0
+  [VALIDATE] Computing multi-evidence scores (30m)...
+  [VALIDATE] Fetching scores from GEE...
+  [VALIDATE] val=0.660 mangrove=0.999 water=0.500
+
+[2/3] 2019-01-15 (Sentinel-2 SR)
+  [SAR] Applying tidal normalization (water fraction filtering)...
+  [SAR] Applying tidal normalization (water fraction filtering)...
+2026-04-01 00:45:25,336 [PIPELINE]   [2019] Feature stack prepared
+  Thresholds prepared at 30 m
+  Pixel stage graph built
+2026-04-01 00:45:25,365 [PIPELINE]   [2019] River mask accumulated for temporal persistence
+  Pixel summary: dominant S1 from raster
+2026-04-01 00:46:48,637 [PIPELINE]   [2019] RIVER MASK DEBUG: 28086 pixels wiped as river (S0) = 10.5% of scene
+  RIVER MASK: 28086 pixels (10.5%) classified as river (stage 0)
+2026-04-01 00:46:48,637 [PIPELINE]   [2019] Stage distribution: {1: 67.0, 2: 6.7, 3: 25.1, 4: 1.2} (total=239449, river_S0=28086)
+2026-04-01 00:46:48,637 [PIPELINE]     S1: 67.0%
+2026-04-01 00:46:48,638 [PIPELINE]     S2: 6.7%
+2026-04-01 00:46:48,638 [PIPELINE]     S3: 25.1%
+2026-04-01 00:46:48,638 [PIPELINE]     S4: 1.2%
+2026-04-01 00:46:48,638 [PIPELINE]   [2019] Resolution: sensor=sentinel2_sr, summary_scale=20m, target_scale=10m
+  Candidate extraction queued at 20 m across 1 tile(s)
+  Reducing object features at 20 m (max 5000 candidates)...
+2026-04-01 00:50:42,916 [googleapiclient.http] Sleeping 0.36 seconds before retry 1 of 5 for request: POST https://earthengine.googleapis.com/v1/projects/claude-491607/value:compute?prettyPrint=false&alt=json, after ("Connection broken: ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)", ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-01 00:50:49,975 [googleapiclient.http] Sleeping 0.35 seconds before retry 2 of 5 for request: POST https://earthengine.googleapis.com/v1/projects/claude-491607/value:compute?prettyPrint=false&alt=json, after 503
+  [TIMEOUT] 2019 object reduction tile 1: GEE hung for 300s (attempt 1/4)
+2026-04-01 00:53:58,101 [PIPELINE] [2019] Extracted 3000 candidate ponds in 382.1s
+  Extracted 3000 candidate ponds in 382.1s.
+  [ALERT] Pond P_93700F confirmed stage transition to S5
+[M10] Saved: stage_2019.png
+2026-04-01 00:56:22,264 [EXPORT]   Saved stage_2019.png (58,637 bytes)
+[M10] Saved: rgb_2019.png
+2026-04-01 00:56:44,507 [EXPORT]   Saved rgb_2019.png (2,015,239 bytes)
+[M10] Saved: ndvi_2019.png
+2026-04-01 00:57:29,203 [EXPORT]   Saved ndvi_2019.png (809,376 bytes)
+[M10] Saved: mndwi_2019.png
+2026-04-01 00:57:56,787 [EXPORT]   Saved mndwi_2019.png (824,179 bytes)
+[M10] Saved: ndwi_2019.png
+2026-04-01 00:58:25,103 [EXPORT]   Saved ndwi_2019.png (404,328 bytes)
+[M10] Saved: savi_2019.png
+2026-04-01 00:58:59,788 [EXPORT]   Saved savi_2019.png (702,840 bytes)
+[M10] Saved: ndbi_2019.png
+2026-04-01 00:59:37,203 [EXPORT]   Saved ndbi_2019.png (770,113 bytes)
+[M10] Saved: awei_2019.png
+2026-04-01 01:00:05,940 [EXPORT]   Saved awei_2019.png (685,623 bytes)
+[M10] Saved: sar_2019.png
+2026-04-01 01:00:15,008 [EXPORT]   Saved sar_2019.png (405,377 bytes)
+[M10] Saved: rvi_2019.png
+2026-04-01 01:00:42,069 [EXPORT]   Saved rvi_2019.png (475,557 bytes)
+[M10] Saved: stage_polygons_2019.png
+2026-04-01 01:01:07,483 [EXPORT]   Saved stage_polygons_2019.png (30,434 bytes)
+2026-04-01 01:01:07,483 [PIPELINE] [2019] Exported polygon-only thumbnail: polygons_2019.png (2948 polygons)
+[M10] JRC already exported (static — skipping)
+[M10] GLO30 DEM already exported (static — skipping)
+2026-04-01 01:01:07,484 [PIPELINE] [2019] Thumbnail exports completed
+2026-04-01 01:02:49,187 [PIPELINE]   [GT] recall=0.0 matched=0/10
+  [GMW] Running mangrove accuracy comparison (30m)...
+
+────────────────────────────────────────────────────────────
+  MANGROVE ACCURACY ASSESSMENT (vs Global Mangrove Watch)
+  Year: 2019  |  Scale: 30m  |  Ref: Bunting et al. 2018
+────────────────────────────────────────────────────────────
+
+  ┌──────────────────────────────────────────────────────┐
+  │           Mangrove Confusion Matrix (2019)           │
+  ├──────────────────────────────────────────────────────┤
+  │                     │ Ref   Mangrove │ Ref    Non-Mng │
+  ├──────────────────────────────────────────────────────┤
+  │ Det      Mangrove │ TP =     22,389 │ FP =          0 │
+  │ Det       Non-Mng │ FN =      3,694 │ TN =          0 │
+  └──────────────────────────────────────────────────────┘
+  Total pixels: 26,083
+
+  ── Classification Metrics ──
+    Overall Accuracy (OA)     : 0.8584  (85.84%)
+    Precision (User's Acc.)    : 1.0000  (100.00%)
+    Recall (Producer's Acc.)   : 0.8584  (85.84%)
+    F1 Score                  : 0.9238  (92.38%)
+    Cohen's Kappa             : 0.0000
+    IoU (Jaccard Index)        : 0.8584
+    Quantity Disagreement      : 0.1416  (Pontius & Millones 2011)
+    Allocation Disagreement    : 0.0000  (Pontius & Millones 2011)
+    ⚠ Class imbalance: 100.0% positive — Kappa deflated
+      (Foody 2020: Use F1 + IoU for imbalanced data)
+
+  ── Area Statistics ──
+    Our Mangrove (S1)         : 22,389 px = 2015.0 ha
+    GMW Reference Mangrove    : 26,083 px = 2347.5 ha
+    Overlap (TP)              : 22,389 px = 2015.0 ha
+    Commission Error (FP)     : 0 px = 0.0 ha
+    Omission Error (FN)       : 3,694 px = 332.5 ha
+
+  ── Per-Stage Pixel Distribution ──
+    S0 River/Water (S0)         ████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░  49.4% (12,880 px, 1159.2 ha)
+    S1 Dense Mangrove (S1)      ███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ 271.2% (70,743 px, 6366.9 ha)
+    S2 Degraded Mangrove (S2)   █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  27.8% (7,247 px, 652.2 ha)
+    S3 Cleared Land (S3)        ███████████████████████████████████████████████████ 102.5% (26,737 px, 2406.3 ha)
+    S4 New Aquaculture (S4)     ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   4.8% (1,264 px, 113.8 ha)
+────────────────────────────────────────────────────────────
+2026-04-01 01:04:04,254 [ACCURACY] GMW (year=2019): OA=85.84%, F1=92.38%, Kappa=0.0000, IoU=0.8584, P=100.00%, R=85.84%
+2026-04-01 01:04:04,255 [PIPELINE]   [GMW] year=2019 OA=85.84% F1=92.38% Kappa=0.0000
+  [JRC] Running water detection accuracy (30m)...
+
+────────────────────────────────────────────────────────────
+  WATER DETECTION ACCURACY (vs JRC Global Surface Water)
+  Scale: 30m  |  JRC threshold: >50% occurrence
+  Ref: Pekel et al. 2016 (Nature)
+────────────────────────────────────────────────────────────
+
+  ── A. All Water (S0 rivers + S4/S5 ponds) vs JRC ──
+
+  ┌──────────────────────────────────────────────────────┐
+  │                   All Water vs JRC                   │
+  ├──────────────────────────────────────────────────────┤
+  │                     │ Ref      Water │ Ref       Land │
+  ├──────────────────────────────────────────────────────┤
+  │ Det         Water │ TP =     10,279 │ FP =        533 │
+  │ Det          Land │ FN =        875 │ TN =      4,212 │
+  └──────────────────────────────────────────────────────┘
+  Total pixels: 15,899
+    OA=91.14%  P=95.07%  R=92.16%  F1=93.59%
+    Kappa=0.7928  IoU=0.8795
+    Our water: 10,812 px (973.1 ha)
+    JRC water: 11,154 px (1003.9 ha)
+
+  ── B. Aquaculture Ponds (S4+S5 only) vs JRC ──
+
+  ┌──────────────────────────────────────────────────────┐
+  │                  Aquaculture vs JRC                  │
+  ├──────────────────────────────────────────────────────┤
+  │                     │ Ref       Pond │ Ref   Non-Pond │
+  ├──────────────────────────────────────────────────────┤
+  │ Det          Pond │ TP =         13 │ FP =        236 │
+  │ Det      Non-Pond │ FN =     11,142 │ TN =      4,509 │
+  └──────────────────────────────────────────────────────┘
+  Total pixels: 15,900
+    OA=28.44%  P=5.22%  R=0.12%  F1=0.23%
+    Kappa=-0.0293  IoU=0.0011
+────────────────────────────────────────────────────────────
+2026-04-01 01:05:44,299 [ACCURACY] JRC All-Water: OA=91.14%, F1=93.59%, Kappa=0.7928, IoU=0.8795
+2026-04-01 01:05:44,299 [PIPELINE]   [JRC] comparison timed out (90s) for year=2019
+  [JRC] timed out — skipping
+  Distributed Summary (Among Ponds): Dominant S5 | Conf: 0.480 | Ponds: 2990 | Alerts: 1
+  [VALIDATE] Computing multi-evidence scores (30m)...
+  [VALIDATE] Fetching scores from GEE...
+  [VALIDATE] val=0.831 mangrove=0.994 water=0.871
+
+[3/3] 2023-01-15 (Sentinel-2 SR)
+  [SAR] Applying tidal normalization (water fraction filtering)...
+  [SAR] Applying tidal normalization (water fraction filtering)...
+2026-04-01 01:06:25,587 [PIPELINE]   [2023] Feature stack prepared
+  Thresholds prepared at 30 m
+  Pixel stage graph built
+2026-04-01 01:06:25,647 [PIPELINE]   [2023] River mask accumulated for temporal persistence
+  Pixel summary: dominant S1 from raster
+2026-04-01 01:07:47,653 [PIPELINE]   [2023] RIVER MASK DEBUG: 27896 pixels wiped as river (S0) = 10.4% of scene
+  RIVER MASK: 27896 pixels (10.4%) classified as river (stage 0)
+2026-04-01 01:07:47,654 [PIPELINE]   [2023] Stage distribution: {1: 65.3, 2: 6.2, 3: 23.6, 4: 4.9} (total=239639, river_S0=27896)
+2026-04-01 01:07:47,654 [PIPELINE]     S1: 65.3%
+2026-04-01 01:07:47,654 [PIPELINE]     S2: 6.2%
+2026-04-01 01:07:47,654 [PIPELINE]     S3: 23.6%
+2026-04-01 01:07:47,654 [PIPELINE]     S4: 4.9%
+2026-04-01 01:07:47,654 [PIPELINE]   [2023] Resolution: sensor=sentinel2_sr, summary_scale=20m, target_scale=10m
+  Candidate extraction queued at 20 m across 1 tile(s)
+  Reducing object features at 20 m (max 5000 candidates)...

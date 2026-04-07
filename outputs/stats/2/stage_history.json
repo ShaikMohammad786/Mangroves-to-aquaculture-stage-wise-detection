@@ -1,0 +1,148 @@
+{
+  "aoi": [
+    {
+      "date": "2013-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.636,
+      "confidence": 0.274,
+      "polygon_count": 103,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.629,
+      "uncertain": true,
+      "uncertainty_reason": "low confidence",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.196,
+        "3": 0.0,
+        "4": 0.175,
+        "5": 0.629
+      }
+    },
+    {
+      "date": "2016-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.66,
+      "confidence": 0.289,
+      "polygon_count": 71,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.683
+      },
+      "stage_probability": 0.784,
+      "uncertain": true,
+      "uncertainty_reason": "low confidence",
+      "stage_probabilities": {
+        "1": 0.028,
+        "2": 0.176,
+        "3": 0.0,
+        "4": 0.012,
+        "5": 0.784
+      }
+    },
+    {
+      "date": "2019-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.831,
+      "confidence": 0.48,
+      "polygon_count": 2990,
+      "scores": {
+        "mangrove_score": 0.994,
+        "water_score": 0.871,
+        "elevation_score": 1.0,
+        "sar_score": 0.698
+      },
+      "stage_probability": 0.849,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.1512,
+        "5": 0.8488
+      }
+    },
+    {
+      "date": "2023-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.831,
+      "confidence": 0.522,
+      "polygon_count": 2999,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.86,
+        "elevation_score": 1.0,
+        "sar_score": 0.692
+      },
+      "stage_probability": 0.708,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.292,
+        "5": 0.708
+      }
+    },
+    {
+      "date": "2026-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.798,
+      "confidence": 0.61,
+      "polygon_count": 3000,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.84,
+        "elevation_score": 1.0,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.843,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.157,
+        "5": 0.843
+      }
+    },
+    {
+      "date": "2026-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.638,
+      "confidence": 0.536,
+      "polygon_count": 3000,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.965,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.035,
+        "5": 0.965
+      }
+    }
+  ]
+}

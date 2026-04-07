@@ -1,0 +1,14 @@
+ACCURACY ASSESSMENT SUMMARY
+Generated: 2026-04-01T05:20:21.357359
+AOI: Coringa Conversion Hotspot
+Epochs: 1
+Runtime: 383s
+
+
+--- 2026 (Sentinel-2 SR) ---
+  Stage: S5
+  Confidence: 0.536
+  Validation: 0.638
+  Ponds: 3000
+  GMW: OA=0.8704 F1=0.9307 Kappa=0.0000 IoU=0.8704
+  JRC (all water): OA=0.9203 F1=0.9419 Kappa=0.8153

@@ -1,0 +1,23 @@
+{
+  "site": {
+    "lon": 82.255,
+    "lat": 16.655,
+    "name": "Coringa South Ponds"
+  },
+  "crop_half_size_px": 70,
+  "stages_seen": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "dates_used": [
+    "1989",
+    "1995",
+    "2005",
+    "2015",
+    "2018",
+    "2026"
+  ]
+}

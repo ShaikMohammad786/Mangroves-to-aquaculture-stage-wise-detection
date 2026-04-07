@@ -1,0 +1,109 @@
+2026-04-01 01:06:01,673 [PIPELINE] Starting stream processing: mode=historical, 4 epoch(s)
+2026-04-01 01:06:04,105 [PIPELINE]   [1989] Feature stack prepared
+2026-04-01 01:06:04,135 [PIPELINE]   [1989] River mask accumulated for temporal persistence
+2026-04-01 01:06:26,645 [PIPELINE]   [1989] RIVER MASK DEBUG: 13625 pixels wiped as river (S0) = 11.5% of scene
+2026-04-01 01:06:26,646 [PIPELINE]   [1989] Stage distribution: {1: 86.2, 2: 10.7, 3: 3.2} (total=105246, river_S0=13625)
+2026-04-01 01:06:26,646 [PIPELINE]     S1: 86.2%
+2026-04-01 01:06:26,646 [PIPELINE]     S2: 10.7%
+2026-04-01 01:06:26,647 [PIPELINE]     S3: 3.2%
+2026-04-01 01:06:26,657 [PIPELINE]   [1989] Resolution: sensor=landsat5, summary_scale=30m, target_scale=10m
+2026-04-01 01:07:27,098 [EXPORT]   Saved stage_1989.png (30,292 bytes)
+2026-04-01 01:07:35,913 [EXPORT]   Saved rgb_1989.png (314,183 bytes)
+2026-04-01 01:08:04,783 [EXPORT]   Saved ndvi_1989.png (183,952 bytes)
+2026-04-01 01:08:31,675 [EXPORT]   Saved mndwi_1989.png (160,022 bytes)
+2026-04-01 01:08:55,878 [EXPORT]   Saved ndwi_1989.png (76,906 bytes)
+2026-04-01 01:09:26,083 [EXPORT]   Saved savi_1989.png (194,665 bytes)
+2026-04-01 01:09:51,709 [EXPORT]   Saved ndbi_1989.png (202,339 bytes)
+2026-04-01 01:10:14,745 [EXPORT]   Saved awei_1989.png (199,406 bytes)
+2026-04-01 01:10:14,765 [PIPELINE] [1989] Thumbnail exports completed
+2026-04-01 01:11:00,406 [ACCURACY] GMW (year=1989): OA=81.01%, F1=89.51%, Kappa=0.0000, IoU=0.8101, P=100.00%, R=81.01%
+2026-04-01 01:11:00,406 [PIPELINE]   [GMW] year=1989 OA=81.01% F1=89.51% Kappa=0.0000
+2026-04-01 01:11:36,635 [ACCURACY] JRC All-Water: OA=92.41%, F1=94.44%, Kappa=0.8250, IoU=0.8947
+2026-04-01 01:11:55,435 [PIPELINE]   [2015] Feature stack prepared
+2026-04-01 01:11:55,506 [PIPELINE]   [2015] River mask accumulated for temporal persistence
+2026-04-01 01:12:32,652 [PIPELINE]   [2015] RIVER MASK DEBUG: 12112 pixels wiped as river (S0) = 10.2% of scene
+2026-04-01 01:12:32,653 [PIPELINE]   [2015] Stage distribution: {1: 70.9, 2: 10.1, 3: 19.1} (total=106758, river_S0=12112)
+2026-04-01 01:12:32,653 [PIPELINE]     S1: 70.9%
+2026-04-01 01:12:32,653 [PIPELINE]     S2: 10.1%
+2026-04-01 01:12:32,654 [PIPELINE]     S3: 19.1%
+2026-04-01 01:12:32,654 [PIPELINE]   [2015] Resolution: sensor=hls_l30, summary_scale=30m, target_scale=10m
+2026-04-01 01:15:00,314 [PIPELINE] [2015] Extracted 106 candidate ponds in 113.6s
+2026-04-01 01:15:56,793 [EXPORT]   Saved stage_2015.png (44,333 bytes)
+2026-04-01 01:16:34,951 [EXPORT]   Saved mndwi_2015.png (256,851 bytes)
+2026-04-01 01:17:04,276 [EXPORT]   Saved ndwi_2015.png (108,533 bytes)
+2026-04-01 01:17:34,547 [EXPORT]   Saved ndbi_2015.png (228,447 bytes)
+2026-04-01 01:18:13,971 [EXPORT]   Saved rvi_2015.png (529,754 bytes)
+2026-04-01 01:18:13,976 [PIPELINE] [2015] Exported polygon-only thumbnail: polygons_2015.png (42 polygons)
+2026-04-01 01:18:13,977 [PIPELINE] [2015] Thumbnail exports completed
+2026-04-01 01:18:23,507 [PIPELINE]   [GT] recall=0.0 matched=0/10
+2026-04-01 01:19:26,122 [ACCURACY] GMW (year=2015): OA=81.65%, F1=89.90%, Kappa=0.0000, IoU=0.8165, P=100.00%, R=81.65%
+2026-04-01 01:19:26,122 [PIPELINE]   [GMW] year=2015 OA=81.65% F1=89.90% Kappa=0.0000
+2026-04-01 01:20:49,695 [ACCURACY] JRC All-Water: OA=93.36%, F1=95.10%, Kappa=0.8484, IoU=0.9066
+2026-04-01 01:21:27,882 [PIPELINE]   [2018] Feature stack prepared
+2026-04-01 01:21:27,948 [PIPELINE]   [2018] River mask accumulated for temporal persistence
+2026-04-01 01:22:26,870 [PIPELINE]   [2018] RIVER MASK DEBUG: 26862 pixels wiped as river (S0) = 10.0% of scene
+2026-04-01 01:22:26,871 [PIPELINE]   [2018] Stage distribution: {1: 61.0, 2: 10.8, 3: 28.2} (total=240675, river_S0=26862)
+2026-04-01 01:22:26,872 [PIPELINE]     S1: 61.0%
+2026-04-01 01:22:26,872 [PIPELINE]     S2: 10.8%
+2026-04-01 01:22:26,872 [PIPELINE]     S3: 28.2%
+2026-04-01 01:22:26,873 [PIPELINE]   [2018] Resolution: sensor=sentinel2_sr, summary_scale=20m, target_scale=10m
+2026-04-01 01:27:14,328 [PIPELINE] [2018] Extracted 3000 candidate ponds in 224.6s
+2026-04-01 01:28:54,882 [EXPORT]   Saved stage_2018.png (61,660 bytes)
+2026-04-01 01:29:06,272 [EXPORT]   Saved rgb_2018.png (2,014,428 bytes)
+2026-04-01 01:29:44,366 [EXPORT]   Saved ndvi_2018.png (818,317 bytes)
+2026-04-01 01:30:20,054 [EXPORT]   Saved mndwi_2018.png (834,113 bytes)
+2026-04-01 01:30:52,189 [EXPORT]   Saved ndwi_2018.png (417,735 bytes)
+2026-04-01 01:31:49,628 [EXPORT]   Saved savi_2018.png (693,379 bytes)
+2026-04-01 01:32:44,269 [EXPORT]   Saved ndbi_2018.png (770,170 bytes)
+2026-04-01 01:33:20,445 [EXPORT]   Saved awei_2018.png (692,254 bytes)
+2026-04-01 01:33:26,565 [EXPORT]   Saved sar_2018.png (418,304 bytes)
+2026-04-01 01:34:03,844 [EXPORT]   Saved rvi_2018.png (507,827 bytes)
+2026-04-01 01:34:32,142 [EXPORT]   Saved stage_polygons_2018.png (30,289 bytes)
+2026-04-01 01:34:32,142 [PIPELINE] [2018] Exported polygon-only thumbnail: polygons_2018.png (2906 polygons)
+2026-04-01 01:34:32,143 [PIPELINE] [2018] Thumbnail exports completed
+2026-04-01 01:36:37,086 [PIPELINE]   [GT] recall=0.0 matched=0/10
+2026-04-01 01:37:47,390 [ACCURACY] GMW (year=2018): OA=77.72%, F1=87.46%, Kappa=0.0000, IoU=0.7772, P=100.00%, R=77.72%
+2026-04-01 01:37:47,391 [PIPELINE]   [GMW] year=2018 OA=77.72% F1=87.46% Kappa=0.0000
+2026-04-01 01:39:31,653 [ACCURACY] JRC All-Water: OA=93.47%, F1=95.17%, Kappa=0.8510, IoU=0.9079
+2026-04-01 01:39:31,653 [PIPELINE]   [JRC] comparison timed out (90s) for year=2018
+2026-04-01 01:41:38,302 [PIPELINE]   [2026] Feature stack prepared
+2026-04-01 01:41:38,355 [PIPELINE]   [2026] River mask accumulated for temporal persistence
+2026-04-01 01:42:35,548 [PIPELINE]   [2026] RIVER MASK DEBUG: 26750 pixels wiped as river (S0) = 10.0% of scene
+2026-04-01 01:42:35,553 [PIPELINE]   [2026] Stage distribution: {1: 58.2, 2: 9.9, 3: 31.8} (total=240787, river_S0=26750)
+2026-04-01 01:42:35,554 [PIPELINE]     S1: 58.2%
+2026-04-01 01:42:35,556 [PIPELINE]     S2: 9.9%
+2026-04-01 01:42:35,559 [PIPELINE]     S3: 31.8%
+2026-04-01 01:42:35,560 [PIPELINE]   [2026] Resolution: sensor=sentinel2_sr, summary_scale=20m, target_scale=10m
+2026-04-01 01:47:00,555 [PIPELINE] [2026] Extracted 3000 candidate ponds in 215.5s
+2026-04-01 01:48:31,503 [EXPORT]   Saved stage_2026.png (62,788 bytes)
+2026-04-01 01:48:47,308 [EXPORT]   Saved rgb_2026.png (2,003,062 bytes)
+2026-04-01 01:49:54,551 [EXPORT]   Saved ndvi_2026.png (794,482 bytes)
+2026-04-01 01:51:08,472 [EXPORT] getThumbURL timed out (mndwi_2026.png)
+2026-04-01 01:52:09,621 [EXPORT]   Saved ndwi_2026.png (413,965 bytes)
+2026-04-01 01:53:17,896 [EXPORT]   Saved savi_2026.png (701,951 bytes)
+2026-04-01 01:54:27,748 [EXPORT]   Saved ndbi_2026.png (735,446 bytes)
+2026-04-01 01:55:32,434 [EXPORT]   Saved awei_2026.png (699,577 bytes)
+2026-04-01 01:55:53,094 [EXPORT]   Saved stage_polygons_2026.png (30,803 bytes)
+2026-04-01 01:55:53,094 [PIPELINE] [2026] Exported polygon-only thumbnail: polygons_2026.png (3000 polygons)
+2026-04-01 01:55:53,095 [PIPELINE] [2026] Thumbnail exports completed
+2026-04-01 01:57:21,516 [PIPELINE]   [GT] recall=0.0 matched=0/10
+2026-04-01 01:59:08,517 [ACCURACY] GMW (year=2026): OA=78.08%, F1=87.69%, Kappa=0.0000, IoU=0.7808, P=100.00%, R=78.08%
+2026-04-01 01:59:08,518 [PIPELINE]   [GMW] comparison timed out (90s) for year=2026
+2026-04-01 02:01:07,957 [ACCURACY] JRC All-Water: OA=93.48%, F1=95.18%, Kappa=0.8513, IoU=0.9081
+2026-04-01 02:01:07,958 [PIPELINE]   [JRC] comparison timed out (90s) for year=2026
+2026-04-01 02:02:55,907 [compare] Found 14 stage maps, 9 RGB, 9 NDVI, 7 MNDWI thumbnails
+2026-04-01 02:02:56,148 [compare] Created: 01_rgb_progression.png (1658x480)
+2026-04-01 02:02:56,264 [compare] Created: 02_stage_progression.png (1658x480)
+2026-04-01 02:02:56,376 [compare] Created: 03_feature_evidence.png
+2026-04-01 02:02:56,454 [compare] Created: sidebyside_1989.png
+2026-04-01 02:02:56,541 [compare] Created: sidebyside_1990.png
+2026-04-01 02:02:56,634 [compare] Created: sidebyside_1995.png
+2026-04-01 02:02:56,718 [compare] Created: sidebyside_2000.png
+2026-04-01 02:02:56,792 [compare] Created: sidebyside_2005.png
+2026-04-01 02:02:56,880 [compare] Created: sidebyside_2010.png
+2026-04-01 02:02:56,970 [compare] Created: sidebyside_2015.png
+2026-04-01 02:02:57,080 [compare] Created: sidebyside_2018.png
+2026-04-01 02:02:57,184 [compare] Created: sidebyside_2026.png
+2026-04-01 02:02:57,187 [compare] Skipping ground truth comparison (no ground truth or stage images)
+2026-04-01 02:03:19,681 [compare] Created: 05_verified_transition_region.png
+2026-04-01 02:03:19,683 [compare] All comparison panels saved to M:\MOHAMMAD\DIP\outputs\comparisons

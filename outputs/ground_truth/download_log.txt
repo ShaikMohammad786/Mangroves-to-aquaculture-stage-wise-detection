@@ -1,0 +1,55 @@
+2026-04-01 17:44:21,710 [GT-DL] ============================================================
+2026-04-01 17:44:21,710 [GT-DL] GROUND TRUTH HIGH-RES IMAGE DOWNLOADER
+2026-04-01 17:44:21,710 [GT-DL] AOI: Coringa Conversion Hotspot
+2026-04-01 17:44:21,710 [GT-DL] Bounds: 82.22-82.29E, 16.6-16.7N
+2026-04-01 17:44:21,710 [GT-DL] Output: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth
+2026-04-01 17:44:21,710 [GT-DL] ============================================================
+2026-04-01 17:44:21,710 [GT-DL] 
+--- ESRI World Imagery (Zoom 14) ---
+2026-04-01 17:44:21,711 [GT-DL] [esri] Zoom 14: 30 tiles (11933-11937 x 7420-7425)
+2026-04-01 17:44:21,713 [GT-DL] [esri] Downloaded 30/30 tiles (30 cached, 0 failed)
+2026-04-01 17:44:21,926 [GT-DL] Stitched image saved: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth\esri_z14_Coringa_Conversion_Hotspot.png (1280x1536px)
+2026-04-01 17:44:21,926 [GT-DL] Saved: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth\esri_z14_Coringa_Conversion_Hotspot.png
+2026-04-01 17:44:21,927 [GT-DL] 
+--- ESRI World Imagery (Zoom 16) ---
+2026-04-01 17:44:21,927 [GT-DL] [esri] Zoom 16: 280 tiles (47735-47748 x 29683-29702)
+2026-04-01 17:44:21,936 [GT-DL] [esri] Downloaded 280/280 tiles (280 cached, 0 failed)
+2026-04-01 17:44:23,693 [GT-DL] Stitched image saved: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth\esri_z16_Coringa_Conversion_Hotspot.png (3584x5120px)
+2026-04-01 17:44:23,696 [GT-DL] Saved: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth\esri_z16_Coringa_Conversion_Hotspot.png
+2026-04-01 17:44:23,696 [GT-DL] 
+--- ESRI World Imagery (Zoom 17) ---
+2026-04-01 17:44:23,696 [GT-DL] [esri] Zoom 17: 1014 tiles (95471-95496 x 59367-59405)
+2026-04-01 17:44:28,772 [GT-DL]   [esri] Progress: 79% (800/1014)
+2026-04-01 17:44:40,172 [GT-DL]   [esri] Progress: 81% (825/1014)
+2026-04-01 17:44:51,777 [GT-DL]   [esri] Progress: 84% (850/1014)
+2026-04-01 17:45:04,293 [GT-DL]   [esri] Progress: 86% (875/1014)
+2026-04-01 17:45:18,660 [GT-DL]   [esri] Progress: 89% (900/1014)
+2026-04-01 17:45:31,791 [GT-DL]   [esri] Progress: 91% (925/1014)
+2026-04-01 17:45:44,238 [GT-DL]   [esri] Progress: 94% (950/1014)
+2026-04-01 17:45:55,524 [GT-DL]   [esri] Progress: 96% (975/1014)
+2026-04-01 17:46:07,238 [GT-DL]   [esri] Progress: 99% (1000/1014)
+2026-04-01 17:46:13,954 [GT-DL] [esri] Downloaded 1014/1014 tiles (790 cached, 0 failed)
+2026-04-01 17:46:25,229 [GT-DL] Stitched image saved: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth\esri_z17_Coringa_Conversion_Hotspot.png (6656x9984px)
+2026-04-01 17:46:25,238 [GT-DL] Saved: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth\esri_z17_Coringa_Conversion_Hotspot.png
+2026-04-01 17:46:25,238 [GT-DL] 
+--- Google Satellite (Zoom 16) ---
+2026-04-01 17:46:25,238 [GT-DL] [google] Zoom 16: 280 tiles (47735-47748 x 29683-29702)
+2026-04-01 17:46:31,771 [GT-DL]   [google] Progress: 9% (25/280)
+2026-04-01 17:46:43,266 [GT-DL]   [google] Progress: 18% (50/280)
+2026-04-01 17:46:49,806 [GT-DL]   [google] Progress: 27% (75/280)
+2026-04-01 17:46:58,063 [GT-DL]   [google] Progress: 36% (100/280)
+2026-04-01 17:47:04,421 [GT-DL]   [google] Progress: 45% (125/280)
+2026-04-01 17:47:33,784 [GT-DL]   [google] Progress: 54% (150/280)
+2026-04-01 17:47:40,073 [GT-DL]   [google] Progress: 62% (175/280)
+2026-04-01 17:47:46,450 [GT-DL]   [google] Progress: 71% (200/280)
+2026-04-01 17:47:55,781 [GT-DL]   [google] Progress: 80% (225/280)
+2026-04-01 17:48:02,564 [GT-DL]   [google] Progress: 89% (250/280)
+2026-04-01 17:48:08,815 [GT-DL]   [google] Progress: 98% (275/280)
+2026-04-01 17:48:10,086 [GT-DL] [google] Downloaded 280/280 tiles (0 cached, 0 failed)
+2026-04-01 17:48:12,944 [GT-DL] Stitched image saved: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth\google_z16_Coringa_Conversion_Hotspot.png (3584x5120px)
+2026-04-01 17:48:12,951 [GT-DL] Saved: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth\google_z16_Coringa_Conversion_Hotspot.png
+2026-04-01 17:48:12,953 [GT-DL] Metadata saved: M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\ground_truth\ground_truth_metadata.json
+2026-04-01 17:48:12,954 [GT-DL] 
+============================================================
+2026-04-01 17:48:12,954 [GT-DL] DONE — Check outputs/ground_truth/ folder
+2026-04-01 17:48:12,954 [GT-DL] ============================================================

@@ -1,0 +1,38 @@
+rank,component,variant_key,category,avg_impact,gmw_f1_delta,gmw_kappa_delta,jrc_f1_delta,conf_delta,interpretation
+1,Without HMM Smoothing,no_hmm,hmm,0.0412,-0.0043,0,0.0,0.1689,IMPORTANT — notable contribution
+2,Without CCDC + HMM,no_ccdc_no_hmm,combination,0.0406,-0.0043,0,-0.0037,0.1704,IMPORTANT — notable contribution
+3,Without Elevation/Terrain Constraints,no_elevation,elevation,0.0194,0.0003,0,0.0584,0.0189,MODERATE — measurable improvement
+4,Without GMW Mangrove Anchor,no_gmw_anchor,gmw,0.0045,0.0166,0,0.0005,0.0009,MINOR — marginal contribution
+5,Without Cross-Sensor Harmonization,no_harmonization,harmonization,0.0042,0.0104,0,0.0006,0.0056,MINOR — marginal contribution
+6,Without Edge Density,no_edge_density,spectral_indices,0.004,0.0,0,0.0,0.0158,MINOR — marginal contribution
+7,Without Tidal Normalization,no_tidal_norm,tidal,0.0004,0.0,0,0.0,0.0015,MINOR — marginal contribution
+8,Without Optical Temporal Features,no_optical_temporal,temporal,0.0002,0.0008,0,0.0,0.0,MINOR — marginal contribution
+9,Without CWI,no_cwi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+10,Without AWEI,no_awei,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+11,Without CMRI,no_cmri,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+12,Without MMRI,no_mmri,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+13,Without SAVI,no_savi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+14,Without GNDVI,no_gndvi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+15,Without NDBI,no_ndbi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+16,Without NDTI,no_ndti,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+17,Without NDCI,no_ndci,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+18,Without Turbidity Proxy,no_turbidity,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+19,Without LSWI,no_lswi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+20,Without EVI,no_evi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+21,Without NDMI,no_ndmi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+22,Without SAR Temporal Features,no_sar_temporal,temporal,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+23,Without DIP Enhancement,no_dip,dip,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+24,Without Natural Water Rejection,no_natural_water_rejection,water_rejection,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+25,Without Hydrodynamic Proxies,no_hydro,hydro,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+26,Without SNIC Segmentation,no_snic,snic,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+27,Without Adaptive Thresholds,no_adaptive_thresh,thresholds,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+28,Without SoilGrids Features,no_soilgrids,soilgrids,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+29,Without Temporal Features in Stage Classifier,no_temporal_in_stage,temporal_stage,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+30,Without Spectral Unmixing (MESMA),no_unmixing,unmixing,-0.0001,-0.0001,0,0.0,-0.0002,NEGLIGIBLE — no measured benefit
+31,Without MESMA + CWI,no_unmixing_no_cwi,combination,-0.0001,-0.0001,0,0.0,-0.0002,NEGLIGIBLE — no measured benefit
+32,Without CCDC Break Detection,no_ccdc,ccdc,-0.0006,0.0,0,-0.0037,0.0015,NEGLIGIBLE — no measured benefit
+33,Without SAR + Temporal Features,no_sar_no_temporal,combination,-0.0011,0.0008,0,0.0,-0.0054,NEGLIGIBLE — no measured benefit
+34,Minimal Spectral (NDVI+MNDWI only),minimal_spectral,combination,-0.0012,0.0007,0,0.0,-0.0056,NEGLIGIBLE — no measured benefit
+35,Without SAR (Sentinel-1),no_sar,sar,-0.0013,0.0,0,0.0,-0.0054,NEGLIGIBLE — no measured benefit
+36,Without River Masking,no_river_mask,river,-0.003,-0.0014,0,-0.0103,-0.0005,NEGLIGIBLE — no measured benefit
+37,Without River Mask + Hydrodynamic Proxies,no_river_no_hydro,combination,-0.003,-0.0014,0,-0.0103,-0.0005,NEGLIGIBLE — no measured benefit

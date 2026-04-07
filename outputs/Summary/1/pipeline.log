@@ -1,0 +1,106 @@
+2026-03-31 23:58:17,592 [PIPELINE] Starting stream processing: mode=historical, 4 epoch(s)
+2026-03-31 23:58:20,939 [PIPELINE]   [2017] Feature stack prepared
+2026-03-31 23:58:21,000 [PIPELINE]   [2017] River mask accumulated for temporal persistence
+2026-03-31 23:58:47,878 [PIPELINE]   [2017] RIVER MASK DEBUG: 28716 pixels wiped as river (S0) = 10.7% of scene
+2026-03-31 23:58:47,878 [PIPELINE]   [2017] Stage distribution: {1: 65.9, 2: 7.9, 3: 26.2} (total=238821, river_S0=28716)
+2026-03-31 23:58:47,879 [PIPELINE]     S1: 65.9%
+2026-03-31 23:58:47,879 [PIPELINE]     S2: 7.9%
+2026-03-31 23:58:47,879 [PIPELINE]     S3: 26.2%
+2026-03-31 23:58:47,879 [PIPELINE]   [2017] Resolution: sensor=sentinel2_sr, summary_scale=20m, target_scale=10m
+2026-04-01 00:01:07,243 [PIPELINE] [2017] Extracted 3000 candidate ponds in 119.0s
+2026-04-01 00:01:56,069 [EXPORT]   Saved stage_2017.png (64,502 bytes)
+2026-04-01 00:02:05,173 [EXPORT]   Saved rgb_2017.png (1,987,719 bytes)
+2026-04-01 00:02:14,469 [EXPORT]   Saved ndvi_2017.png (718,369 bytes)
+2026-04-01 00:02:23,597 [EXPORT]   Saved mndwi_2017.png (753,443 bytes)
+2026-04-01 00:02:31,142 [EXPORT]   Saved ndwi_2017.png (383,468 bytes)
+2026-04-01 00:02:39,680 [EXPORT]   Saved savi_2017.png (757,041 bytes)
+2026-04-01 00:02:47,989 [EXPORT]   Saved ndbi_2017.png (770,689 bytes)
+2026-04-01 00:02:56,188 [EXPORT]   Saved awei_2017.png (705,579 bytes)
+2026-04-01 00:03:05,881 [EXPORT]   Saved sar_2017.png (402,425 bytes)
+2026-04-01 00:03:15,363 [EXPORT]   Saved rvi_2017.png (487,008 bytes)
+2026-04-01 00:03:42,355 [EXPORT]   Saved stage_polygons_2017.png (32,113 bytes)
+2026-04-01 00:03:42,355 [PIPELINE] [2017] Exported polygon-only thumbnail: polygons_2017.png (2994 polygons)
+2026-04-01 00:03:42,373 [PIPELINE] [2017] Thumbnail exports completed
+2026-04-01 00:05:41,995 [PIPELINE]   [GT] recall=0.0 matched=0/10
+2026-04-01 00:06:00,080 [ACCURACY] GMW (year=2017): OA=86.50%, F1=92.76%, Kappa=0.0000, IoU=0.8650, P=100.00%, R=86.50%
+2026-04-01 00:06:00,081 [PIPELINE]   [GMW] year=2017 OA=86.50% F1=92.76% Kappa=0.0000
+2026-04-01 00:06:25,753 [ACCURACY] JRC All-Water: OA=92.42%, F1=94.46%, Kappa=0.8251, IoU=0.8949
+2026-04-01 00:06:49,574 [PIPELINE]   [2020] Feature stack prepared
+2026-04-01 00:06:49,600 [PIPELINE]   [2020] River mask accumulated for temporal persistence
+2026-04-01 00:07:44,269 [PIPELINE]   [2020] RIVER MASK DEBUG: 28551 pixels wiped as river (S0) = 10.7% of scene
+2026-04-01 00:07:44,270 [PIPELINE]   [2020] Stage distribution: {1: 61.3, 2: 6.9, 3: 28.9, 4: 2.9} (total=238986, river_S0=28551)
+2026-04-01 00:07:44,270 [PIPELINE]     S1: 61.3%
+2026-04-01 00:07:44,271 [PIPELINE]     S2: 6.9%
+2026-04-01 00:07:44,271 [PIPELINE]     S3: 28.9%
+2026-04-01 00:07:44,271 [PIPELINE]     S4: 2.9%
+2026-04-01 00:07:44,271 [PIPELINE]   [2020] Resolution: sensor=sentinel2_sr, summary_scale=20m, target_scale=10m
+2026-04-01 00:11:57,385 [PIPELINE] [2020] Extracted 3000 candidate ponds in 198.2s
+2026-04-01 00:14:01,483 [EXPORT]   Saved stage_2020.png (69,309 bytes)
+2026-04-01 00:14:31,404 [EXPORT]   Saved rgb_2020.png (2,010,819 bytes)
+2026-04-01 00:15:11,643 [EXPORT]   Saved ndvi_2020.png (799,740 bytes)
+2026-04-01 00:15:58,843 [EXPORT]   Saved mndwi_2020.png (817,157 bytes)
+2026-04-01 00:16:27,298 [EXPORT]   Saved ndwi_2020.png (401,657 bytes)
+2026-04-01 00:16:59,776 [EXPORT]   Saved savi_2020.png (681,172 bytes)
+2026-04-01 00:17:41,687 [EXPORT]   Saved ndbi_2020.png (753,131 bytes)
+2026-04-01 00:18:31,575 [EXPORT]   Saved awei_2020.png (676,462 bytes)
+2026-04-01 00:18:38,333 [EXPORT]   Saved sar_2020.png (415,048 bytes)
+2026-04-01 00:19:07,461 [EXPORT]   Saved rvi_2020.png (498,987 bytes)
+2026-04-01 00:19:33,534 [EXPORT]   Saved stage_polygons_2020.png (30,642 bytes)
+2026-04-01 00:19:33,534 [PIPELINE] [2020] Exported polygon-only thumbnail: polygons_2020.png (2956 polygons)
+2026-04-01 00:19:33,535 [PIPELINE] [2020] Thumbnail exports completed
+2026-04-01 00:21:20,955 [PIPELINE]   [GT] recall=0.0 matched=0/10
+2026-04-01 00:22:46,854 [ACCURACY] GMW (year=2020): OA=85.77%, F1=92.34%, Kappa=0.0000, IoU=0.8577, P=100.00%, R=85.77%
+2026-04-01 00:22:46,859 [PIPELINE]   [GMW] year=2020 OA=85.77% F1=92.34% Kappa=0.0000
+2026-04-01 00:24:00,809 [googleapiclient.http] Sleeping 1.07 seconds before retry 1 of 5 for request: POST https://earthengine.googleapis.com/v1/projects/dip-temporal-satellite-image/value:compute?prettyPrint=false&alt=json, after 500
+2026-04-01 00:24:52,167 [ACCURACY] JRC All-Water: OA=90.02%, F1=92.93%, Kappa=0.7600, IoU=0.8679
+2026-04-01 00:24:52,190 [PIPELINE]   [JRC] comparison timed out (90s) for year=2020
+2026-04-01 00:25:38,401 [PIPELINE]   [2025] Feature stack prepared
+2026-04-01 00:25:38,463 [PIPELINE]   [2025] River mask accumulated for temporal persistence
+2026-04-01 00:27:04,616 [PIPELINE]   [2025] RIVER MASK DEBUG: 28299 pixels wiped as river (S0) = 10.6% of scene
+2026-04-01 00:27:04,616 [PIPELINE]   [2025] Stage distribution: {1: 59.4, 2: 6.5, 3: 29.8, 4: 4.3} (total=239238, river_S0=28299)
+2026-04-01 00:27:04,616 [PIPELINE]     S1: 59.4%
+2026-04-01 00:27:04,617 [PIPELINE]     S2: 6.5%
+2026-04-01 00:27:04,617 [PIPELINE]     S3: 29.8%
+2026-04-01 00:27:04,617 [PIPELINE]     S4: 4.3%
+2026-04-01 00:27:04,618 [PIPELINE]   [2025] Resolution: sensor=sentinel2_sr, summary_scale=20m, target_scale=10m
+2026-04-01 00:31:22,954 [PIPELINE] [2025] Extracted 3000 candidate ponds in 178.9s
+2026-04-01 00:32:32,017 [EXPORT] getThumbURL timed out (stage_2025.png)
+2026-04-01 00:33:53,961 [EXPORT]   Saved stage_2025.png (24,100 bytes)
+2026-04-01 00:34:24,027 [EXPORT]   Saved rgb_2025.png (1,990,699 bytes)
+2026-04-01 00:35:22,906 [EXPORT]   Saved ndvi_2025.png (791,611 bytes)
+2026-04-01 00:36:20,441 [EXPORT]   Saved mndwi_2025.png (815,123 bytes)
+2026-04-01 00:37:06,913 [EXPORT]   Saved ndwi_2025.png (393,407 bytes)
+2026-04-01 00:37:56,341 [EXPORT]   Saved savi_2025.png (704,404 bytes)
+2026-04-01 00:38:49,287 [EXPORT]   Saved ndbi_2025.png (734,534 bytes)
+2026-04-01 00:39:42,099 [EXPORT]   Saved awei_2025.png (689,563 bytes)
+2026-04-01 00:39:49,910 [EXPORT]   Saved sar_2025.png (429,559 bytes)
+2026-04-01 00:40:52,476 [EXPORT] getThumbURL timed out (rvi_2025.png)
+2026-04-01 00:41:19,101 [EXPORT]   Saved stage_polygons_2025.png (31,768 bytes)
+2026-04-01 00:41:19,101 [PIPELINE] [2025] Exported polygon-only thumbnail: polygons_2025.png (2972 polygons)
+2026-04-01 00:41:19,102 [PIPELINE] [2025] Thumbnail exports completed
+2026-04-01 00:43:19,033 [PIPELINE]   [GT] recall=0.0 matched=0/10
+2026-04-01 00:45:02,428 [ACCURACY] GMW (year=2025): OA=85.32%, F1=92.08%, Kappa=0.0000, IoU=0.8532, P=100.00%, R=85.32%
+2026-04-01 00:45:02,429 [PIPELINE]   [GMW] comparison timed out (90s) for year=2025
+2026-04-01 00:47:38,728 [ACCURACY] JRC All-Water: OA=89.57%, F1=92.71%, Kappa=0.7440, IoU=0.8642
+2026-04-01 00:47:38,729 [PIPELINE]   [JRC] comparison timed out (90s) for year=2025
+2026-04-01 00:49:57,872 [PIPELINE]   [2026] Feature stack prepared
+2026-04-01 00:49:57,933 [PIPELINE]   [2026] River mask accumulated for temporal persistence
+2026-04-01 00:50:55,620 [PIPELINE]   [2026] RIVER MASK DEBUG: NO river pixels detected (S0=0)! Check JRC data availability.
+2026-04-01 00:50:55,621 [PIPELINE]   [2026] Resolution: sensor=sentinel2_sr, summary_scale=20m, target_scale=10m
+2026-04-01 00:53:17,809 [PIPELINE] [2026] Thumbnail error: User memory limit exceeded.
+2026-04-01 00:54:14,715 [ACCURACY] GMW comparison error: User memory limit exceeded.
+2026-04-01 00:54:54,364 [ACCURACY] JRC comparison error: User memory limit exceeded.
+2026-04-01 00:55:37,864 [PIPELINE]   [2026] Validation timed out/failed (using conf=0.500): User memory limit exceeded.
+2026-04-01 00:55:46,287 [compare] Found 9 stage maps, 6 RGB, 6 NDVI, 6 MNDWI thumbnails
+2026-04-01 00:55:46,529 [compare] Created: 01_rgb_progression.png (1658x480)
+2026-04-01 00:55:46,654 [compare] Created: 02_stage_progression.png (1659x480)
+2026-04-01 00:55:46,772 [compare] Created: 03_feature_evidence.png
+2026-04-01 00:55:46,845 [compare] Created: sidebyside_1990.png
+2026-04-01 00:55:46,912 [compare] Created: sidebyside_1995.png
+2026-04-01 00:55:47,068 [compare] Created: sidebyside_2000.png
+2026-04-01 00:55:47,157 [compare] Created: sidebyside_2017.png
+2026-04-01 00:55:47,231 [compare] Created: sidebyside_2020.png
+2026-04-01 00:55:47,312 [compare] Created: sidebyside_2025.png
+2026-04-01 00:55:47,314 [compare] Skipping ground truth comparison (no ground truth or stage images)
+2026-04-01 00:56:02,454 [compare] Created: 05_verified_transition_region.png
+2026-04-01 00:56:02,455 [compare] All comparison panels saved to M:\MOHAMMAD\SRM\assignments\Projects\DIP Project\DIP\DIP\WORKING\DIP\outputs\comparisons

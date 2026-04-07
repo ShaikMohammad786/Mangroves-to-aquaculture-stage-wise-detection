@@ -1,0 +1,1242 @@
+[00:15:51] ================================================================================
+[00:15:51]   ABLATION STUDY — Mangrove-Aquaculture Transition Detection Pipeline
+[00:15:51]   AOI: Coringa Conversion Hotspot
+[00:15:51]   Started: 2026-04-01T00:15:51.761167
+[00:15:51] ================================================================================
+[00:15:51] 
+[PHASE 1] Data Acquisition (shared)
+[00:15:51]   Epochs: [1990, 2000, 2010, 2020, 2025]
+[00:15:51]   Variants: 38
+[00:15:51]   Total pipeline runs: 190
+[00:15:51] 
+════════════════════════════════════════════════════════════════════════
+[00:15:51]   VARIANT: Full Pipeline (Baseline)
+[00:15:51]   Key: baseline
+[00:15:51]   Category: baseline
+[00:15:51]   Description: Complete pipeline with all components enabled
+[00:15:51] ════════════════════════════════════════════════════════════════════════
+[00:15:51] 
+  [1/190] Year 1990 — Full Pipeline (Baseline)
+[00:16:59]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[00:16:59]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[00:16:59]     ✓ Conf=0.544 River=13279 Time=67.7s
+[00:16:59] 
+  [2/190] Year 2000 — Full Pipeline (Baseline)
+[00:17:57]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[00:17:57]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[00:17:57]     ✓ Conf=0.5625 River=12407 Time=58.2s
+[00:17:57] 
+  [3/190] Year 2010 — Full Pipeline (Baseline)
+[00:20:58]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[00:20:58]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[00:20:58]     ✓ Conf=0.5396 River=12597 Time=180.7s
+[00:20:58] 
+  [4/190] Year 2020 — Full Pipeline (Baseline)
+[00:24:52]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[00:24:52]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[00:24:52]     ✓ Conf=0.5517 River=29605 Time=233.9s
+[00:24:52] 
+  [5/190] Year 2025 — Full Pipeline (Baseline)
+[00:28:10]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[00:28:10]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[00:28:10]     ✓ Conf=0.5646 River=29617 Time=197.9s
+[00:28:10] 
+════════════════════════════════════════════════════════════════════════
+[00:28:10]   VARIANT: Without CWI
+[00:28:10]   Key: no_cwi
+[00:28:10]   Category: spectral_indices
+[00:28:10]   Description: Ablation: Composite Water Index (MNDWI+NDWI-NDVI) removed from feature stack
+[00:28:10] ════════════════════════════════════════════════════════════════════════
+[00:28:10] 
+  [6/190] Year 1990 — Without CWI
+[00:30:00]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[00:30:00]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[00:30:00]     ✓ Conf=0.544 River=13279 Time=109.9s
+[00:30:00] 
+  [7/190] Year 2000 — Without CWI
+[00:30:56]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[00:30:56]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[00:30:56]     ✓ Conf=0.5625 River=12407 Time=56.3s
+[00:30:56] 
+  [8/190] Year 2010 — Without CWI
+[00:34:05]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[00:34:05]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[00:34:05]     ✓ Conf=0.5396 River=12597 Time=188.6s
+[00:34:05] 
+  [9/190] Year 2020 — Without CWI
+[00:36:59]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[00:36:59]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[00:36:59]     ✓ Conf=0.5517 River=29605 Time=174.4s
+[00:36:59] 
+  [10/190] Year 2025 — Without CWI
+[00:39:56]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[00:39:56]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[00:39:56]     ✓ Conf=0.5646 River=29617 Time=176.8s
+[00:39:56] 
+════════════════════════════════════════════════════════════════════════
+[00:39:56]   VARIANT: Without AWEI
+[00:39:56]   Key: no_awei
+[00:39:56]   Category: spectral_indices
+[00:39:56]   Description: Ablation: Automated Water Extraction Index removed from feature stack
+[00:39:56] ════════════════════════════════════════════════════════════════════════
+[00:39:56] 
+  [11/190] Year 1990 — Without AWEI
+[00:41:28]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[00:41:28]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[00:41:28]     ✓ Conf=0.544 River=13279 Time=92.0s
+[00:41:28] 
+  [12/190] Year 2000 — Without AWEI
+[00:42:25]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[00:42:25]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[00:42:25]     ✓ Conf=0.5625 River=12407 Time=57.7s
+[00:42:25] 
+  [13/190] Year 2010 — Without AWEI
+[00:45:14]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[00:45:14]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[00:45:14]     ✓ Conf=0.5396 River=12597 Time=168.2s
+[00:45:14] 
+  [14/190] Year 2020 — Without AWEI
+[00:49:08]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[00:49:08]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[00:49:08]     ✓ Conf=0.5517 River=29605 Time=234.2s
+[00:49:08] 
+  [15/190] Year 2025 — Without AWEI
+[00:52:14]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[00:52:14]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[00:52:14]     ✓ Conf=0.5646 River=29617 Time=185.7s
+[00:52:14] 
+════════════════════════════════════════════════════════════════════════
+[00:52:14]   VARIANT: Without CMRI
+[00:52:14]   Key: no_cmri
+[00:52:14]   Category: spectral_indices
+[00:52:14]   Description: Ablation: Canopy Mangrove Reflectance Index removed from feature stack
+[00:52:14] ════════════════════════════════════════════════════════════════════════
+[00:52:14] 
+  [16/190] Year 1990 — Without CMRI
+[00:54:03]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[00:54:03]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[00:54:03]     ✓ Conf=0.544 River=13279 Time=109.7s
+[00:54:03] 
+  [17/190] Year 2000 — Without CMRI
+[00:54:57]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[00:54:57]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[00:54:57]     ✓ Conf=0.5625 River=12407 Time=53.4s
+[00:54:57] 
+  [18/190] Year 2010 — Without CMRI
+[00:57:34]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[00:57:34]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[00:57:34]     ✓ Conf=0.5396 River=12597 Time=157.0s
+[00:57:34] 
+  [19/190] Year 2020 — Without CMRI
+[01:01:00]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[01:01:00]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[01:01:00]     ✓ Conf=0.5517 River=29605 Time=206.4s
+[01:01:00] 
+  [20/190] Year 2025 — Without CMRI
+[01:03:44]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[01:03:44]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[01:03:44]     ✓ Conf=0.5646 River=29617 Time=163.6s
+[01:03:44] 
+════════════════════════════════════════════════════════════════════════
+[01:03:44]   VARIANT: Without MMRI
+[01:03:44]   Key: no_mmri
+[01:03:44]   Category: spectral_indices
+[01:03:44]   Description: Ablation: Modular Mangrove Recognition Index removed from feature stack
+[01:03:44] ════════════════════════════════════════════════════════════════════════
+[01:03:44] 
+  [21/190] Year 1990 — Without MMRI
+[01:05:24]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[01:05:24]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[01:05:24]     ✓ Conf=0.544 River=13279 Time=99.9s
+[01:05:24] 
+  [22/190] Year 2000 — Without MMRI
+[01:06:14]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[01:06:14]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[01:06:14]     ✓ Conf=0.5625 River=12407 Time=50.1s
+[01:06:14] 
+  [23/190] Year 2010 — Without MMRI
+[01:09:10]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[01:09:10]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[01:09:10]     ✓ Conf=0.5396 River=12597 Time=176.5s
+[01:09:10] 
+  [24/190] Year 2020 — Without MMRI
+[01:12:39]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[01:12:39]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[01:12:39]     ✓ Conf=0.5517 River=29605 Time=208.8s
+[01:12:39] 
+  [25/190] Year 2025 — Without MMRI
+[01:15:33]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[01:15:33]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[01:15:33]     ✓ Conf=0.5646 River=29617 Time=174.4s
+[01:15:33] 
+════════════════════════════════════════════════════════════════════════
+[01:15:33]   VARIANT: Without SAVI
+[01:15:33]   Key: no_savi
+[01:15:33]   Category: spectral_indices
+[01:15:33]   Description: Ablation: Soil-Adjusted Vegetation Index removed from feature stack
+[01:15:33] ════════════════════════════════════════════════════════════════════════
+[01:15:33] 
+  [26/190] Year 1990 — Without SAVI
+[01:17:16]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[01:17:16]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[01:17:16]     ✓ Conf=0.544 River=13279 Time=103.0s
+[01:17:16] 
+  [27/190] Year 2000 — Without SAVI
+[01:18:14]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[01:18:14]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[01:18:14]     ✓ Conf=0.5625 River=12407 Time=57.9s
+[01:18:14] 
+  [28/190] Year 2010 — Without SAVI
+[01:21:31]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[01:21:31]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[01:21:31]     ✓ Conf=0.5396 River=12597 Time=196.8s
+[01:21:31] 
+  [29/190] Year 2020 — Without SAVI
+[01:24:19]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[01:24:19]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[01:24:19]     ✓ Conf=0.5517 River=29605 Time=167.7s
+[01:24:19] 
+  [30/190] Year 2025 — Without SAVI
+[01:26:59]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[01:26:59]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[01:26:59]     ✓ Conf=0.5646 River=29617 Time=159.8s
+[01:26:59] 
+════════════════════════════════════════════════════════════════════════
+[01:26:59]   VARIANT: Without GNDVI
+[01:26:59]   Key: no_gndvi
+[01:26:59]   Category: spectral_indices
+[01:26:59]   Description: Ablation: Green NDVI (chlorophyll sensitivity) removed from feature stack
+[01:26:59] ════════════════════════════════════════════════════════════════════════
+[01:26:59] 
+  [31/190] Year 1990 — Without GNDVI
+[01:28:49]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[01:28:49]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[01:28:49]     ✓ Conf=0.544 River=13279 Time=110.1s
+[01:28:49] 
+  [32/190] Year 2000 — Without GNDVI
+[01:29:43]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[01:29:43]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[01:29:43]     ✓ Conf=0.5625 River=12407 Time=54.6s
+[01:29:43] 
+  [33/190] Year 2010 — Without GNDVI
+[01:32:34]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[01:32:34]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[01:32:34]     ✓ Conf=0.5396 River=12597 Time=170.5s
+[01:32:34] 
+  [34/190] Year 2020 — Without GNDVI
+[01:36:24]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[01:36:24]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[01:36:24]     ✓ Conf=0.5517 River=29605 Time=230.4s
+[01:36:24] 
+  [35/190] Year 2025 — Without GNDVI
+[01:39:14]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[01:39:14]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[01:39:14]     ✓ Conf=0.5646 River=29617 Time=169.7s
+[01:39:14] 
+════════════════════════════════════════════════════════════════════════
+[01:39:14]   VARIANT: Without NDBI
+[01:39:14]   Key: no_ndbi
+[01:39:14]   Category: spectral_indices
+[01:39:14]   Description: Ablation: Normalized Difference Built-up Index removed from feature stack
+[01:39:14] ════════════════════════════════════════════════════════════════════════
+[01:39:14] 
+  [36/190] Year 1990 — Without NDBI
+[01:40:56]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[01:40:56]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[01:40:56]     ✓ Conf=0.544 River=13279 Time=102.4s
+[01:40:56] 
+  [37/190] Year 2000 — Without NDBI
+[01:41:50]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[01:41:50]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[01:41:50]     ✓ Conf=0.5625 River=12407 Time=53.5s
+[01:41:50] 
+  [38/190] Year 2010 — Without NDBI
+[01:45:23]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[01:45:23]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[01:45:23]     ✓ Conf=0.5396 River=12597 Time=212.6s
+[01:45:23] 
+  [39/190] Year 2020 — Without NDBI
+[01:47:49]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[01:47:49]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[01:47:49]     ✓ Conf=0.5517 River=29605 Time=147.0s
+[01:47:49] 
+  [40/190] Year 2025 — Without NDBI
+[01:50:57]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[01:50:57]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[01:50:57]     ✓ Conf=0.5646 River=29617 Time=187.0s
+[01:50:57] 
+════════════════════════════════════════════════════════════════════════
+[01:50:57]   VARIANT: Without NDTI
+[01:50:57]   Key: no_ndti
+[01:50:57]   Category: spectral_indices
+[01:50:57]   Description: Ablation: Normalized Difference Turbidity Index removed from feature stack
+[01:50:57] ════════════════════════════════════════════════════════════════════════
+[01:50:57] 
+  [41/190] Year 1990 — Without NDTI
+[01:52:26]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[01:52:26]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[01:52:26]     ✓ Conf=0.544 River=13279 Time=89.3s
+[01:52:26] 
+  [42/190] Year 2000 — Without NDTI
+[01:53:15]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[01:53:15]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[01:53:15]     ✓ Conf=0.5625 River=12407 Time=49.5s
+[01:53:15] 
+  [43/190] Year 2010 — Without NDTI
+[01:56:24]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[01:56:24]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[01:56:24]     ✓ Conf=0.5396 River=12597 Time=188.4s
+[01:56:24] 
+  [44/190] Year 2020 — Without NDTI
+[01:58:29]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[01:58:29]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[01:58:29]     ✓ Conf=0.5517 River=29605 Time=124.9s
+[01:58:29] 
+  [45/190] Year 2025 — Without NDTI
+[02:00:15]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[02:00:15]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[02:00:15]     ✓ Conf=0.5646 River=29617 Time=106.1s
+[02:00:15] 
+════════════════════════════════════════════════════════════════════════
+[02:00:15]   VARIANT: Without NDCI
+[02:00:15]   Key: no_ndci
+[02:00:15]   Category: spectral_indices
+[02:00:15]   Description: Ablation: Normalized Difference Chlorophyll Index removed from feature stack
+[02:00:15] ════════════════════════════════════════════════════════════════════════
+[02:00:15] 
+  [46/190] Year 1990 — Without NDCI
+[02:02:19]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[02:02:19]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[02:02:19]     ✓ Conf=0.544 River=13279 Time=124.3s
+[02:02:19] 
+  [47/190] Year 2000 — Without NDCI
+[02:03:12]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[02:03:12]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[02:03:12]     ✓ Conf=0.5625 River=12407 Time=53.2s
+[02:03:12] 
+  [48/190] Year 2010 — Without NDCI
+[02:05:43]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[02:05:43]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[02:05:43]     ✓ Conf=0.5396 River=12597 Time=150.6s
+[02:05:43] 
+  [49/190] Year 2020 — Without NDCI
+[02:08:13]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[02:08:13]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[02:08:13]     ✓ Conf=0.5517 River=29605 Time=150.4s
+[02:08:13] 
+  [50/190] Year 2025 — Without NDCI
+[02:09:55]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[02:09:55]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[02:09:55]     ✓ Conf=0.5646 River=29617 Time=101.8s
+[02:09:55] 
+════════════════════════════════════════════════════════════════════════
+[02:09:55]   VARIANT: Without Turbidity Proxy
+[02:09:55]   Key: no_turbidity
+[02:09:55]   Category: spectral_indices
+[02:09:55]   Description: Ablation: Red+SWIR-Green turbidity estimate removed from feature stack
+[02:09:55] ════════════════════════════════════════════════════════════════════════
+[02:09:55] 
+  [51/190] Year 1990 — Without Turbidity Proxy
+[02:11:34]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[02:11:34]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[02:11:34]     ✓ Conf=0.544 River=13279 Time=98.9s
+[02:11:34] 
+  [52/190] Year 2000 — Without Turbidity Proxy
+[02:12:25]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[02:12:25]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[02:12:25]     ✓ Conf=0.5625 River=12407 Time=50.8s
+[02:12:25] 
+  [53/190] Year 2010 — Without Turbidity Proxy
+[02:15:10]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[02:15:10]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[02:15:10]     ✓ Conf=0.5396 River=12597 Time=165.3s
+[02:15:10] 
+  [54/190] Year 2020 — Without Turbidity Proxy
+[02:17:22]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[02:17:22]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[02:17:22]     ✓ Conf=0.5517 River=29605 Time=132.0s
+[02:17:22] 
+  [55/190] Year 2025 — Without Turbidity Proxy
+[02:18:53]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[02:18:53]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[02:18:53]     ✓ Conf=0.5646 River=29617 Time=90.9s
+[02:18:53] 
+════════════════════════════════════════════════════════════════════════
+[02:18:53]   VARIANT: Without LSWI
+[02:18:53]   Key: no_lswi
+[02:18:53]   Category: spectral_indices
+[02:18:53]   Description: Ablation: Land Surface Water Index (NIR-SWIR2) removed from feature stack
+[02:18:53] ════════════════════════════════════════════════════════════════════════
+[02:18:53] 
+  [56/190] Year 1990 — Without LSWI
+[02:20:28]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[02:20:28]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[02:20:28]     ✓ Conf=0.544 River=13279 Time=94.9s
+[02:20:28] 
+  [57/190] Year 2000 — Without LSWI
+[02:21:44]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[02:21:44]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[02:21:44]     ✓ Conf=0.5625 River=12407 Time=76.5s
+[02:21:44] 
+  [58/190] Year 2010 — Without LSWI
+[02:24:45]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[02:24:45]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[02:24:45]     ✓ Conf=0.5396 River=12597 Time=180.4s
+[02:24:45] 
+  [59/190] Year 2020 — Without LSWI
+[02:26:49]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[02:26:49]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[02:26:49]     ✓ Conf=0.5517 River=29605 Time=123.7s
+[02:26:49] 
+  [60/190] Year 2025 — Without LSWI
+[02:28:40]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[02:28:40]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[02:28:40]     ✓ Conf=0.5646 River=29617 Time=111.9s
+[02:28:40] 
+════════════════════════════════════════════════════════════════════════
+[02:28:40]   VARIANT: Without EVI
+[02:28:40]   Key: no_evi
+[02:28:40]   Category: spectral_indices
+[02:28:40]   Description: Ablation: Enhanced Vegetation Index removed from feature stack
+[02:28:40] ════════════════════════════════════════════════════════════════════════
+[02:28:40] 
+  [61/190] Year 1990 — Without EVI
+[02:30:02]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[02:30:02]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[02:30:02]     ✓ Conf=0.544 River=13279 Time=81.8s
+[02:30:02] 
+  [62/190] Year 2000 — Without EVI
+[02:30:52]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[02:30:52]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[02:30:52]     ✓ Conf=0.5625 River=12407 Time=50.0s
+[02:30:52] 
+  [63/190] Year 2010 — Without EVI
+[02:33:23]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[02:33:23]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[02:33:23]     ✓ Conf=0.5396 River=12597 Time=150.5s
+[02:33:23] 
+  [64/190] Year 2020 — Without EVI
+[02:35:45]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[02:35:45]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[02:35:45]     ✓ Conf=0.5517 River=29605 Time=142.4s
+[02:35:45] 
+  [65/190] Year 2025 — Without EVI
+[02:37:21]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[02:37:21]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[02:37:21]     ✓ Conf=0.5646 River=29617 Time=96.2s
+[02:37:21] 
+════════════════════════════════════════════════════════════════════════
+[02:37:21]   VARIANT: Without NDMI
+[02:37:21]   Key: no_ndmi
+[02:37:21]   Category: spectral_indices
+[02:37:21]   Description: Ablation: Normalized Difference Moisture Index removed from feature stack
+[02:37:21] ════════════════════════════════════════════════════════════════════════
+[02:37:21] 
+  [66/190] Year 1990 — Without NDMI
+[02:38:46]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[02:38:46]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[02:38:46]     ✓ Conf=0.544 River=13279 Time=85.1s
+[02:38:46] 
+  [67/190] Year 2000 — Without NDMI
+[02:39:45]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[02:39:45]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[02:39:45]     ✓ Conf=0.5625 River=12407 Time=58.4s
+[02:39:45] 
+  [68/190] Year 2010 — Without NDMI
+[02:42:23]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[02:42:23]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[02:42:23]     ✓ Conf=0.5396 River=12597 Time=158.6s
+[02:42:23] 
+  [69/190] Year 2020 — Without NDMI
+[02:44:52]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[02:44:52]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[02:44:52]     ✓ Conf=0.5517 River=29605 Time=148.1s
+[02:44:52] 
+  [70/190] Year 2025 — Without NDMI
+[02:46:50]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[02:46:50]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[02:46:50]     ✓ Conf=0.5646 River=29617 Time=118.1s
+[02:46:50] 
+════════════════════════════════════════════════════════════════════════
+[02:46:50]   VARIANT: Without Edge Density
+[02:46:50]   Key: no_edge_density
+[02:46:50]   Category: spectral_indices
+[02:46:50]   Description: Ablation: Canny edge density feature removed from feature stack
+[02:46:50] ════════════════════════════════════════════════════════════════════════
+[02:46:50] 
+  [71/190] Year 1990 — Without Edge Density
+[02:48:27]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[02:48:27]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[02:48:27]     ✓ Conf=0.5301 River=13279 Time=97.1s
+[02:48:27] 
+  [72/190] Year 2000 — Without Edge Density
+[02:49:22]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[02:49:22]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[02:49:22]     ✓ Conf=0.5447 River=12407 Time=55.5s
+[02:49:22] 
+  [73/190] Year 2010 — Without Edge Density
+[02:52:08]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[02:52:08]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[02:52:08]     ✓ Conf=0.5241 River=12597 Time=165.7s
+[02:52:08] 
+  [74/190] Year 2020 — Without Edge Density
+[02:54:57]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[02:54:57]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[02:54:57]     ✓ Conf=0.5359 River=29605 Time=169.1s
+[02:54:57] 
+  [75/190] Year 2025 — Without Edge Density
+[02:57:37]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[02:57:37]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[02:57:37]     ✓ Conf=0.5486 River=29617 Time=160.2s
+[02:57:37] 
+════════════════════════════════════════════════════════════════════════
+[02:57:37]   VARIANT: Without Spectral Unmixing (MESMA)
+[02:57:37]   Key: no_unmixing
+[02:57:37]   Category: unmixing
+[02:57:37]   Description: Ablation: MESMA 3/4-endmember unmixing disabled — removes water_fraction, vegetation_fraction, soil_fraction
+[02:57:37] ════════════════════════════════════════════════════════════════════════
+[02:57:37] 
+  [76/190] Year 1990 — Without Spectral Unmixing (MESMA)
+[02:59:30]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[02:59:30]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[02:59:30]     ✓ Conf=0.5441 River=13279 Time=112.9s
+[02:59:30] 
+  [77/190] Year 2000 — Without Spectral Unmixing (MESMA)
+[03:00:36]     ✓ GMW: OA=0.8559 F1=0.9224 κ=0.0
+[03:00:36]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[03:00:36]     ✓ Conf=0.5632 River=12407 Time=65.9s
+[03:00:36] 
+  [78/190] Year 2010 — Without Spectral Unmixing (MESMA)
+[03:03:31]     ✓ GMW: OA=0.8869 F1=0.9401 κ=0.0
+[03:03:31]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[03:03:31]     ✓ Conf=0.5396 River=12597 Time=175.2s
+[03:03:31] 
+  [79/190] Year 2020 — Without Spectral Unmixing (MESMA)
+[03:06:42]     ✓ GMW: OA=0.8632 F1=0.9266 κ=0.0
+[03:06:42]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[03:06:42]     ✓ Conf=0.5518 River=29605 Time=191.0s
+[03:06:42] 
+  [80/190] Year 2025 — Without Spectral Unmixing (MESMA)
+[03:09:32]     ✓ GMW: OA=0.8733 F1=0.9324 κ=0.0
+[03:09:32]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[03:09:32]     ✓ Conf=0.5647 River=29617 Time=169.4s
+[03:09:32] 
+════════════════════════════════════════════════════════════════════════
+[03:09:32]   VARIANT: Without SAR (Sentinel-1)
+[03:09:32]   Key: no_sar
+[03:09:32]   Category: sar
+[03:09:32]   Description: Ablation: All SAR features removed — optical-only classification
+[03:09:32] ════════════════════════════════════════════════════════════════════════
+[03:09:32] 
+  [81/190] Year 1990 — Without SAR (Sentinel-1)
+[03:10:50]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[03:10:50]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[03:10:50]     ✓ Conf=0.544 River=13279 Time=78.8s
+[03:10:50] 
+  [82/190] Year 2000 — Without SAR (Sentinel-1)
+[03:11:30]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[03:11:30]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[03:11:30]     ✓ Conf=0.5625 River=12407 Time=39.8s
+[03:11:30] 
+  [83/190] Year 2010 — Without SAR (Sentinel-1)
+[03:13:44]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[03:13:44]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[03:13:44]     ✓ Conf=0.5396 River=12597 Time=133.6s
+[03:13:44] 
+  [84/190] Year 2020 — Without SAR (Sentinel-1)
+[03:17:20]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[03:17:20]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[03:17:20]     ✓ Conf=0.5688 River=29605 Time=215.9s
+[03:17:20] 
+  [85/190] Year 2025 — Without SAR (Sentinel-1)
+[03:20:16]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[03:20:16]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[03:20:16]     ✓ Conf=0.5745 River=29617 Time=176.6s
+[03:20:16] 
+════════════════════════════════════════════════════════════════════════
+[03:20:16]   VARIANT: Without Optical Temporal Features
+[03:20:16]   Key: no_optical_temporal
+[03:20:16]   Category: temporal
+[03:20:16]   Description: Ablation: NDVI trend, CV, amplitude, IQR, water persistence, entropy removed
+[03:20:16] ════════════════════════════════════════════════════════════════════════
+[03:20:16] 
+  [86/190] Year 1990 — Without Optical Temporal Features
+[03:21:48]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[03:21:48]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[03:21:48]     ✓ Conf=0.544 River=13279 Time=91.5s
+[03:21:48] 
+  [87/190] Year 2000 — Without Optical Temporal Features
+[03:22:34]     ✓ GMW: OA=0.8489 F1=0.9183 κ=0.0
+[03:22:34]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[03:22:34]     ✓ Conf=0.5625 River=12407 Time=46.1s
+[03:22:34] 
+  [88/190] Year 2010 — Without Optical Temporal Features
+[03:24:41]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[03:24:41]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[03:24:41]     ✓ Conf=0.5396 River=12597 Time=127.2s
+[03:24:41] 
+  [89/190] Year 2020 — Without Optical Temporal Features
+[03:26:05]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[03:26:05]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[03:26:05]     ✓ Conf=0.5517 River=29605 Time=84.2s
+[03:26:05] 
+  [90/190] Year 2025 — Without Optical Temporal Features
+[03:26:59]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[03:26:59]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[03:26:59]     ✓ Conf=0.5646 River=29617 Time=53.4s
+[03:26:59] 
+════════════════════════════════════════════════════════════════════════
+[03:26:59]   VARIANT: Without SAR Temporal Features
+[03:26:59]   Key: no_sar_temporal
+[03:26:59]   Category: temporal
+[03:26:59]   Description: Ablation: VV temporal std, SAR water persistence, SAR seasonality removed
+[03:26:59] ════════════════════════════════════════════════════════════════════════
+[03:26:59] 
+  [91/190] Year 1990 — Without SAR Temporal Features
+[03:28:15]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[03:28:15]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[03:28:15]     ✓ Conf=0.544 River=13279 Time=75.9s
+[03:28:15] 
+  [92/190] Year 2000 — Without SAR Temporal Features
+[03:28:48]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[03:28:48]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[03:28:48]     ✓ Conf=0.5625 River=12407 Time=33.0s
+[03:28:48] 
+  [93/190] Year 2010 — Without SAR Temporal Features
+[03:31:22]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[03:31:22]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[03:31:22]     ✓ Conf=0.5396 River=12597 Time=154.5s
+[03:31:22] 
+  [94/190] Year 2020 — Without SAR Temporal Features
+[03:33:35]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[03:33:35]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[03:33:35]     ✓ Conf=0.5517 River=29605 Time=132.7s
+[03:33:35] 
+  [95/190] Year 2025 — Without SAR Temporal Features
+[03:35:19]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[03:35:19]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[03:35:19]     ✓ Conf=0.5646 River=29617 Time=104.4s
+[03:35:19] 
+════════════════════════════════════════════════════════════════════════
+[03:35:19]   VARIANT: Without DIP Enhancement
+[03:35:19]   Key: no_dip
+[03:35:19]   Category: dip
+[03:35:19]   Description: Ablation: Bilateral, CLAHE, Wavelet, MSR, Guided, Morphological gradient disabled
+[03:35:19] ════════════════════════════════════════════════════════════════════════
+[03:35:19] 
+  [96/190] Year 1990 — Without DIP Enhancement
+[03:36:34]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[03:36:34]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[03:36:34]     ✓ Conf=0.544 River=13279 Time=75.0s
+[03:36:34] 
+  [97/190] Year 2000 — Without DIP Enhancement
+[03:37:12]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[03:37:12]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[03:37:12]     ✓ Conf=0.5625 River=12407 Time=38.0s
+[03:37:12] 
+  [98/190] Year 2010 — Without DIP Enhancement
+[03:39:24]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[03:39:24]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[03:39:24]     ✓ Conf=0.5396 River=12597 Time=131.8s
+[03:39:24] 
+  [99/190] Year 2020 — Without DIP Enhancement
+[03:41:53]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[03:41:53]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[03:41:53]     ✓ Conf=0.5517 River=29605 Time=148.8s
+[03:41:53] 
+  [100/190] Year 2025 — Without DIP Enhancement
+[03:43:57]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[03:43:57]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[03:43:57]     ✓ Conf=0.5646 River=29617 Time=124.1s
+[03:43:57] 
+════════════════════════════════════════════════════════════════════════
+[03:43:57]   VARIANT: Without River Masking
+[03:43:57]   Key: no_river_mask
+[03:43:57]   Category: river
+[03:43:57]   Description: Ablation: Morphological opening + CCA + Pond Protection river mask disabled
+[03:43:57] ════════════════════════════════════════════════════════════════════════
+[03:43:57] 
+  [101/190] Year 1990 — Without River Masking
+[03:45:31]     ✓ GMW: OA=0.8441 F1=0.9155 κ=0.0
+[03:45:31]     ✓ JRC: All-Water F1=0.956 Pond F1=0.0
+[03:45:31]     ✓ Conf=0.5459 River=11245 Time=94.4s
+[03:45:31] 
+  [102/190] Year 2000 — Without River Masking
+[03:46:19]     ✓ GMW: OA=0.8581 F1=0.9236 κ=0.0
+[03:46:19]     ✓ JRC: All-Water F1=0.956 Pond F1=0.0
+[03:46:19]     ✓ Conf=0.5618 River=11240 Time=47.8s
+[03:46:19] 
+  [103/190] Year 2010 — Without River Masking
+[03:49:00]     ✓ GMW: OA=0.8895 F1=0.9415 κ=0.0
+[03:49:00]     ✓ JRC: All-Water F1=0.956 Pond F1=0.0
+[03:49:00]     ✓ Conf=0.5379 River=11245 Time=160.7s
+[03:49:00] 
+  [104/190] Year 2020 — Without River Masking
+[03:51:16]     ✓ GMW: OA=0.866 F1=0.9282 κ=0.0
+[03:51:16]     ✓ JRC: All-Water F1=0.9392 Pond F1=0.0264
+[03:51:16]     ✓ Conf=0.553 River=25291 Time=136.5s
+[03:51:16] 
+  [105/190] Year 2025 — Without River Masking
+[03:54:06]     ✓ GMW: OA=0.876 F1=0.9339 κ=0.0
+[03:54:06]     ✓ JRC: All-Water F1=0.9524 Pond F1=0.0283
+[03:54:06]     ✓ Conf=0.5666 River=25291 Time=169.3s
+[03:54:06] 
+════════════════════════════════════════════════════════════════════════
+[03:54:06]   VARIANT: Without Natural Water Rejection
+[03:54:06]   Key: no_natural_water_rejection
+[03:54:06]   Category: water_rejection
+[03:54:06]   Description: Ablation: JRC + shape-based river/channel rejection in polygon extraction disabled
+[03:54:06] ════════════════════════════════════════════════════════════════════════
+[03:54:06] 
+  [106/190] Year 1990 — Without Natural Water Rejection
+[03:55:18]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[03:55:18]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[03:55:18]     ✓ Conf=0.544 River=13279 Time=72.7s
+[03:55:18] 
+  [107/190] Year 2000 — Without Natural Water Rejection
+[03:55:50]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[03:55:50]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[03:55:50]     ✓ Conf=0.5625 River=12407 Time=31.7s
+[03:55:50] 
+  [108/190] Year 2010 — Without Natural Water Rejection
+[03:57:49]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[03:57:49]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[03:57:49]     ✓ Conf=0.5396 River=12597 Time=119.1s
+[03:57:49] 
+  [109/190] Year 2020 — Without Natural Water Rejection
+[04:00:02]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[04:00:02]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[04:00:02]     ✓ Conf=0.5517 River=29605 Time=132.8s
+[04:00:02] 
+  [110/190] Year 2025 — Without Natural Water Rejection
+[04:01:52]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[04:01:52]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[04:01:52]     ✓ Conf=0.5646 River=29617 Time=109.5s
+[04:01:52] 
+════════════════════════════════════════════════════════════════════════
+[04:01:52]   VARIANT: Without Cross-Sensor Harmonization
+[04:01:52]   Key: no_harmonization
+[04:01:52]   Category: harmonization
+[04:01:52]   Description: Ablation: Roy et al. 2016 L5/L7→OLI harmonization coefficients disabled
+[04:01:52] ════════════════════════════════════════════════════════════════════════
+[04:01:52] 
+  [111/190] Year 1990 — Without Cross-Sensor Harmonization
+[04:02:53]     ✓ GMW: OA=0.8004 F1=0.8891 κ=0.0
+[04:02:53]     ✓ JRC: All-Water F1=0.9447 Pond F1=0.0
+[04:02:53]     ✓ Conf=0.5337 River=13510 Time=61.9s
+[04:02:53] 
+  [112/190] Year 2000 — Without Cross-Sensor Harmonization
+[04:03:32]     ✓ GMW: OA=0.8319 F1=0.9082 κ=0.0
+[04:03:32]     ✓ JRC: All-Water F1=0.947 Pond F1=0.0
+[04:03:32]     ✓ Conf=0.5546 River=12656 Time=38.6s
+[04:03:32] 
+  [113/190] Year 2010 — Without Cross-Sensor Harmonization
+[04:05:19]     ✓ GMW: OA=0.8643 F1=0.9272 κ=0.0
+[04:05:19]     ✓ JRC: All-Water F1=0.9473 Pond F1=0.0
+[04:05:19]     ✓ Conf=0.53 River=12958 Time=106.8s
+[04:05:19] 
+  [114/190] Year 2020 — Without Cross-Sensor Harmonization
+[04:07:54]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[04:07:54]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[04:07:54]     ✓ Conf=0.5517 River=29605 Time=155.5s
+[04:07:54] 
+  [115/190] Year 2025 — Without Cross-Sensor Harmonization
+[04:09:44]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[04:09:44]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[04:09:44]     ✓ Conf=0.5646 River=29617 Time=109.8s
+[04:09:44] 
+════════════════════════════════════════════════════════════════════════
+[04:09:44]   VARIANT: Without CCDC Break Detection
+[04:09:44]   Key: no_ccdc
+[04:09:44]   Category: ccdc
+[04:09:44]   Description: Ablation: Continuous Change Detection and Classification break features disabled
+[04:09:44] ════════════════════════════════════════════════════════════════════════
+[04:09:44] 
+  [116/190] Year 1990 — Without CCDC Break Detection
+[04:11:09]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[04:11:09]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[04:11:09]     ✓ Conf=0.544 River=13279 Time=84.6s
+[04:11:09] 
+  [117/190] Year 2000 — Without CCDC Break Detection
+[04:11:53]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[04:11:53]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[04:11:53]     ✓ Conf=0.5625 River=12407 Time=44.0s
+[04:11:53] 
+  [118/190] Year 2010 — Without CCDC Break Detection
+[04:14:07]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[04:14:07]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[04:14:07]     ✓ Conf=0.5396 River=12597 Time=134.4s
+[04:14:07] 
+  [119/190] Year 2020 — Without CCDC Break Detection
+[04:16:55]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[04:16:55]     ✓ JRC: All-Water F1=0.9425 Pond F1=0.0
+[04:16:55]     ✓ Conf=0.5472 River=29605 Time=167.7s
+[04:16:55] 
+  [120/190] Year 2025 — Without CCDC Break Detection
+[04:19:09]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[04:19:09]     ✓ JRC: All-Water F1=0.9421 Pond F1=0.0
+[04:19:09]     ✓ Conf=0.5615 River=29617 Time=134.2s
+[04:19:09] 
+════════════════════════════════════════════════════════════════════════
+[04:19:09]   VARIANT: Without HMM Smoothing
+[04:19:09]   Key: no_hmm
+[04:19:09]   Category: hmm
+[04:19:09]   Description: Ablation: Scene-level + pond-level Hidden Markov Model Viterbi smoothing disabled
+[04:19:09] ════════════════════════════════════════════════════════════════════════
+[04:19:09] 
+  [121/190] Year 1990 — Without HMM Smoothing
+[04:20:48]     ✓ GMW: OA=0.8455 F1=0.9163 κ=0.0
+[04:20:48]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[04:20:48]     ✓ Conf=0.3704 River=13279 Time=98.9s
+[04:20:48] 
+  [122/190] Year 2000 — Without HMM Smoothing
+[04:21:51]     ✓ GMW: OA=0.8585 F1=0.9239 κ=0.0
+[04:21:51]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[04:21:51]     ✓ Conf=0.4029 River=12407 Time=63.1s
+[04:21:51] 
+  [123/190] Year 2010 — Without HMM Smoothing
+[04:24:17]     ✓ GMW: OA=0.8935 F1=0.9438 κ=0.0
+[04:24:17]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[04:24:17]     ✓ Conf=0.3694 River=12597 Time=146.2s
+[04:24:17] 
+  [124/190] Year 2020 — Without HMM Smoothing
+[04:27:24]     ✓ GMW: OA=0.8748 F1=0.9332 κ=0.0
+[04:27:24]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[04:27:24]     ✓ Conf=0.3784 River=29605 Time=186.8s
+[04:27:24] 
+  [125/190] Year 2025 — Without HMM Smoothing
+[04:30:27]     ✓ GMW: OA=0.8861 F1=0.9396 κ=0.0
+[04:30:27]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[04:30:27]     ✓ Conf=0.3969 River=29617 Time=183.1s
+[04:30:27] 
+════════════════════════════════════════════════════════════════════════
+[04:30:27]   VARIANT: Without GMW Mangrove Anchor
+[04:30:27]   Key: no_gmw_anchor
+[04:30:27]   Category: gmw
+[04:30:27]   Description: Ablation: Global Mangrove Watch baseline injection for S1 classification disabled
+[04:30:27] ════════════════════════════════════════════════════════════════════════
+[04:30:27] 
+  [126/190] Year 1990 — Without GMW Mangrove Anchor
+[04:32:09]     ✓ GMW: OA=0.8292 F1=0.9066 κ=0.0
+[04:32:09]     ✓ JRC: All-Water F1=0.9453 Pond F1=0.0
+[04:32:09]     ✓ Conf=0.5437 River=13405 Time=101.8s
+[04:32:09] 
+  [127/190] Year 2000 — Without GMW Mangrove Anchor
+[04:33:17]     ✓ GMW: OA=0.8332 F1=0.909 κ=0.0
+[04:33:17]     ✓ JRC: All-Water F1=0.9479 Pond F1=0.0
+[04:33:17]     ✓ Conf=0.5611 River=12504 Time=67.8s
+[04:33:17] 
+  [128/190] Year 2010 — Without GMW Mangrove Anchor
+[04:36:15]     ✓ GMW: OA=0.861 F1=0.9253 κ=0.0
+[04:36:15]     ✓ JRC: All-Water F1=0.9478 Pond F1=0.0
+[04:36:15]     ✓ Conf=0.5391 River=12760 Time=178.1s
+[04:36:15] 
+  [129/190] Year 2020 — Without GMW Mangrove Anchor
+[04:39:29]     ✓ GMW: OA=0.8293 F1=0.9067 κ=0.0
+[04:39:29]     ✓ JRC: All-Water F1=0.9263 Pond F1=0.0263
+[04:39:29]     ✓ Conf=0.5508 River=29933 Time=194.2s
+[04:39:29] 
+  [130/190] Year 2025 — Without GMW Mangrove Anchor
+[04:42:40]     ✓ GMW: OA=0.8262 F1=0.9048 κ=0.0
+[04:42:40]     ✓ JRC: All-Water F1=0.9381 Pond F1=0.0273
+[04:42:40]     ✓ Conf=0.5633 River=29901 Time=191.4s
+[04:42:40] 
+════════════════════════════════════════════════════════════════════════
+[04:42:40]   VARIANT: Without Hydrodynamic Proxies
+[04:42:40]   Key: no_hydro
+[04:42:40]   Category: hydro
+[04:42:40]   Description: Ablation: Tidal exposure proxy + hydro connectivity features disabled
+[04:42:40] ════════════════════════════════════════════════════════════════════════
+[04:42:40] 
+  [131/190] Year 1990 — Without Hydrodynamic Proxies
+[04:44:19]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[04:44:19]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[04:44:19]     ✓ Conf=0.544 River=13279 Time=99.0s
+[04:44:19] 
+  [132/190] Year 2000 — Without Hydrodynamic Proxies
+[04:45:07]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[04:45:07]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[04:45:07]     ✓ Conf=0.5625 River=12407 Time=47.7s
+[04:45:07] 
+  [133/190] Year 2010 — Without Hydrodynamic Proxies
+[04:47:43]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[04:47:43]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[04:47:43]     ✓ Conf=0.5396 River=12597 Time=156.1s
+[04:47:43] 
+  [134/190] Year 2020 — Without Hydrodynamic Proxies
+[04:51:31]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[04:51:31]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[04:51:31]     ✓ Conf=0.5517 River=29605 Time=227.4s
+[04:51:31] 
+  [135/190] Year 2025 — Without Hydrodynamic Proxies
+[04:54:49]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[04:54:49]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[04:54:49]     ✓ Conf=0.5646 River=29617 Time=198.3s
+[04:54:49] 
+════════════════════════════════════════════════════════════════════════
+[04:54:49]   VARIANT: Without Tidal Normalization
+[04:54:49]   Key: no_tidal_norm
+[04:54:49]   Category: tidal
+[04:54:49]   Description: Ablation: SAR water fraction filtering for low-tide selection disabled
+[04:54:49] ════════════════════════════════════════════════════════════════════════
+[04:54:49] 
+  [136/190] Year 1990 — Without Tidal Normalization
+[04:56:03]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[04:56:03]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[04:56:03]     ✓ Conf=0.544 River=13279 Time=74.4s
+[04:56:03] 
+  [137/190] Year 2000 — Without Tidal Normalization
+[04:56:41]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[04:56:41]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[04:56:41]     ✓ Conf=0.5625 River=12407 Time=37.9s
+[04:56:41] 
+  [138/190] Year 2010 — Without Tidal Normalization
+[04:59:04]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[04:59:04]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[04:59:04]     ✓ Conf=0.5396 River=12597 Time=143.0s
+[04:59:04] 
+  [139/190] Year 2020 — Without Tidal Normalization
+[05:02:04]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[05:02:04]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[05:02:04]     ✓ Conf=0.5468 River=29605 Time=179.6s
+[05:02:04] 
+  [140/190] Year 2025 — Without Tidal Normalization
+[05:05:10]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[05:05:10]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[05:05:10]     ✓ Conf=0.5619 River=29617 Time=186.5s
+[05:05:10] 
+════════════════════════════════════════════════════════════════════════
+[05:05:10]   VARIANT: Without SNIC Segmentation
+[05:05:10]   Key: no_snic
+[05:05:10]   Category: snic
+[05:05:10]   Description: Ablation: Super-pixel SNIC segmentation for pond extraction disabled
+[05:05:10] ════════════════════════════════════════════════════════════════════════
+[05:05:10] 
+  [141/190] Year 1990 — Without SNIC Segmentation
+[05:06:34]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[05:06:34]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[05:06:34]     ✓ Conf=0.544 River=13279 Time=83.5s
+[05:06:34] 
+  [142/190] Year 2000 — Without SNIC Segmentation
+[05:07:18]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[05:07:18]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[05:07:18]     ✓ Conf=0.5625 River=12407 Time=44.1s
+[05:07:18] 
+  [143/190] Year 2010 — Without SNIC Segmentation
+[05:09:35]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[05:09:35]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[05:09:35]     ✓ Conf=0.5396 River=12597 Time=136.7s
+[05:09:35] 
+  [144/190] Year 2020 — Without SNIC Segmentation
+[05:14:02]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[05:14:02]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[05:14:02]     ✓ Conf=0.5517 River=29605 Time=266.9s
+[05:14:02] 
+  [145/190] Year 2025 — Without SNIC Segmentation
+[05:16:54]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[05:16:54]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[05:16:54]     ✓ Conf=0.5646 River=29617 Time=172.6s
+[05:16:54] 
+════════════════════════════════════════════════════════════════════════
+[05:16:54]   VARIANT: Without Adaptive Thresholds
+[05:16:54]   Key: no_adaptive_thresh
+[05:16:54]   Category: thresholds
+[05:16:54]   Description: Ablation: Per-image percentile-based thresholding disabled — fixed thresholds only
+[05:16:54] ════════════════════════════════════════════════════════════════════════
+[05:16:54] 
+  [146/190] Year 1990 — Without Adaptive Thresholds
+[05:18:19]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[05:18:19]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[05:18:19]     ✓ Conf=0.544 River=13279 Time=84.9s
+[05:18:19] 
+  [147/190] Year 2000 — Without Adaptive Thresholds
+[05:18:59]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[05:18:59]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[05:18:59]     ✓ Conf=0.5625 River=12407 Time=39.8s
+[05:18:59] 
+  [148/190] Year 2010 — Without Adaptive Thresholds
+[05:21:26]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[05:21:26]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[05:21:26]     ✓ Conf=0.5396 River=12597 Time=146.6s
+[05:21:26] 
+  [149/190] Year 2020 — Without Adaptive Thresholds
+[05:24:11]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[05:24:11]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[05:24:11]     ✓ Conf=0.5517 River=29605 Time=164.9s
+[05:24:11] 
+  [150/190] Year 2025 — Without Adaptive Thresholds
+[05:26:12]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[05:26:12]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[05:26:12]     ✓ Conf=0.5646 River=29617 Time=121.0s
+[05:26:12] 
+════════════════════════════════════════════════════════════════════════
+[05:26:12]   VARIANT: Without Elevation/Terrain Constraints
+[05:26:12]   Key: no_elevation
+[05:26:12]   Category: elevation
+[05:26:12]   Description: Ablation: DEM + slope + TWI filtering disabled
+[05:26:12] ════════════════════════════════════════════════════════════════════════
+[05:26:12] 
+  [151/190] Year 1990 — Without Elevation/Terrain Constraints
+[05:27:46]     ✓ GMW: OA=0.8431 F1=0.9149 κ=0.0
+[05:27:46]     ✓ JRC: All-Water F1=0.9318 Pond F1=0.0133
+[05:27:46]     ✓ Conf=0.5409 River=11507 Time=94.9s
+[05:27:46] 
+  [152/190] Year 2000 — Without Elevation/Terrain Constraints
+[05:28:37]     ✓ GMW: OA=0.853 F1=0.9207 κ=0.0
+[05:28:37]     ✓ JRC: All-Water F1=0.8893 Pond F1=0.0982
+[05:28:37]     ✓ Conf=0.5525 River=11504 Time=50.7s
+[05:28:37] 
+  [153/190] Year 2010 — Without Elevation/Terrain Constraints
+[05:31:46]     ✓ GMW: OA=0.8857 F1=0.9394 κ=0.0
+[05:31:46]     ✓ JRC: All-Water F1=0.8986 Pond F1=0.1056
+[05:31:46]     ✓ Conf=0.5309 River=11837 Time=188.7s
+[05:31:46] 
+  [154/190] Year 2020 — Without Elevation/Terrain Constraints
+[05:36:01]     ✓ GMW: OA=0.8625 F1=0.9262 κ=0.0
+[05:36:01]     ✓ JRC: All-Water F1=0.846 Pond F1=0.1045
+[05:36:01]     ✓ Conf=0.5137 River=26224 Time=254.9s
+[05:36:01] 
+  [155/190] Year 2025 — Without Elevation/Terrain Constraints
+[05:40:10]     ✓ GMW: OA=0.874 F1=0.9328 κ=0.0
+[05:40:10]     ✓ JRC: All-Water F1=0.8504 Pond F1=0.1042
+[05:40:10]     ✓ Conf=0.5302 River=26152 Time=248.8s
+[05:40:10] 
+════════════════════════════════════════════════════════════════════════
+[05:40:10]   VARIANT: Without SoilGrids Features
+[05:40:10]   Key: no_soilgrids
+[05:40:10]   Category: soilgrids
+[05:40:10]   Description: Ablation: Sand/SOC contextual features from SoilGrids disabled
+[05:40:10] ════════════════════════════════════════════════════════════════════════
+[05:40:10] 
+  [156/190] Year 1990 — Without SoilGrids Features
+[05:42:02]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[05:42:02]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[05:42:02]     ✓ Conf=0.544 River=13279 Time=112.3s
+[05:42:02] 
+  [157/190] Year 2000 — Without SoilGrids Features
+[05:43:01]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[05:43:01]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[05:43:01]     ✓ Conf=0.5625 River=12407 Time=59.0s
+[05:43:01] 
+  [158/190] Year 2010 — Without SoilGrids Features
+[05:45:46]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[05:45:46]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[05:45:46]     ✓ Conf=0.5396 River=12597 Time=165.3s
+[05:45:46] 
+  [159/190] Year 2020 — Without SoilGrids Features
+[05:49:18]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[05:49:18]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[05:49:18]     ✓ Conf=0.5517 River=29605 Time=212.2s
+[05:49:18] 
+  [160/190] Year 2025 — Without SoilGrids Features
+[05:53:00]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[05:53:00]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[05:53:00]     ✓ Conf=0.5646 River=29617 Time=221.4s
+[05:53:00] 
+════════════════════════════════════════════════════════════════════════
+[05:53:00]   VARIANT: Without Temporal Features in Stage Classifier
+[05:53:00]   Key: no_temporal_in_stage
+[05:53:00]   Category: temporal_stage
+[05:53:00]   Description: Ablation: ndvi_trend_slope/cv not used in pixel-level stage classification
+[05:53:00] ════════════════════════════════════════════════════════════════════════
+[05:53:00] 
+  [161/190] Year 1990 — Without Temporal Features in Stage Classifier
+[05:54:21]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[05:54:21]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[05:54:21]     ✓ Conf=0.544 River=13279 Time=81.3s
+[05:54:21] 
+  [162/190] Year 2000 — Without Temporal Features in Stage Classifier
+[05:55:02]     ✓ GMW: OA=0.8558 F1=0.9223 κ=0.0
+[05:55:02]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[05:55:02]     ✓ Conf=0.5625 River=12407 Time=41.2s
+[05:55:02] 
+  [163/190] Year 2010 — Without Temporal Features in Stage Classifier
+[05:57:37]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[05:57:37]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[05:57:37]     ✓ Conf=0.5396 River=12597 Time=154.7s
+[05:57:37] 
+  [164/190] Year 2020 — Without Temporal Features in Stage Classifier
+[06:01:05]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[06:01:05]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[06:01:05]     ✓ Conf=0.5517 River=29605 Time=208.1s
+[06:01:05] 
+  [165/190] Year 2025 — Without Temporal Features in Stage Classifier
+[06:04:15]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[06:04:15]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[06:04:15]     ✓ Conf=0.5646 River=29617 Time=190.3s
+[06:04:15] 
+════════════════════════════════════════════════════════════════════════
+[06:04:15]   VARIANT: Without SAR + Temporal Features
+[06:04:15]   Key: no_sar_no_temporal
+[06:04:15]   Category: combination
+[06:04:15]   Description: Ablation: Both SAR and all temporal features removed — static optical only
+[06:04:15] ════════════════════════════════════════════════════════════════════════
+[06:04:15] 
+  [166/190] Year 1990 — Without SAR + Temporal Features
+[06:05:00]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[06:05:00]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[06:05:00]     ✓ Conf=0.544 River=13279 Time=44.6s
+[06:05:00] 
+  [167/190] Year 2000 — Without SAR + Temporal Features
+[06:05:21]     ✓ GMW: OA=0.8489 F1=0.9183 κ=0.0
+[06:05:21]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[06:05:21]     ✓ Conf=0.5625 River=12407 Time=21.2s
+[06:05:21] 
+  [168/190] Year 2010 — Without SAR + Temporal Features
+[06:06:27]     ✓ GMW: OA=0.8868 F1=0.94 κ=0.0
+[06:06:27]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[06:06:27]     ✓ Conf=0.5396 River=12597 Time=65.4s
+[06:06:27] 
+  [169/190] Year 2020 — Without SAR + Temporal Features
+[06:10:58]     ✓ GMW: OA=0.8631 F1=0.9265 κ=0.0
+[06:10:58]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[06:10:58]     ✓ Conf=0.5688 River=29605 Time=271.5s
+[06:10:58] 
+  [170/190] Year 2025 — Without SAR + Temporal Features
+[06:13:24]     ✓ GMW: OA=0.8731 F1=0.9323 κ=0.0
+[06:13:24]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[06:13:24]     ✓ Conf=0.5745 River=29617 Time=146.0s
+[06:13:24] 
+════════════════════════════════════════════════════════════════════════
+[06:13:24]   VARIANT: Without River Mask + Hydrodynamic Proxies
+[06:13:24]   Key: no_river_no_hydro
+[06:13:24]   Category: combination
+[06:13:24]   Description: Ablation: All water body rejection and tidal/hydro features removed
+[06:13:24] ════════════════════════════════════════════════════════════════════════
+[06:13:24] 
+  [171/190] Year 1990 — Without River Mask + Hydrodynamic Proxies
+[06:15:26]     ✓ GMW: OA=0.8441 F1=0.9155 κ=0.0
+[06:15:26]     ✓ JRC: All-Water F1=0.956 Pond F1=0.0
+[06:15:26]     ✓ Conf=0.5459 River=11245 Time=122.2s
+[06:15:26] 
+  [172/190] Year 2000 — Without River Mask + Hydrodynamic Proxies
+[06:16:23]     ✓ GMW: OA=0.8581 F1=0.9236 κ=0.0
+[06:16:23]     ✓ JRC: All-Water F1=0.956 Pond F1=0.0
+[06:16:23]     ✓ Conf=0.5618 River=11240 Time=56.4s
+[06:16:23] 
+  [173/190] Year 2010 — Without River Mask + Hydrodynamic Proxies
+[06:19:38]     ✓ GMW: OA=0.8895 F1=0.9415 κ=0.0
+[06:19:38]     ✓ JRC: All-Water F1=0.956 Pond F1=0.0
+[06:19:38]     ✓ Conf=0.5379 River=11245 Time=195.5s
+[06:19:38] 
+  [174/190] Year 2020 — Without River Mask + Hydrodynamic Proxies
+[06:23:34]     ✓ GMW: OA=0.866 F1=0.9282 κ=0.0
+[06:23:34]     ✓ JRC: All-Water F1=0.9392 Pond F1=0.0264
+[06:23:34]     ✓ Conf=0.553 River=25291 Time=235.9s
+[06:23:34] 
+  [175/190] Year 2025 — Without River Mask + Hydrodynamic Proxies
+[06:27:08]     ✓ GMW: OA=0.876 F1=0.9339 κ=0.0
+[06:27:08]     ✓ JRC: All-Water F1=0.9524 Pond F1=0.0283
+[06:27:08]     ✓ Conf=0.5666 River=25291 Time=214.2s
+[06:27:08] 
+════════════════════════════════════════════════════════════════════════
+[06:27:08]   VARIANT: Without MESMA + CWI
+[06:27:08]   Key: no_unmixing_no_cwi
+[06:27:08]   Category: combination
+[06:27:08]   Description: Ablation: Both sub-pixel unmixing and composite water index removed
+[06:27:08] ════════════════════════════════════════════════════════════════════════
+[06:27:08] 
+  [176/190] Year 1990 — Without MESMA + CWI
+[06:29:09]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[06:29:09]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[06:29:09]     ✓ Conf=0.5441 River=13279 Time=120.9s
+[06:29:09] 
+  [177/190] Year 2000 — Without MESMA + CWI
+[06:30:30]     ✓ GMW: OA=0.8559 F1=0.9224 κ=0.0
+[06:30:30]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[06:30:30]     ✓ Conf=0.5632 River=12407 Time=81.1s
+[06:30:30] 
+  [178/190] Year 2010 — Without MESMA + CWI
+[06:33:44]     ✓ GMW: OA=0.8869 F1=0.9401 κ=0.0
+[06:33:44]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[06:33:44]     ✓ Conf=0.5396 River=12597 Time=193.3s
+[06:33:44] 
+  [179/190] Year 2020 — Without MESMA + CWI
+[06:39:54]     ✓ GMW: OA=0.8632 F1=0.9266 κ=0.0
+[06:39:54]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[06:39:54]     ✓ Conf=0.5518 River=29605 Time=370.0s
+[06:39:54] 
+  [180/190] Year 2025 — Without MESMA + CWI
+[06:43:20]     ✓ GMW: OA=0.8733 F1=0.9324 κ=0.0
+[06:43:20]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[06:43:20]     ✓ Conf=0.5647 River=29617 Time=206.3s
+[06:43:20] 
+════════════════════════════════════════════════════════════════════════
+[06:43:20]   VARIANT: Minimal Spectral (NDVI+MNDWI only)
+[06:43:20]   Key: minimal_spectral
+[06:43:20]   Category: combination
+[06:43:20]   Description: Ablation: All spectral indices except NDVI and MNDWI removed — most stripped classification
+[06:43:20] ════════════════════════════════════════════════════════════════════════
+[06:43:20] 
+  [181/190] Year 1990 — Minimal Spectral (NDVI+MNDWI only)
+[06:44:26]     ✓ GMW: OA=0.8425 F1=0.9145 κ=0.0
+[06:44:26]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[06:44:26]     ✓ Conf=0.5441 River=13279 Time=66.5s
+[06:44:26] 
+  [182/190] Year 2000 — Minimal Spectral (NDVI+MNDWI only)
+[06:45:23]     ✓ GMW: OA=0.8489 F1=0.9183 κ=0.0
+[06:45:23]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[06:45:23]     ✓ Conf=0.5633 River=12407 Time=56.6s
+[06:45:23] 
+  [183/190] Year 2010 — Minimal Spectral (NDVI+MNDWI only)
+[06:48:08]     ✓ GMW: OA=0.8869 F1=0.9401 κ=0.0
+[06:48:08]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[06:48:08]     ✓ Conf=0.5396 River=12597 Time=164.6s
+[06:48:08] 
+  [184/190] Year 2020 — Minimal Spectral (NDVI+MNDWI only)
+[06:50:08]     ✓ GMW: OA=0.8632 F1=0.9266 κ=0.0
+[06:50:08]     ✓ JRC: All-Water F1=0.9271 Pond F1=0.0263
+[06:50:08]     ✓ Conf=0.5689 River=29605 Time=120.6s
+[06:50:08] 
+  [185/190] Year 2025 — Minimal Spectral (NDVI+MNDWI only)
+[06:51:58]     ✓ GMW: OA=0.8733 F1=0.9324 κ=0.0
+[06:51:58]     ✓ JRC: All-Water F1=0.939 Pond F1=0.0273
+[06:51:58]     ✓ Conf=0.5746 River=29617 Time=109.3s
+[06:51:58] 
+════════════════════════════════════════════════════════════════════════
+[06:51:58]   VARIANT: Without CCDC + HMM
+[06:51:58]   Key: no_ccdc_no_hmm
+[06:51:58]   Category: combination
+[06:51:58]   Description: Ablation: Both temporal segmentation and sequence smoothing removed
+[06:51:58] ════════════════════════════════════════════════════════════════════════
+[06:51:58] 
+  [186/190] Year 1990 — Without CCDC + HMM
+[06:53:03]     ✓ GMW: OA=0.8455 F1=0.9163 κ=0.0
+[06:53:03]     ✓ JRC: All-Water F1=0.9454 Pond F1=0.0
+[06:53:03]     ✓ Conf=0.3704 River=13279 Time=65.5s
+[06:53:03] 
+  [187/190] Year 2000 — Without CCDC + HMM
+[06:53:46]     ✓ GMW: OA=0.8585 F1=0.9239 κ=0.0
+[06:53:46]     ✓ JRC: All-Water F1=0.9481 Pond F1=0.0
+[06:53:46]     ✓ Conf=0.4029 River=12407 Time=43.3s
+[06:53:46] 
+  [188/190] Year 2010 — Without CCDC + HMM
+[06:55:39]     ✓ GMW: OA=0.8935 F1=0.9438 κ=0.0
+[06:55:39]     ✓ JRC: All-Water F1=0.9484 Pond F1=0.0
+[06:55:39]     ✓ Conf=0.3694 River=12597 Time=113.0s
+[06:55:39] 
+  [189/190] Year 2020 — Without CCDC + HMM
+[06:58:16]     ✓ GMW: OA=0.8748 F1=0.9332 κ=0.0
+[06:58:17]     ✓ JRC: All-Water F1=0.9425 Pond F1=0.0
+[06:58:17]     ✓ Conf=0.3739 River=29605 Time=157.1s
+[06:58:17] 
+  [190/190] Year 2025 — Without CCDC + HMM
+[07:01:32]     ✓ GMW: OA=0.8861 F1=0.9396 κ=0.0
+[07:01:32]     ✓ JRC: All-Water F1=0.9421 Pond F1=0.0
+[07:01:32]     ✓ Conf=0.3937 River=29617 Time=195.2s
+[07:01:32] 
+========================================================================
+[07:01:32]   GENERATING ABLATION STUDY OUTPUTS
+[07:01:32] ========================================================================
+[07:01:32]   ✓ Full results: M:\BABA ADS\DIP\outputs\ablation_study\ablation_results_20260401_001551.json
+[07:01:32]   ✓ CSV summary: M:\BABA ADS\DIP\outputs\ablation_study\ablation_summary_20260401_001551.csv
+[07:01:32]   ✓ Delta analysis: M:\BABA ADS\DIP\outputs\ablation_study\ablation_delta_analysis_20260401_001551.csv
+[07:01:32]   ✓ Component ranking: M:\BABA ADS\DIP\outputs\ablation_study\ablation_component_ranking_20260401_001551.csv
+[07:01:32]   ✓ LaTeX table: M:\BABA ADS\DIP\outputs\ablation_study\ablation_latex_table_20260401_001551.tex
+[07:01:32]   ✓ Text report: M:\BABA ADS\DIP\outputs\ablation_study\ablation_report_20260401_001551.txt
+[07:01:32] 
+========================================================================
+[07:01:32]   ABLATION STUDY COMPLETE
+[07:01:32]   Total runtime: 24340s (405.7 min)
+[07:01:32]   Results in: M:\BABA ADS\DIP\outputs\ablation_study
+[07:01:32] ========================================================================

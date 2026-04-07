@@ -1,0 +1,38 @@
+variant,name,category,Δ_gmw_oa,Δ_gmw_f1,Δ_gmw_kappa,Δ_gmw_iou,Δ_jrc_all_water_f1,Δ_jrc_all_water_kappa,Δ_jrc_pond_f1,Δ_jrc_pond_kappa,Δ_mean_confidence,avg_delta,impact_rank
+no_elevation,Without Elevation/Terrain Constraints,elevation,0.0001,0.0001,0.0,0.0001,-0.0848,-0.5432,0.0775,-0.4794,-0.0361,-0.1184,1
+no_hmm,Without HMM Smoothing,hmm,0.0123,0.007,0.0,0.0123,0.0,0.0,0.0,0.0,-0.1705,-0.0154,2
+no_gmw_anchor,Without GMW Mangrove Anchor,gmw,-0.0404,-0.0236,0.0,-0.0404,-0.0008,-0.0035,0.0,-0.0001,-0.001,-0.0122,3
+no_ccdc_no_hmm,Without CCDC + HMM,combination,0.0123,0.007,0.0,0.0123,0.0093,0.0425,-0.0268,0.0425,-0.1743,-0.0084,4
+no_edge_density,Without Edge Density,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0158,-0.0018,5
+no_tidal_norm,Without Tidal Normalization,tidal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0038,-0.0004,6
+no_cwi,Without CWI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7
+no_awei,Without AWEI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8
+no_cmri,Without CMRI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9
+no_mmri,Without MMRI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10
+no_savi,Without SAVI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11
+no_gndvi,Without GNDVI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12
+no_ndbi,Without NDBI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13
+no_ndti,Without NDTI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14
+no_ndci,Without NDCI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,15
+no_turbidity,Without Turbidity Proxy,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16
+no_lswi,Without LSWI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,17
+no_evi,Without EVI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,18
+no_ndmi,Without NDMI,spectral_indices,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,19
+no_unmixing,Without Spectral Unmixing (MESMA),unmixing,0.0001,0.0001,0.0,0.0001,0.0,0.0,0.0,0.0,0.0001,0.0,20
+no_optical_temporal,Without Optical Temporal Features,temporal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,21
+no_sar_temporal,Without SAR Temporal Features,temporal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,22
+no_dip,Without DIP Enhancement,dip,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,23
+no_natural_water_rejection,Without Natural Water Rejection,water_rejection,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,24
+no_harmonization,Without Cross-Sensor Harmonization,harmonization,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,25
+no_hydro,Without Hydrodynamic Proxies,hydro,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,26
+no_snic,Without SNIC Segmentation,snic,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,27
+no_adaptive_thresh,Without Adaptive Thresholds,thresholds,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,28
+no_soilgrids,Without SoilGrids Features,soilgrids,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,29
+no_temporal_in_stage,Without Temporal Features in Stage Classifier,temporal_stage,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,30
+no_unmixing_no_cwi,Without MESMA + CWI,combination,0.0001,0.0001,0.0,0.0001,0.0,0.0,0.0,0.0,0.0001,0.0,31
+no_sar,Without SAR (Sentinel-1),sar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0135,0.0015,32
+no_sar_no_temporal,Without SAR + Temporal Features,combination,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0135,0.0015,33
+minimal_spectral,Minimal Spectral (NDVI+MNDWI only),combination,0.0001,0.0001,0.0,0.0001,0.0,0.0,0.0,0.0,0.0136,0.0015,34
+no_ccdc,Without CCDC Break Detection,ccdc,0.0,0.0,0.0,0.0,0.0093,0.0425,-0.0268,0.0425,-0.0037,0.0071,35
+no_river_mask,Without River Masking,river,0.0029,0.0016,0.0,0.0029,0.0128,0.0506,0.0005,-0.0017,0.0017,0.0079,36
+no_river_no_hydro,Without River Mask + Hydrodynamic Proxies,combination,0.0029,0.0016,0.0,0.0029,0.0128,0.0506,0.0005,-0.0017,0.0017,0.0079,37

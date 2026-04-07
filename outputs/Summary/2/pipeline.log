@@ -1,0 +1,28 @@
+2026-04-01 05:14:01,910 [PIPELINE] Starting stream processing: mode=historical, 1 epoch(s)
+2026-04-01 05:14:06,021 [PIPELINE]   [2026] Feature stack prepared
+2026-04-01 05:14:06,172 [PIPELINE]   [2026] River mask accumulated for temporal persistence
+2026-04-01 05:14:32,004 [PIPELINE]   [2026] RIVER MASK DEBUG: 29747 pixels wiped as river (S0) = 11.1% of scene
+2026-04-01 05:14:32,005 [PIPELINE]   [2026] Stage distribution: {1: 68.3, 2: 5.0, 3: 26.8} (total=237789, river_S0=29747)
+2026-04-01 05:14:32,005 [PIPELINE]     S1: 68.3%
+2026-04-01 05:14:32,005 [PIPELINE]     S2: 5.0%
+2026-04-01 05:14:32,006 [PIPELINE]     S3: 26.8%
+2026-04-01 05:14:32,006 [PIPELINE]   [2026] Resolution: sensor=sentinel2_sr, summary_scale=20m, target_scale=10m
+2026-04-01 05:17:03,746 [PIPELINE] [2026] Extracted 3000 candidate ponds in 123.3s
+2026-04-01 05:17:12,673 [PIPELINE] [2026] Exported polygon-only thumbnail: polygons_2026.png (3000 polygons)
+2026-04-01 05:17:12,675 [PIPELINE] [2026] Thumbnail exports completed
+2026-04-01 05:18:50,237 [PIPELINE]   [GT] recall=0.0 matched=0/10
+2026-04-01 05:19:23,473 [ACCURACY] GMW (year=2026): OA=87.04%, F1=93.07%, Kappa=0.0000, IoU=0.8704, P=100.00%, R=87.04%
+2026-04-01 05:19:23,474 [PIPELINE]   [GMW] year=2026 OA=87.04% F1=93.07% Kappa=0.0000
+2026-04-01 05:19:57,624 [ACCURACY] JRC All-Water: OA=92.03%, F1=94.19%, Kappa=0.8153, IoU=0.8902
+2026-04-01 05:20:12,804 [compare] Found 10 stage maps, 5 RGB, 5 NDVI, 5 MNDWI thumbnails
+2026-04-01 05:20:12,924 [compare] Created: 01_rgb_progression.png (1380x480)
+2026-04-01 05:20:12,997 [compare] Created: 02_stage_progression.png (1658x480)
+2026-04-01 05:20:13,086 [compare] Created: 03_feature_evidence.png
+2026-04-01 05:20:13,138 [compare] Created: sidebyside_2013.png
+2026-04-01 05:20:13,190 [compare] Created: sidebyside_2016.png
+2026-04-01 05:20:13,248 [compare] Created: sidebyside_2019.png
+2026-04-01 05:20:13,307 [compare] Created: sidebyside_2023.png
+2026-04-01 05:20:13,367 [compare] Created: sidebyside_2026.png
+2026-04-01 05:20:13,368 [compare] Skipping ground truth comparison (no ground truth or stage images)
+2026-04-01 05:20:21,353 [compare] Created: 05_verified_transition_region.png
+2026-04-01 05:20:21,355 [compare] All comparison panels saved to M:\DIP\outputs\comparisons

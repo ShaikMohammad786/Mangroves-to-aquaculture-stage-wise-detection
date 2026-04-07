@@ -1,0 +1,35 @@
+ACCURACY ASSESSMENT SUMMARY
+Generated: 2026-04-01T02:03:19.700659
+AOI: Coringa Conversion Hotspot
+Epochs: 4
+Runtime: 3448s
+
+
+--- 1989 (Landsat 5) ---
+  Stage: S1
+  Confidence: 0.533
+  Validation: 0.631
+  Ponds: 0
+  GMW: OA=0.8101 F1=0.8951 Kappa=0.0000 IoU=0.8101
+  JRC (all water): OA=0.9241 F1=0.9444 Kappa=0.8250
+
+--- 2015 (HLS L30) ---
+  Stage: S2
+  Confidence: 0.292
+  Validation: 0.651
+  Ponds: 67
+  GMW: OA=0.8165 F1=0.8990 Kappa=0.0000 IoU=0.8165
+  JRC (all water): OA=0.9336 F1=0.9510 Kappa=0.8484
+
+--- 2018 (Sentinel-2 SR) ---
+  Stage: S5
+  Confidence: 0.467
+  Validation: 0.653
+  Ponds: 2975
+  GMW: OA=0.7772 F1=0.8746 Kappa=0.0000 IoU=0.7772
+
+--- 2026 (Sentinel-2 SR) ---
+  Stage: S5
+  Confidence: 0.572
+  Validation: 0.635
+  Ponds: 3000

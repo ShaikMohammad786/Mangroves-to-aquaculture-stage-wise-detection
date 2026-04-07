@@ -1,0 +1,38 @@
+rank,component,variant_key,category,avg_impact,gmw_f1_delta,gmw_kappa_delta,jrc_f1_delta,conf_delta,interpretation
+1,Without HMM Smoothing,no_hmm,hmm,0.0409,-0.007,0,0.0,0.1705,IMPORTANT — notable contribution
+2,Without CCDC + HMM,no_ccdc_no_hmm,combination,0.0395,-0.007,0,-0.0093,0.1743,IMPORTANT — notable contribution
+3,Without Elevation/Terrain Constraints,no_elevation,elevation,0.0302,-0.0001,0,0.0848,0.0361,IMPORTANT — notable contribution
+4,Without GMW Mangrove Anchor,no_gmw_anchor,gmw,0.0063,0.0236,0,0.0008,0.001,MODERATE — measurable improvement
+5,Without Edge Density,no_edge_density,spectral_indices,0.004,0.0,0,0.0,0.0158,MINOR — marginal contribution
+6,Without Tidal Normalization,no_tidal_norm,tidal,0.001,0.0,0,0.0,0.0038,MINOR — marginal contribution
+7,Without CWI,no_cwi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+8,Without AWEI,no_awei,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+9,Without CMRI,no_cmri,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+10,Without MMRI,no_mmri,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+11,Without SAVI,no_savi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+12,Without GNDVI,no_gndvi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+13,Without NDBI,no_ndbi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+14,Without NDTI,no_ndti,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+15,Without NDCI,no_ndci,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+16,Without Turbidity Proxy,no_turbidity,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+17,Without LSWI,no_lswi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+18,Without EVI,no_evi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+19,Without NDMI,no_ndmi,spectral_indices,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+20,Without Spectral Unmixing (MESMA),no_unmixing,unmixing,-0.0,-0.0001,0,0.0,-0.0001,NEGLIGIBLE — no measured benefit
+21,Without Optical Temporal Features,no_optical_temporal,temporal,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+22,Without SAR Temporal Features,no_sar_temporal,temporal,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+23,Without DIP Enhancement,no_dip,dip,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+24,Without Natural Water Rejection,no_natural_water_rejection,water_rejection,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+25,Without Cross-Sensor Harmonization,no_harmonization,harmonization,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+26,Without Hydrodynamic Proxies,no_hydro,hydro,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+27,Without SNIC Segmentation,no_snic,snic,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+28,Without Adaptive Thresholds,no_adaptive_thresh,thresholds,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+29,Without SoilGrids Features,no_soilgrids,soilgrids,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+30,Without Temporal Features in Stage Classifier,no_temporal_in_stage,temporal_stage,0.0,0.0,0,0.0,0.0,NEGLIGIBLE — no measured benefit
+31,Without MESMA + CWI,no_unmixing_no_cwi,combination,-0.0,-0.0001,0,0.0,-0.0001,NEGLIGIBLE — no measured benefit
+32,Without CCDC Break Detection,no_ccdc,ccdc,-0.0014,0.0,0,-0.0093,0.0037,NEGLIGIBLE — no measured benefit
+33,Without SAR (Sentinel-1),no_sar,sar,-0.0034,0.0,0,0.0,-0.0135,NEGLIGIBLE — no measured benefit
+34,Without SAR + Temporal Features,no_sar_no_temporal,combination,-0.0034,0.0,0,0.0,-0.0135,NEGLIGIBLE — no measured benefit
+35,Minimal Spectral (NDVI+MNDWI only),minimal_spectral,combination,-0.0034,-0.0001,0,0.0,-0.0136,NEGLIGIBLE — no measured benefit
+36,Without River Masking,no_river_mask,river,-0.004,-0.0016,0,-0.0128,-0.0017,NEGLIGIBLE — no measured benefit
+37,Without River Mask + Hydrodynamic Proxies,no_river_no_hydro,combination,-0.004,-0.0016,0,-0.0128,-0.0017,NEGLIGIBLE — no measured benefit

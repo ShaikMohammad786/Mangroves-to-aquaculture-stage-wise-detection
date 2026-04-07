@@ -1,0 +1,14 @@
+{
+  "before": {
+    "date": "2017-01-15",
+    "stage": 5,
+    "stage_name": "S5: Operational Pond",
+    "validation_score": 0.672
+  },
+  "after": {
+    "date": "2026-01-15",
+    "stage": 0,
+    "stage_name": "Unclassified",
+    "validation_score": 0.5
+  }
+}

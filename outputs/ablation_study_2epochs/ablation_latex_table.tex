@@ -1,0 +1,55 @@
+\begin{table*}[!t]
+\centering
+\caption{Ablation Study: Component Contribution Analysis for Mangrove-Aquaculture Transition Detection}
+\label{tab:ablation}
+\begin{tabular}{l|cccc|ccc|c}
+\hline
+\textbf{Configuration} & \textbf{OA} & \textbf{F1} & \textbf{$\kappa$} & \textbf{IoU} & \textbf{JRC F1} & \textbf{JRC $\kappa$} & \textbf{Pond F1} & \textbf{Conf.} \\
+\hline\hline
+\textbf{Full Pipeline (Baseline)} & \textbf{0.8681} & \textbf{0.9294} & \textbf{0.0000} & \textbf{0.8681} & \textbf{0.9330} & \textbf{0.7742} & \textbf{0.0268} & \textbf{0.5581} \\
+\hline
+Without CWI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without AWEI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without CMRI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without MMRI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without SAVI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without GNDVI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without NDBI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without NDTI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without NDCI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without Turbidity Proxy & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without LSWI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without EVI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without NDMI & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without Edge Density & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5423 \\
+Without Spectral Unmixing (MESMA) & 0.8682 & 0.9295 & 0.0000 & 0.8682 & 0.9330 & 0.7742 & 0.0268 & 0.5582 \\
+Without SAR (Sentinel-1) & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5716 \\
+Without Optical Temporal Features & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without SAR Temporal Features & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without DIP Enhancement & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without River Masking & 0.8710 & 0.9310 & 0.0000 & 0.8710 & 0.9458 & 0.8248 & 0.0273 & 0.5598 \\
+Without Natural Water Rejection & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without Cross-Sensor Harmonization & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without CCDC Break Detection & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9423 & 0.8167 & 0.0000 & 0.5544 \\
+Without HMM Smoothing & 0.8804 & 0.9364 & 0.0000 & 0.8804 & 0.9330 & 0.7742 & 0.0268 & 0.3876 \\
+Without GMW Mangrove Anchor & 0.8277 & 0.9058 & 0.0000 & 0.8277 & 0.9322 & 0.7707 & 0.0268 & 0.5571 \\
+Without Hydrodynamic Proxies & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without Tidal Normalization & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5543 \\
+Without SNIC Segmentation & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without Adaptive Thresholds & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without Elevation/Terrain Constraints & 0.8682 & 0.9295 & 0.0000 & 0.8682 & 0.8482 & 0.2310 & 0.1043 & 0.5220 \\
+Without SoilGrids Features & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without Temporal Features in Stage Cl... & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5581 \\
+Without SAR + Temporal Features & 0.8681 & 0.9294 & 0.0000 & 0.8681 & 0.9330 & 0.7742 & 0.0268 & 0.5716 \\
+Without River Mask + Hydrodynamic Pro... & 0.8710 & 0.9310 & 0.0000 & 0.8710 & 0.9458 & 0.8248 & 0.0273 & 0.5598 \\
+Without MESMA + CWI & 0.8682 & 0.9295 & 0.0000 & 0.8682 & 0.9330 & 0.7742 & 0.0268 & 0.5582 \\
+Minimal Spectral (NDVI+MNDWI only) & 0.8682 & 0.9295 & 0.0000 & 0.8682 & 0.9330 & 0.7742 & 0.0268 & 0.5717 \\
+Without CCDC + HMM & 0.8804 & 0.9364 & 0.0000 & 0.8804 & 0.9423 & 0.8167 & 0.0000 & 0.3838 \\
+\hline
+\end{tabular}
+\vspace{1mm}
+\begin{flushleft}
+\footnotesize OA = Overall Accuracy, F1 = F1-Score, $\kappa$ = Cohen's Kappa, IoU = Intersection over Union (Jaccard), Conf. = Mean Classification Confidence.
+\\ GMW = vs Global Mangrove Watch (Bunting et al. 2018), JRC = vs JRC Global Surface Water (Pekel et al. 2016).
+\end{flushleft}
+\end{table*}

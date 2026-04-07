@@ -1,0 +1,172 @@
+{
+  "aoi": [
+    {
+      "date": "1990-01-15",
+      "stage": 1,
+      "stage_name": "S1 Dense Mangrove",
+      "validation_score": 0.634,
+      "confidence": 0.544,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.885,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.885,
+        "2": 0.09,
+        "3": 0.025,
+        "4": 0.0,
+        "5": 0.0
+      }
+    },
+    {
+      "date": "1995-01-15",
+      "stage": 1,
+      "stage_name": "S1 Dense Mangrove",
+      "validation_score": 0.632,
+      "confidence": 0.539,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.997,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.778,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.778,
+        "2": 0.156,
+        "3": 0.066,
+        "4": 0.0,
+        "5": 0.0
+      }
+    },
+    {
+      "date": "2000-01-15",
+      "stage": 1,
+      "stage_name": "S1 Dense Mangrove",
+      "validation_score": 0.637,
+      "confidence": 0.562,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.997,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.718,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.718,
+        "2": 0.177,
+        "3": 0.105,
+        "4": 0.0,
+        "5": 0.0
+      }
+    },
+    {
+      "date": "2017-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.672,
+      "confidence": 0.521,
+      "polygon_count": 3000,
+      "scores": {
+        "mangrove_score": 0.999,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.734
+      },
+      "stage_probability": 0.94,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.06,
+        "5": 0.94
+      }
+    },
+    {
+      "date": "2020-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.841,
+      "confidence": 0.498,
+      "polygon_count": 2994,
+      "scores": {
+        "mangrove_score": 0.996,
+        "water_score": 0.832,
+        "elevation_score": 1.0,
+        "sar_score": 0.824
+      },
+      "stage_probability": 0.907,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.093,
+        "5": 0.907
+      }
+    },
+    {
+      "date": "2025-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.835,
+      "confidence": 0.534,
+      "polygon_count": 2995,
+      "scores": {
+        "mangrove_score": 0.995,
+        "water_score": 0.777,
+        "elevation_score": 1.0,
+        "sar_score": 0.859
+      },
+      "stage_probability": 0.938,
+      "uncertain": false,
+      "uncertainty_reason": "",
+      "stage_probabilities": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.062,
+        "5": 0.938
+      }
+    },
+    {
+      "date": "2026-01-15",
+      "stage": 5,
+      "stage_name": "S5 Operational Pond",
+      "validation_score": 0.5,
+      "confidence": 0.5,
+      "polygon_count": 0,
+      "scores": {
+        "mangrove_score": 0.5,
+        "water_score": 0.5,
+        "elevation_score": 0.5,
+        "sar_score": 0.5
+      },
+      "stage_probability": 0.2,
+      "uncertain": true,
+      "uncertainty_reason": "low stage probability; ambiguous with S2",
+      "stage_probabilities": {
+        "1": 0.2,
+        "2": 0.2,
+        "3": 0.2,
+        "4": 0.2,
+        "5": 0.2
+      }
+    }
+  ]
+}
